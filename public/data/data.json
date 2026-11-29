@@ -60532,9 +60532,9 @@
   },
   {
     "date": "2026-07-26",
-    "totalRevenue": 284245,
-    "salesCount": 31,
-    "transactions": 31,
+    "totalRevenue": 294621,
+    "salesCount": 32,
+    "transactions": 32,
     "highestSale": {
       "amount": 13573,
       "agent": "Self Serve",
@@ -60550,8 +60550,8 @@
         "count": 3
       },
       "Vikas Poonia": {
-        "revenue": 41504,
-        "count": 4
+        "revenue": 51880,
+        "count": 5
       },
       "Amol Landge": {
         "revenue": 65628,
@@ -60580,8 +60580,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 229821,
-        "count": 22
+        "revenue": 240197,
+        "count": 23
       },
       "Quarterly Max": {
         "revenue": 20512,
@@ -60600,6 +60600,10 @@
       "Events": {
         "revenue": 96132,
         "count": 10
+      },
+      "Renewals": {
+        "revenue": 10376,
+        "count": 1
       },
       "Direct Sale": {
         "revenue": 40461,
@@ -60874,9 +60878,9 @@
   },
   {
     "date": "2026-07-28",
-    "totalRevenue": 276134,
-    "salesCount": 31,
-    "transactions": 31,
+    "totalRevenue": 270634,
+    "salesCount": 30,
+    "transactions": 30,
     "highestSale": {
       "amount": 12000,
       "agent": "Shivani Gupta",
@@ -60892,8 +60896,8 @@
         "count": 3
       },
       "Tanveer Ahmed": {
-        "revenue": 15500,
-        "count": 2
+        "revenue": 10000,
+        "count": 1
       },
       "Shivani Gupta": {
         "revenue": 23000,
@@ -60937,10 +60941,6 @@
         "revenue": 219756,
         "count": 21
       },
-      "Annual Mini": {
-        "revenue": 19822,
-        "count": 3
-      },
       "Quarterly Max": {
         "revenue": 33756,
         "count": 6
@@ -60948,6 +60948,10 @@
       "Quarterly Plus": {
         "revenue": 2800,
         "count": 1
+      },
+      "Annual Mini": {
+        "revenue": 14322,
+        "count": 2
       }
     },
     "sources": {
@@ -60956,8 +60960,8 @@
         "count": 10
       },
       "Organic": {
-        "revenue": 152800,
-        "count": 18
+        "revenue": 147300,
+        "count": 17
       },
       "Direct Sale": {
         "revenue": 20078,
@@ -66236,9 +66240,9 @@
   },
   {
     "date": "2026-08-28",
-    "totalRevenue": 121998.28,
-    "salesCount": 12,
-    "transactions": 12,
+    "totalRevenue": 132998.28,
+    "salesCount": 13,
+    "transactions": 13,
     "highestSale": {
       "amount": 12000,
       "agent": "Kausturi Roy Chowdhury",
@@ -66265,6 +66269,10 @@
         "revenue": 22000,
         "count": 2
       },
+      "Tashrifa Ruhani Saikia": {
+        "revenue": 11000,
+        "count": 1
+      },
       "Amol Landge": {
         "revenue": 11376,
         "count": 1
@@ -66276,8 +66284,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 112042.28,
-        "count": 10
+        "revenue": 123042.28,
+        "count": 11
       },
       "Quarterly Max": {
         "revenue": 9956,
@@ -66286,8 +66294,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 89000,
-        "count": 8
+        "revenue": 100000,
+        "count": 9
       },
       "Renewals": {
         "revenue": 15576,
@@ -66309,6 +66317,7 @@
       "Yuvraj Singh Dodiya",
       "Vikas Poonia",
       "Honey Talreja",
+      "Tashrifa Ruhani Saikia",
       "Amol Landge",
       "Rani Singh"
     ],
@@ -82639,8 +82648,8 @@
         "count": 11
       },
       "Vikas Poonia": {
-        "revenue": 43000,
-        "count": 7
+        "revenue": 54000,
+        "count": 8
       },
       "Shivani Gupta": {
         "revenue": 0,
@@ -82664,10 +82673,6 @@
       },
       "Shivendra Singh Tomar": {
         "revenue": 12000,
-        "count": 1
-      },
-      "Others": {
-        "revenue": 11000,
         "count": 1
       },
       "Kausturi Roy Chowdhury": {
@@ -83042,10 +83047,10 @@
     },
     "userBreakdown": {
       "signups": 130,
-      "otpVerified": 96,
-      "serviceable": 72,
-      "serviceableWithPct": "72 (55.4%)",
-      "serviceablePct": "55.4%"
+      "otpVerified": 97,
+      "serviceable": 73,
+      "serviceableWithPct": "73 (56.2%)",
+      "serviceablePct": "56.2%"
     },
     "directSaleCSV": {
       "count": 4,
@@ -83190,12 +83195,8 @@
         "count": 1
       },
       "Vivek Shah": {
-        "revenue": 12000,
-        "count": 1
-      },
-      "Others": {
-        "revenue": 12000,
-        "count": 1
+        "revenue": 24000,
+        "count": 2
       },
       "Darshan KS": {
         "revenue": 12000,
@@ -83936,8 +83937,8 @@
       "revenue": 27252.06
     },
     "missedLeads": {
-      "Connected": 191,
-      "Interested": 66,
+      "Connected": 178,
+      "Interested": 56,
       "Paise Dega": 17
     },
     "refunds": {
@@ -83984,34 +83985,34 @@
     },
     "newUsers7d": 1122,
     "newUsersYesterday": 170,
-    "activeSubs": 5298,
+    "activeSubs": 5309,
     "newSubs7d": 150,
     "teleCrmLeads": 251,
-    "subsEnding5d": 67,
+    "subsEnding5d": 66,
     "subsExpired7d": 101,
-    "subsExpiringToday": 13,
+    "subsExpiringToday": 12,
     "planExpiringNoOrder": 1,
     "planExpNoOrder": 2431,
-    "activeSubNoOrder": 120,
+    "activeSubNoOrder": 119,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 22,
-      "Orders Placed": 22,
-      "Orders - CONFIRMED": 23,
-      "Orders Confirmed": 23,
-      "Orders - READY_TO_SHIP": 1,
-      "Orders Ready to Ship": 1,
-      "Orders - SHIPPED": 20,
-      "Orders Shipped": 20,
-      "Orders - Not Delivered": 66,
-      "Orders Not Delivered": 66
+      "Orders - PLACED": 14,
+      "Orders Placed": 14,
+      "Orders - CONFIRMED": 30,
+      "Orders Confirmed": 30,
+      "Orders - READY_TO_SHIP": 0,
+      "Orders Ready to Ship": 0,
+      "Orders - SHIPPED": 2,
+      "Orders Shipped": 2,
+      "Orders - Not Delivered": 48,
+      "Orders Not Delivered": 46
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 531,
-      "New Subscribers Orders that have been Delivered": 465,
-      "New Subscribers Orders yet to be Delivered": 66,
+      "New Subscribers Orders that have been Delivered": 483,
+      "New Subscribers Orders yet to be Delivered": 48,
       "New Subscribers Orders yet to be Delivered & Delayed": 6
     },
-    "teleCrmServiceableLeads": 167,
+    "teleCrmServiceableLeads": 169,
     "selfUpgrade": {
       "totalCount": 0,
       "totalRevenue": 0,

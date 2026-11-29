@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"5,300,918",,,491,
+,,,,"5,594,892",,,519,
 1,11/1/2026,9811867829,Shivani Gupta,"6,000",No,Quarterly Max,1,Organic
 2,11/1/2026,8511062401,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,11/1/2026,8951018000,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
@@ -369,7 +369,7 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 367,22/11/2026,9960276733,Darshan KS,"12,000",No,Annual Max,1,Organic
 368,22/11/2026,9629859871,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
 369,22/11/2026,8625090848,Prerak Bhavsar,"12,000",No,Annual Max,1,Events
-370,22/11/2026,9537375731,Others,"11,000",No,Annual Max,1,Organic
+370,22/11/2026,9537375731,Vikas Poonia,"11,000",No,Annual Max,1,Organic
 371,22/11/2026,9879389041,Kausturi Roy Chowdhury,"11,376",No,Annual Max,1,Organic
 372,23/11/2026,9881295879,Neeru Yadav,"12,000",No,Annual Max,1,Organic
 373,23/11/2026,9537376731,Honey Talreja,"11,000",No,Annual Max,1,Organic
@@ -403,7 +403,7 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 401,25/11/2026,9167781171,Amol Landge,"10,000",No,Annual Max,1,Renewals
 402,25/11/2026,8375001212,Vivek Shah,"12,000",No,Annual Max,1,Organic
 403,25/11/2026,9867736786,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
-404,25/11/2026,9810360863,Others,"12,000",No,Annual Max,1,Organic
+404,25/11/2026,9810360863,Vivek Shah,"12,000",No,Annual Max,1,Organic
 405,25/11/2026,9560292007,Preyashi Roy,"19,573",No,Annual Max,2,Organic
 406,25/11/2026,8459114807,Darshan KS,"12,000",No,Annual Max,1,Organic
 407,25/11/2026,9930011601,Honey Talreja,"12,000",No,Annual Max,1,Organic
@@ -477,11 +477,38 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 475,29/11/2026,8099065743,Darshan KS,"11,000",No,Annual Max,1,Organic
 476,29/11/2026,9604921534,Amol Landge,"1,300",No,Rental,1,Organic
 477,29/11/2026,9000734560,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
-478,29/11/2026,,,,,,,
-479,29/11/2026,,,,,,,
-480,29/11/2026,,,,,,,
-481,29/11/2026,,,,,,,
-482,29/11/2026,,,,,,,
-483,29/11/2026,,,,,,,
-484,29/11/2026,,,,,,,
-485,29/11/2026,,,,,,,
+478,29/11/2026,8762377555,Darshan KS,"11,000",No,Annual Max,1,Organic
+479,29/11/2026,9899829387,Shivani Gupta,"5,000",No,Quarterly Max,1,Organic
+480,29/11/2026,9724194249,Shivendra Singh Tomar,"11,000",No,Annual Max,1,Organic
+481,29/11/2026,7977185236,Kausturi Roy Chowdhury,"11,000",No,Annual Max,1,Organic
+482,29/11/2026,8377091886,Kausturi Roy Chowdhury,"11,000",No,Annual Max,1,Organic
+483,29/11/2026,9769908077,Jivesh Harde,"11,000",No,Annual Max,1,Organic
+484,29/11/2026,8080983221,Amol Landge,"4,000",No,Quarterly Plus,1,Events
+485,29/11/2026,8452008774,Amol Landge,"11,000",No,Annual Max,1,Events
+486,29/11/2026,8369296497,Vikas Poonia,"9,789",Yes,Annual Max,1,Renewals
+487,29/11/2026,8369296497,Honey Talreja,"9,787",Yes,Annual Max,1,Renewals
+488,29/11/2026,9359446468,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
+489,29/11/2026,8805314912,Vikas Poonia,"11,000",No,Annual Max,1,Renewals
+490,29/11/2026,8733997286,Shubham Rai,"11,000",No,Annual Max,1,Organic
+491,29/11/2026,8082005979,Honey Talreja,"5,873",No,Annual Max,1,Organic
+492,29/11/2026,9840933668,Amol Landge,"11,000",No,Annual Max,1,Renewals
+493,29/11/2026,9588688111,Neeru Yadav,"11,000",No,Annual Max,1,Organic
+494,29/11/2026,9560488330,Honey Talreja,"18,000",No,Ultra Annually,1,Organic
+495,29/11/2026,9891443919,Vivek Shah,"11,000",No,Annual Max,1,Organic
+496,29/11/2026,9533312455,Kausturi Roy Chowdhury,"11,000",No,Annual Max,1,Organic
+497,29/11/2026,9979481643,Rohit Jain,"19,573",No,Annual Max,1,Organic
+498,29/11/2026,9677290510,Preyashi Roy,"11,000",No,Annual Max,1,Organic
+499,29/11/2026,9316351611,Darshan KS,"6,000",No,Quarterly Max,1,Organic
+500,29/11/2026,9865943573,Vivek Shah,"11,000",No,Annual Max,1,Organic
+501,29/11/2026,9662377043,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Organic
+502,29/11/2026,8866658666,Kausturi Roy Chowdhury,"11,000",No,Annual Max,1,Organic
+503,29/11/2026,8097085586,Shivaram Nimmala,,,,,
+504,29/11/2026,7484085791,Vikas Poonia,"10,000",No,Annual Max,1,Renewals
+505,29/11/2026,9769385083,Vikas Poonia,"10,379",No,Annual Max,1,Renewals
+506,29/11/2026,,,,,,,
+507,29/11/2026,,,,,,,
+508,29/11/2026,,,,,,,
+509,29/11/2026,,,,,,,
+510,29/11/2026,,,,,,,
+511,29/11/2026,,,,,,,
+512,29/11/2026,,,,,,,
