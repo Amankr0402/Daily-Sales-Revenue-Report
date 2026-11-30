@@ -58848,9 +58848,9 @@
   },
   {
     "date": "2026-07-15",
-    "totalRevenue": 211612,
-    "salesCount": 23,
-    "transactions": 23,
+    "totalRevenue": 221612,
+    "salesCount": 24,
+    "transactions": 24,
     "highestSale": {
       "amount": 17073,
       "agent": "Self Serve",
@@ -58877,6 +58877,10 @@
         "revenue": 16000,
         "count": 2
       },
+      "Vivek Shah": {
+        "revenue": 10000,
+        "count": 1
+      },
       "Kausturi Roy Chowdhury": {
         "revenue": 23216,
         "count": 2
@@ -58896,8 +58900,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 177793,
-        "count": 16
+        "revenue": 187793,
+        "count": 17
       },
       "Annual Plus": {
         "revenue": 8199,
@@ -58922,8 +58926,8 @@
         "count": 6
       },
       "Organic": {
-        "revenue": 127516,
-        "count": 14
+        "revenue": 137516,
+        "count": 15
       },
       "Direct Sale": {
         "revenue": 20233,
@@ -58993,6 +58997,7 @@
       "Honey Talreja",
       "Prasoon Dixit",
       "Kush Shah",
+      "Vivek Shah",
       "Kausturi Roy Chowdhury",
       "Preyashi Roy",
       "Sneha Anand",
@@ -59789,7 +59794,7 @@
   },
   {
     "date": "2026-07-21",
-    "totalRevenue": 185644,
+    "totalRevenue": 185144,
     "salesCount": 19,
     "transactions": 19,
     "highestSale": {
@@ -59826,18 +59831,14 @@
         "revenue": 33000,
         "count": 3
       },
-      "Sneha Anand": {
-        "revenue": 11000,
-        "count": 1
-      },
       "Kausturi Roy Chowdhury": {
-        "revenue": 12216,
-        "count": 1
+        "revenue": 22716,
+        "count": 2
       }
     },
     "plans": {
       "Annual Max": {
-        "revenue": 169632,
+        "revenue": 169132,
         "count": 16
       },
       "Quarterly Max": {
@@ -59847,7 +59848,7 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 148216,
+        "revenue": 147716,
         "count": 14
       },
       "Upgrade": {
@@ -59878,7 +59879,6 @@
       "Yash Sharma",
       "Kush Shah",
       "Preyashi Roy",
-      "Sneha Anand",
       "Kausturi Roy Chowdhury"
     ],
     "refundsLast7Days": {
@@ -60182,9 +60182,9 @@
   },
   {
     "date": "2026-07-24",
-    "totalRevenue": 276579,
-    "salesCount": 28,
-    "transactions": 28,
+    "totalRevenue": 265579,
+    "salesCount": 27,
+    "transactions": 27,
     "highestSale": {
       "amount": 17000,
       "agent": "Shivani Gupta",
@@ -60198,10 +60198,6 @@
       "Kausturi Roy Chowdhury": {
         "revenue": 19000,
         "count": 2
-      },
-      "Tanveer Ahmed": {
-        "revenue": 11000,
-        "count": 1
       },
       "Shubham Rai": {
         "revenue": 11000,
@@ -60254,8 +60250,8 @@
         "count": 2
       },
       "Annual Max": {
-        "revenue": 245067,
-        "count": 22
+        "revenue": 234067,
+        "count": 21
       },
       "Annual Plus": {
         "revenue": 15000,
@@ -60268,8 +60264,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 174972,
-        "count": 16
+        "revenue": 163972,
+        "count": 15
       },
       "Events": {
         "revenue": 73851,
@@ -60348,7 +60344,6 @@
     "workingAgents": [
       "Shikha Singh",
       "Kausturi Roy Chowdhury",
-      "Tanveer Ahmed",
       "Shubham Rai",
       "Honey Talreja",
       "Amol Landge",
@@ -61009,9 +61004,9 @@
   },
   {
     "date": "2026-07-29",
-    "totalRevenue": 216504.9,
-    "salesCount": 23,
-    "transactions": 23,
+    "totalRevenue": 206504.9,
+    "salesCount": 22,
+    "transactions": 22,
     "highestSale": {
       "amount": 13573,
       "agent": "Self Serve",
@@ -61021,10 +61016,6 @@
       "Preyashi Roy": {
         "revenue": 22000,
         "count": 2
-      },
-      "Shikha Singh": {
-        "revenue": 10000,
-        "count": 1
       },
       "Honey Talreja": {
         "revenue": 27756,
@@ -61065,8 +61056,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 190236.9,
-        "count": 18
+        "revenue": 180236.9,
+        "count": 17
       },
       "Quarterly Max": {
         "revenue": 26268,
@@ -61075,8 +61066,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 112756,
-        "count": 12
+        "revenue": 102756,
+        "count": 11
       },
       "Renewals": {
         "revenue": 61880,
@@ -61098,7 +61089,6 @@
     },
     "workingAgents": [
       "Preyashi Roy",
-      "Shikha Singh",
       "Honey Talreja",
       "Vikas Poonia",
       "Amol Landge",
@@ -83036,10 +83026,10 @@
     },
     "userBreakdown": {
       "signups": 130,
-      "otpVerified": 96,
-      "serviceable": 72,
-      "serviceableWithPct": "72 (55.4%)",
-      "serviceablePct": "55.4%"
+      "otpVerified": 98,
+      "serviceable": 74,
+      "serviceableWithPct": "74 (56.9%)",
+      "serviceablePct": "56.9%"
     },
     "directSaleCSV": {
       "count": 4,
@@ -83581,11 +83571,6 @@
       "count": 4,
       "revenue": 47427
     },
-    "missedLeads": {
-      "Connected": 216,
-      "Interested": 52,
-      "Paise Dega": 9
-    },
     "refunds": {
       "count": 9,
       "total": 101826.3,
@@ -83683,36 +83668,6 @@
       "total": 257518.07,
       "count": 24
     },
-    "newUsers7d": 1132,
-    "newUsersYesterday": 123,
-    "activeSubs": 5291,
-    "newSubs7d": 151,
-    "teleCrmLeads": 162,
-    "subsEnding5d": 72,
-    "subsExpired7d": 100,
-    "subsExpiringToday": 12,
-    "planExpiringNoOrder": 1,
-    "planExpNoOrder": 2431,
-    "activeSubNoOrder": 114,
-    "newUsersDeliveryStatus": {
-      "Orders - PLACED": 21,
-      "Orders Placed": 21,
-      "Orders - CONFIRMED": 25,
-      "Orders Confirmed": 25,
-      "Orders - READY_TO_SHIP": 3,
-      "Orders Ready to Ship": 3,
-      "Orders - SHIPPED": 9,
-      "Orders Shipped": 9,
-      "Orders - Not Delivered": 58,
-      "Orders Not Delivered": 58
-    },
-    "allNewUsersOrderStatus": {
-      "New Subscribers who have Ordered": 508,
-      "New Subscribers Orders that have been Delivered": 450,
-      "New Subscribers Orders yet to be Delivered": 58,
-      "New Subscribers Orders yet to be Delivered & Delayed": 8
-    },
-    "teleCrmServiceableLeads": 92,
     "selfUpgrade": {
       "totalCount": 0,
       "totalRevenue": 0,
@@ -83849,10 +83804,10 @@
     },
     "userBreakdown": {
       "signups": 174,
-      "otpVerified": 139,
-      "serviceable": 109,
-      "serviceableWithPct": "109 (62.6%)",
-      "serviceablePct": "62.6%"
+      "otpVerified": 140,
+      "serviceable": 110,
+      "serviceableWithPct": "110 (63.2%)",
+      "serviceablePct": "63.2%"
     },
     "directSaleCSV": {
       "count": 6,
@@ -84152,9 +84107,9 @@
       "total": 118
     },
     "missedLeads": {
-      "Connected": 155,
-      "Interested": 63,
-      "Paise Dega": 23
+      "Connected": 166,
+      "Interested": 65,
+      "Paise Dega": 25
     },
     "refunds": {
       "count": 1,
@@ -84199,7 +84154,7 @@
       "count": 24
     },
     "newUsers7d": 1217,
-    "newUsersYesterday": 170,
+    "newUsersYesterday": 284,
     "activeSubs": 5307,
     "newSubs7d": 151,
     "teleCrmLeads": 368,
@@ -84208,18 +84163,18 @@
     "subsExpiringToday": 12,
     "planExpiringNoOrder": 2,
     "planExpNoOrder": 2431,
-    "activeSubNoOrder": 117,
+    "activeSubNoOrder": 116,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 36,
-      "Orders Placed": 36,
-      "Orders - CONFIRMED": 25,
-      "Orders Confirmed": 25,
-      "Orders - READY_TO_SHIP": 3,
-      "Orders Ready to Ship": 3,
-      "Orders - SHIPPED": 6,
-      "Orders Shipped": 6,
+      "Orders - PLACED": 35,
+      "Orders Placed": 35,
+      "Orders - CONFIRMED": 19,
+      "Orders Confirmed": 19,
+      "Orders - READY_TO_SHIP": 1,
+      "Orders Ready to Ship": 1,
+      "Orders - SHIPPED": 16,
+      "Orders Shipped": 16,
       "Orders - Not Delivered": 72,
-      "Orders Not Delivered": 70
+      "Orders Not Delivered": 71
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 555,
