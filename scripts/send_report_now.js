@@ -1107,6 +1107,32 @@ async function sendDailyReport() {
   });
 
   console.log(`✅ Email Successfully Sent! Message ID: ${info.messageId}`);
+
+  // Automatically sync to GitHub and deploy to Vercel so live dashboard always matches the email
+  try {
+    const { exec } = require('child_process');
+    const rootDir = path.join(__dirname, '..');
+    console.log('🚀 Auto-syncing to GitHub and deploying to Vercel production...');
+
+    exec('git add data/ public/data/ public/daily-report.html public/email_preview.html && git commit -m "chore(data): auto-sync data with daily report email" && git push origin master', { cwd: rootDir }, (gErr) => {
+      if (gErr) {
+        console.warn('⚠️ Git auto-push note:', gErr.message);
+      } else {
+        console.log('✅ Git auto-pushed latest data to master.');
+      }
+    });
+
+    exec('npx --yes vercel deploy --prod', { cwd: rootDir }, (vErr) => {
+      if (vErr) {
+        console.warn('⚠️ Vercel auto-deploy warning:', vErr.message);
+      } else {
+        console.log('✅ Vercel production auto-updated successfully!');
+      }
+    });
+  } catch (syncErr) {
+    console.warn('⚠️ Post-email auto-sync warning:', syncErr.message);
+  }
+
   return info;
 }
 
