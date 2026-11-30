@@ -57408,9 +57408,9 @@
   },
   {
     "date": "2026-07-05",
-    "totalRevenue": 389224,
-    "salesCount": 39,
-    "transactions": 39,
+    "totalRevenue": 378224,
+    "salesCount": 38,
+    "transactions": 38,
     "highestSale": {
       "amount": 17500,
       "agent": "Jivesh Harde",
@@ -57449,10 +57449,6 @@
         "revenue": 4500,
         "count": 1
       },
-      "Shikha Singh": {
-        "revenue": 11000,
-        "count": 1
-      },
       "Kush Shah": {
         "revenue": 5000,
         "count": 1
@@ -57472,8 +57468,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 347727,
-        "count": 32
+        "revenue": 336727,
+        "count": 31
       },
       "Quarterly Max": {
         "revenue": 24956,
@@ -57490,8 +57486,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 191000,
-        "count": 19
+        "revenue": 180000,
+        "count": 18
       },
       "Events": {
         "revenue": 107752,
@@ -57530,7 +57526,6 @@
       "Honey Talreja",
       "Jivesh Harde",
       "Shubham Rai",
-      "Shikha Singh",
       "Kush Shah",
       "Others",
       "Kausturi Roy Chowdhury",
@@ -57767,9 +57762,9 @@
   },
   {
     "date": "2026-07-08",
-    "totalRevenue": 118620.9,
-    "salesCount": 16,
-    "transactions": 16,
+    "totalRevenue": 115620.9,
+    "salesCount": 15,
+    "transactions": 15,
     "highestSale": {
       "amount": 14055,
       "agent": "Self Serve",
@@ -57784,12 +57779,12 @@
         "revenue": 5900,
         "count": 2
       },
-      "Vikas Poonia": {
-        "revenue": 13000,
-        "count": 2
-      },
       "Preyashi Roy": {
         "revenue": 5000,
+        "count": 1
+      },
+      "Vikas Poonia": {
+        "revenue": 10000,
         "count": 1
       },
       "Kausturi Roy Chowdhury": {
@@ -57818,23 +57813,19 @@
         "revenue": 5500,
         "count": 3
       },
-      "Annual Max": {
-        "revenue": 91555,
-        "count": 9
-      },
       "Quarterly Max": {
         "revenue": 9500,
         "count": 2
+      },
+      "Annual Max": {
+        "revenue": 88555,
+        "count": 8
       }
     },
     "sources": {
       "Organic": {
         "revenue": 79500,
         "count": 11
-      },
-      "Upgrade": {
-        "revenue": 3000,
-        "count": 1
       },
       "Renewals": {
         "revenue": 10000,
@@ -57935,8 +57926,8 @@
     "workingAgents": [
       "Prerak Bhavsar",
       "Kush Shah",
-      "Vikas Poonia",
       "Preyashi Roy",
+      "Vikas Poonia",
       "Kausturi Roy Chowdhury",
       "Jivesh Harde",
       "Shikha Singh",
@@ -59218,10 +59209,6 @@
       "Amol Landge": {
         "revenue": 21000,
         "count": 2
-      },
-      "Jivesh Harde": {
-        "revenue": 0,
-        "count": 0
       }
     },
     "plans": {
@@ -59234,8 +59221,8 @@
         "count": 4
       },
       "Quarterly Plus": {
-        "revenue": 6320,
-        "count": 2
+        "revenue": 9480,
+        "count": 3
       }
     },
     "sources": {
@@ -59251,61 +59238,15 @@
         "revenue": 30000,
         "count": 4
       },
-      "Overlap Deals": {
-        "revenue": 3160,
-        "count": 1
-      },
       "Direct Sale": {
-        "revenue": 12076,
-        "count": 3
+        "revenue": 15236,
+        "count": 4
       }
     },
     "userBreakdown": null,
     "directSaleCSV": {
       "count": 4,
       "revenue": 15236
-    },
-    "collidingDeals": [
-      {
-        "date": "2026-07-17",
-        "rawDate": "17/07/2026 23:19",
-        "customerName": "Rakesh Madurwar",
-        "phone": "9579925259",
-        "agent": "Jivesh Harde",
-        "insideRevenue": 3160,
-        "revenue": 3160,
-        "directRevenue": 3160,
-        "plan": "Quarterly Plus",
-        "source": "Organic",
-        "directOrderId": "926d3522-23b9-481a-a60f-5c9800f9041c",
-        "directUserId": "UR397244",
-        "disputeNote": "Logged by Inside Sales agent (Jivesh Harde) for ₹3160 and also completed on Direct Portal for ₹3160"
-      }
-    ],
-    "disputedDeals": [
-      {
-        "date": "2026-07-17",
-        "rawDate": "17/07/2026 23:19",
-        "customerName": "Rakesh Madurwar",
-        "phone": "9579925259",
-        "agent": "Jivesh Harde",
-        "insideRevenue": 3160,
-        "revenue": 3160,
-        "directRevenue": 3160,
-        "plan": "Quarterly Plus",
-        "source": "Organic",
-        "directOrderId": "926d3522-23b9-481a-a60f-5c9800f9041c",
-        "directUserId": "UR397244",
-        "disputeNote": "Logged by Inside Sales agent (Jivesh Harde) for ₹3160 and also completed on Direct Portal for ₹3160"
-      }
-    ],
-    "collidingTotal": {
-      "count": 1,
-      "revenue": 3160
-    },
-    "disputedTotal": {
-      "count": 1,
-      "revenue": 3160
     },
     "deliveryFee": {
       "transactions": 3,
@@ -59319,8 +59260,7 @@
       "Kausturi Roy Chowdhury",
       "Sneha Anand",
       "Chhaya Patel",
-      "Amol Landge",
-      "Jivesh Harde"
+      "Amol Landge"
     ],
     "refundsLast7Days": {
       "total": 0,
@@ -59794,9 +59734,9 @@
   },
   {
     "date": "2026-07-21",
-    "totalRevenue": 185144,
-    "salesCount": 19,
-    "transactions": 19,
+    "totalRevenue": 196144,
+    "salesCount": 20,
+    "transactions": 20,
     "highestSale": {
       "amount": 12216,
       "agent": "Kausturi Roy Chowdhury",
@@ -59831,6 +59771,10 @@
         "revenue": 33000,
         "count": 3
       },
+      "Sneha Anand": {
+        "revenue": 11000,
+        "count": 1
+      },
       "Kausturi Roy Chowdhury": {
         "revenue": 22716,
         "count": 2
@@ -59838,8 +59782,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 169132,
-        "count": 16
+        "revenue": 180132,
+        "count": 17
       },
       "Quarterly Max": {
         "revenue": 16012,
@@ -59848,8 +59792,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 147716,
-        "count": 14
+        "revenue": 158716,
+        "count": 15
       },
       "Upgrade": {
         "revenue": 13700,
@@ -59879,6 +59823,7 @@
       "Yash Sharma",
       "Kush Shah",
       "Preyashi Roy",
+      "Sneha Anand",
       "Kausturi Roy Chowdhury"
     ],
     "refundsLast7Days": {
@@ -60182,9 +60127,9 @@
   },
   {
     "date": "2026-07-24",
-    "totalRevenue": 265579,
-    "salesCount": 27,
-    "transactions": 27,
+    "totalRevenue": 276579,
+    "salesCount": 28,
+    "transactions": 28,
     "highestSale": {
       "amount": 17000,
       "agent": "Shivani Gupta",
@@ -60198,6 +60143,10 @@
       "Kausturi Roy Chowdhury": {
         "revenue": 19000,
         "count": 2
+      },
+      "Tanveer Ahmed": {
+        "revenue": 11000,
+        "count": 1
       },
       "Shubham Rai": {
         "revenue": 11000,
@@ -60250,8 +60199,8 @@
         "count": 2
       },
       "Annual Max": {
-        "revenue": 234067,
-        "count": 21
+        "revenue": 245067,
+        "count": 22
       },
       "Annual Plus": {
         "revenue": 15000,
@@ -60264,8 +60213,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 163972,
-        "count": 15
+        "revenue": 174972,
+        "count": 16
       },
       "Events": {
         "revenue": 73851,
@@ -60344,6 +60293,7 @@
     "workingAgents": [
       "Shikha Singh",
       "Kausturi Roy Chowdhury",
+      "Tanveer Ahmed",
       "Shubham Rai",
       "Honey Talreja",
       "Amol Landge",
@@ -61004,9 +60954,9 @@
   },
   {
     "date": "2026-07-29",
-    "totalRevenue": 206504.9,
-    "salesCount": 22,
-    "transactions": 22,
+    "totalRevenue": 216504.9,
+    "salesCount": 23,
+    "transactions": 23,
     "highestSale": {
       "amount": 13573,
       "agent": "Self Serve",
@@ -61016,6 +60966,10 @@
       "Preyashi Roy": {
         "revenue": 22000,
         "count": 2
+      },
+      "Shikha Singh": {
+        "revenue": 10000,
+        "count": 1
       },
       "Honey Talreja": {
         "revenue": 27756,
@@ -61056,8 +61010,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 180236.9,
-        "count": 17
+        "revenue": 190236.9,
+        "count": 18
       },
       "Quarterly Max": {
         "revenue": 26268,
@@ -61066,8 +61020,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 102756,
-        "count": 11
+        "revenue": 112756,
+        "count": 12
       },
       "Renewals": {
         "revenue": 61880,
@@ -61089,6 +61043,7 @@
     },
     "workingAgents": [
       "Preyashi Roy",
+      "Shikha Singh",
       "Honey Talreja",
       "Vikas Poonia",
       "Amol Landge",
@@ -65169,9 +65124,9 @@
   },
   {
     "date": "2026-08-22",
-    "totalRevenue": 273470,
-    "salesCount": 28,
-    "transactions": 28,
+    "totalRevenue": 262470,
+    "salesCount": 27,
+    "transactions": 27,
     "highestSale": {
       "amount": 13573,
       "agent": "Honey Talreja",
@@ -65226,10 +65181,6 @@
         "revenue": 11000,
         "count": 1
       },
-      "Tashrifa Ruhani Saikia": {
-        "revenue": 11000,
-        "count": 1
-      },
       "Neeru Yadav": {
         "revenue": 11000,
         "count": 1
@@ -65237,8 +65188,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 235505,
-        "count": 21
+        "revenue": 224505,
+        "count": 20
       },
       "Quarterly Max": {
         "revenue": 15425,
@@ -65259,8 +65210,8 @@
         "count": 19
       },
       "Events": {
-        "revenue": 22000,
-        "count": 2
+        "revenue": 11000,
+        "count": 1
       },
       "Overlap Deals": {
         "revenue": 13573,
@@ -65331,7 +65282,6 @@
       "Amol Landge",
       "Shubham Rai",
       "Jivesh Harde",
-      "Tashrifa Ruhani Saikia",
       "Neeru Yadav"
     ],
     "refundsLast7Days": {
@@ -79173,8 +79123,8 @@
         "count": 2
       },
       "Neeru Yadav": {
-        "revenue": 31500,
-        "count": 3
+        "revenue": 32500,
+        "count": 4
       },
       "Preyashi Roy": {
         "revenue": 3000,
@@ -79182,10 +79132,6 @@
       },
       "Shivaram Nimmala": {
         "revenue": 12000,
-        "count": 1
-      },
-      "Others": {
-        "revenue": 1000,
         "count": 1
       }
     },
@@ -80350,9 +80296,13 @@
         "revenue": 12000,
         "count": 1
       },
-      "Others": {
-        "revenue": 24432,
-        "count": 2
+      "Darshan KS": {
+        "revenue": 12216,
+        "count": 1
+      },
+      "Kausturi Roy Chowdhury": {
+        "revenue": 12216,
+        "count": 1
       }
     },
     "plans": {
@@ -80384,7 +80334,8 @@
       "Prerak Bhavsar",
       "Honey Talreja",
       "Yuvraj Singh Dodiya",
-      "Others"
+      "Darshan KS",
+      "Kausturi Roy Chowdhury"
     ],
     "refundsLast7Days": {
       "total": 115838,
@@ -81931,7 +81882,7 @@
     "transactions": 16,
     "highestSale": {
       "amount": 22142,
-      "agent": "Others",
+      "agent": "Vikas Poonia",
       "source": "Inside Sales"
     },
     "agents": {
@@ -81951,7 +81902,7 @@
         "revenue": 25330,
         "count": 3
       },
-      "Others": {
+      "Vikas Poonia": {
         "revenue": 22142,
         "count": 1
       },
@@ -82681,12 +82632,12 @@
     },
     "sources": {
       "Events": {
-        "revenue": 314119,
-        "count": 32
+        "revenue": 302119,
+        "count": 31
       },
       "Organic": {
-        "revenue": 88376,
-        "count": 8
+        "revenue": 100376,
+        "count": 9
       },
       "Overlap Deals": {
         "revenue": 28274.54,
@@ -82902,10 +82853,10 @@
     },
     "userBreakdown": {
       "signups": 173,
-      "otpVerified": 117,
-      "serviceable": 89,
-      "serviceableWithPct": "89 (51.4%)",
-      "serviceablePct": "51.4%"
+      "otpVerified": 118,
+      "serviceable": 90,
+      "serviceableWithPct": "90 (52.0%)",
+      "serviceablePct": "52.0%"
     },
     "workingAgents": [
       "Honey Talreja",
@@ -83803,11 +83754,11 @@
       }
     },
     "userBreakdown": {
-      "signups": 174,
-      "otpVerified": 140,
-      "serviceable": 110,
-      "serviceableWithPct": "110 (63.2%)",
-      "serviceablePct": "63.2%"
+      "signups": 173,
+      "otpVerified": 139,
+      "serviceable": 109,
+      "serviceableWithPct": "109 (63.0%)",
+      "serviceablePct": "63.0%"
     },
     "directSaleCSV": {
       "count": 6,
@@ -83983,7 +83934,7 @@
   },
   {
     "date": "2026-11-29",
-    "totalRevenue": 380342,
+    "totalRevenue": 395342,
     "salesCount": 42,
     "transactions": 37,
     "highestSale": {
@@ -84016,12 +83967,12 @@
         "revenue": 11000,
         "count": 1
       },
-      "Shivani Gupta": {
-        "revenue": 5000,
-        "count": 1
+      "Yuvraj Singh Dodiya": {
+        "revenue": 16000,
+        "count": 2
       },
       "Kausturi Roy Chowdhury": {
-        "revenue": 48573,
+        "revenue": 63573,
         "count": 6
       },
       "Jivesh Harde": {
@@ -84051,15 +84002,11 @@
       "Preyashi Roy": {
         "revenue": 11000,
         "count": 1
-      },
-      "Yuvraj Singh Dodiya": {
-        "revenue": 11000,
-        "count": 1
       }
     },
     "plans": {
       "Annual Max": {
-        "revenue": 345013,
+        "revenue": 360013,
         "count": 36
       },
       "Rental": {
@@ -84081,7 +84028,7 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 283814,
+        "revenue": 298814,
         "count": 32
       },
       "Events": {
@@ -84107,9 +84054,9 @@
       "total": 118
     },
     "missedLeads": {
-      "Connected": 166,
-      "Interested": 65,
-      "Paise Dega": 25
+      "Connected": 152,
+      "Interested": 36,
+      "Paise Dega": 17
     },
     "refunds": {
       "count": 1,
@@ -84155,34 +84102,34 @@
     },
     "newUsers7d": 1217,
     "newUsersYesterday": 284,
-    "activeSubs": 5307,
+    "activeSubs": 5333,
     "newSubs7d": 151,
-    "teleCrmLeads": 368,
+    "teleCrmLeads": 378,
     "subsEnding5d": 61,
     "subsExpired7d": 112,
     "subsExpiringToday": 12,
     "planExpiringNoOrder": 2,
     "planExpNoOrder": 2431,
-    "activeSubNoOrder": 116,
+    "activeSubNoOrder": 123,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 35,
-      "Orders Placed": 35,
-      "Orders - CONFIRMED": 19,
-      "Orders Confirmed": 19,
-      "Orders - READY_TO_SHIP": 1,
-      "Orders Ready to Ship": 1,
-      "Orders - SHIPPED": 16,
-      "Orders Shipped": 16,
-      "Orders - Not Delivered": 72,
-      "Orders Not Delivered": 71
+      "Orders - PLACED": 26,
+      "Orders Placed": 26,
+      "Orders - CONFIRMED": 24,
+      "Orders Confirmed": 24,
+      "Orders - READY_TO_SHIP": 0,
+      "Orders Ready to Ship": 0,
+      "Orders - SHIPPED": 5,
+      "Orders Shipped": 5,
+      "Orders - Not Delivered": 55,
+      "Orders Not Delivered": 55
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 555,
-      "New Subscribers Orders that have been Delivered": 483,
-      "New Subscribers Orders yet to be Delivered": 72,
+      "New Subscribers Orders that have been Delivered": 500,
+      "New Subscribers Orders yet to be Delivered": 55,
       "New Subscribers Orders yet to be Delivered & Delayed": 8
     },
-    "teleCrmServiceableLeads": 252,
+    "teleCrmServiceableLeads": 263,
     "selfUpgrade": {
       "totalCount": 0,
       "totalRevenue": 0,
