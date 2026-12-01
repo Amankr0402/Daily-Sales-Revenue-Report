@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"6,005,801",,,561.5,
+,,,,"6,163,376",,,576.5,
 1,11/1/2026,9811867829,Shivani Gupta,"6,000",No,Quarterly Max,1,Organic
 2,11/1/2026,8511062401,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,11/1/2026,8951018000,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
@@ -476,7 +476,7 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 474,29/11/2026,8122171836,Darshan KS,"11,000",No,Annual Max,1,Organic
 475,29/11/2026,8099065743,Darshan KS,"11,000",No,Annual Max,1,Organic
 476,29/11/2026,9604921534,Amol Landge,"1,300",No,Rental,1,Organic
-477,29/11/2026,9000734560,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
+477,29/11/2026,9000734560,Neeru Yadav,"11,000",No,Annual Max,1,Organic
 478,29/11/2026,8762377555,Darshan KS,"11,000",No,Annual Max,1,Organic
 479,29/11/2026,9899829387,Yuvraj Singh Dodiya,"5,000",No,Quarterly Max,0.5,Organic
 480,29/11/2026,9724194249,Shivendra Singh Tomar,"11,000",No,Annual Max,1,Organic
@@ -517,27 +517,52 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 515,30/11/2026,9970179781,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
 516,30/11/2026,7738482416,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
 517,30/11/2026,9870203566,Amol Landge,"10,000",No,Annual Max,1,Renewals
-518,30/11/2026,9326508848,Amol Landge,"5,000",No,Quarterly Max,1,Renewals
-519,30/11/2026,9140196853,Vivek Shah,"8,325",No,Annual Plus,1,Organic
-520,30/11/2026,9895176254,Honey Talreja,"11,000",No,Annual Max,1,Organic
-521,30/11/2026,9500548399,Preyashi Roy,"12,000",No,Annual Max,1,Organic
-522,30/11/2026,9028010270,Chhaya Patel,"11,000",No,Annual Max,1,Organic
-523,30/11/2026,9743546624,Neeru Yadav,"11,000",No,Annual Max,1,Organic
-524,30/11/2026,9704091082,Honey Talreja,"11,000",No,Annual Max,1,Organic
-525,30/11/2026,9322888222,Shivani Gupta,"17,699",No,Ultra Annually,1,Organic
-526,30/11/2026,8839141475,Shivani Gupta,"11,000",No,Annual Max,1,Organic
-527,30/11/2026,7678045317,Tanveer Ahmed,"9,786",No,Annual Max,1,Organic
-528,30/11/2026,9867094448,Tanveer Ahmed,"9,786",No,Annual Max,1,Organic
-529,30/11/2026,8554816098,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Organic
-530,30/11/2026,9920139777,Prerak Bhavsar,"19,573",No,Annual Max,2,Organic
-531,30/11/2026,8792279210,Honey Talreja,"11,000",No,Annual Max,1,Organic
-532,30/11/2026,9768907797,Neeru Yadav,"11,000",No,Annual Max,1,Organic
-533,30/11/2026,9727200090,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Organic
-534,30/11/2026,9701662357,Shivendra Singh Tomar,"11,000",No,Annual Max,1,Organic
-535,30/11/2026,9533918836,Chhaya Patel,"19,573",No,Annual Max,2,Organic
-536,30/11/2026,9177791282,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
-537,30/11/2026,7899298886,Amol Landge,"5,000",No,Annual Mini,1,Renewals
-538,30/11/2026,9824604047,Amol Landge,"10,000",No,Annual Max,1,Renewals
-539,30/11/2026,8097694215,Amol Landge,"10,000",No,Annual Max,1,Renewals
-540,30/11/2026,7981090834,Vikas Poonia,"6,000",No,Quarterly Max,1,Renewals
-541,30/11/2026,,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
+518,30/11/2026,8000161080,Neeru Yadav,"11,000",No,Annual Max,1,Organic
+519,30/11/2026,9326508848,Amol Landge,"5,000",No,Quarterly Max,1,Renewals
+520,30/11/2026,9140196853,Vivek Shah,"8,325",No,Annual Plus,1,Organic
+521,30/11/2026,9895176254,Honey Talreja,"11,000",No,Annual Max,1,Organic
+522,30/11/2026,9500548399,Preyashi Roy,"12,000",No,Annual Max,1,Organic
+523,30/11/2026,9028010270,Chhaya Patel,"11,000",No,Annual Max,1,Organic
+524,30/11/2026,9743546624,Neeru Yadav,"11,000",No,Annual Max,1,Organic
+525,30/11/2026,9704091082,Honey Talreja,"11,000",No,Annual Max,1,Organic
+526,30/11/2026,9768291315,Neeru Yadav,"11,000",No,Annual Max,1,Organic
+527,30/11/2026,9322888222,Shivani Gupta,"17,699",No,Ultra Annually,1,Organic
+528,30/11/2026,8839141475,Shivani Gupta,"11,000",No,Annual Max,1,Organic
+529,30/11/2026,7678045317,Tanveer Ahmed,"9,786",No,Annual Max,1,Organic
+530,30/11/2026,9867094448,Tanveer Ahmed,"9,786",No,Annual Max,1,Organic
+531,30/11/2026,8554816098,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Organic
+532,30/11/2026,9920139777,Prerak Bhavsar,"19,573",No,Annual Max,2,Organic
+533,30/11/2026,8792279210,Honey Talreja,"11,000",No,Annual Max,1,Organic
+534,30/11/2026,9768907797,Neeru Yadav,"11,000",No,Annual Max,1,Organic
+535,30/11/2026,9727200090,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Organic
+536,30/11/2026,9701662357,Shivendra Singh Tomar,"11,000",No,Annual Max,1,Organic
+537,28/11/2026,9827764352,Preyashi Roy,"12,000",No,Annual Max,1,Organic
+538,30/11/2026,9533918836,Chhaya Patel,"19,573",No,Annual Max,2,Organic
+539,30/11/2026,9177791282,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
+540,30/11/2026,7899298886,Amol Landge,"5,000",No,Annual Mini,1,Renewals
+541,30/11/2026,9824604047,Amol Landge,"10,000",No,Annual Max,1,Renewals
+542,30/11/2026,8097694215,Amol Landge,"10,000",No,Annual Max,1,Renewals
+543,30/11/2026,7981090834,Vikas Poonia,"6,000",No,Quarterly Max,1,Renewals
+544,30/11/2026,,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
+545,30/11/2026,8339814372,Vikas Poonia,"12,216",No,Annual Max,1,Renewals
+546,30/11/2026,7045100399,Neeru Yadav,"11,000",No,Annual Max,1,Organic
+547,30/11/2026,9819914561,Honey Talreja,"5,000",No,Quarterly Max,1,Organic
+548,30/11/2026,9010805860,Shivani Gupta,"11,000",No,Annual Max,1,Organic
+549,30/11/2026,7976092953,Honey Talreja,"11,000",No,Annual Max,1,Organic
+550,30/11/2026,8888750808,Neeru Yadav,"10,000",No,Annual Max,1,Organic
+551,30/11/2026,8555973187,Neeru Yadav,"11,000",No,Annual Max,1,Organic
+552,30/11/2026,9010251160,Honey Talreja,"11,000",No,Annual Max,1,Organic
+553,30/11/2026,8949618741,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
+554,30/11/2026,9974757519,Neeru Yadav,"9,573",No,Annual Max,1,Organic
+555,30/11/2026,9632442781,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Organic
+556,30/11/2026,9822244630,Neeru Yadav,"9,786",No,Annual Max,1,Organic
+557,30/11/2026,,,,,,,
+558,30/11/2026,,,,,,,
+559,30/11/2026,,,,,,,
+560,30/11/2026,,,,,,,
+561,30/11/2026,,,,,,,
+562,30/11/2026,,,,,,,
+563,30/11/2026,,,,,,,
+564,30/11/2026,,,,,,,
+565,30/11/2026,,,,,,,
+566,30/11/2026,,,,,,,
