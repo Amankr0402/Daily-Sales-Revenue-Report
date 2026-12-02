@@ -60,6 +60,7 @@ function calcPeriodSums(days) {
   let insideRev = 0, insideCnt = 0;
   let pureInsideRev = 0, pureInsideCnt = 0;
   let eventsRev = 0, eventsCnt = 0;
+  let rentalRev = 0, rentalCnt = 0;
   let renewalsRev = 0, renewalsCnt = 0;
   let directRev = 0, directCnt = 0;
   let overlapRev = 0, overlapCnt = 0;
@@ -83,7 +84,7 @@ function calcPeriodSums(days) {
       if (s === 'Organic' || s === 'Upgrade' || s === 'No') {
         dayPureIns += rev;
         dayPureInsCnt += cnt;
-      } else if (s === 'Events' || s === 'Renewals' || s === 'Yes' || s === 'Direct Sale' || s === 'Self Upgrade' || s === 'Disputed Sales' || s === 'Colliding Sales' || s === 'Overlap Deals') {
+      } else if (s === 'Events' || s === 'Rental' || s === 'Renewals' || s === 'Yes' || s === 'Direct Sale' || s === 'Self Upgrade' || s === 'Disputed Sales' || s === 'Colliding Sales' || s === 'Overlap Deals') {
       } else {
         dayOther += rev;
         dayOtherCnt += cnt;
@@ -92,6 +93,8 @@ function calcPeriodSums(days) {
 
     const dEvents = (d.sources && d.sources['Events'] && d.sources['Events'].revenue) || 0;
     const dEventsCnt = (d.sources && d.sources['Events'] && d.sources['Events'].count) || 0;
+    const dRental = (d.sources && d.sources['Rental'] && d.sources['Rental'].revenue) || 0;
+    const dRentalCnt = (d.sources && d.sources['Rental'] && d.sources['Rental'].count) || 0;
     const dRenewals = (d.sources && d.sources['Renewals'] && d.sources['Renewals'].revenue) || (d.sources && d.sources['Yes'] && d.sources['Yes'].revenue) || 0;
     const dRenewalsCnt = (d.sources && d.sources['Renewals'] && d.sources['Renewals'].count) || (d.sources && d.sources['Yes'] && d.sources['Yes'].count) || 0;
     const dDir = (d.sources && d.sources['Direct Sale'] && d.sources['Direct Sale'].revenue) || 0;
@@ -111,6 +114,8 @@ function calcPeriodSums(days) {
     pureInsideCnt += dayPureInsCnt;
     eventsRev += dEvents;
     eventsCnt += dEventsCnt;
+    rentalRev += dRental;
+    rentalCnt += dRentalCnt;
     renewalsRev += dRenewals;
     renewalsCnt += dRenewalsCnt;
     directRev += dDir;
@@ -132,6 +137,7 @@ function calcPeriodSums(days) {
     insideRev, insideCnt,
     pureInsideRev, pureInsideCnt,
     eventsRev, eventsCnt,
+    rentalRev, rentalCnt,
     renewalsRev, renewalsCnt,
     directRev, directCnt,
     overlapRev, overlapCnt,
@@ -255,6 +261,7 @@ function buildEmailHtml(allData) {
   // Channels
   const SRC_C = {
     Events: '#6366f1',
+    Rental: '#14b8a6',
     Organic: '#10b981',
     Renewals: '#f59e0b',
     Upgrade: '#06b6d4',
@@ -266,6 +273,7 @@ function buildEmailHtml(allData) {
   const SRC_L = {
     Organic: '🤝 Inside Sales',
     Events: '🎤 Events',
+    Rental: '🏠 Rental',
     Renewals: '🔄 Renewals',
     Upgrade: '⬆️ Upgrades',
     'Self Subscription': '📱 Self Sub',
@@ -426,6 +434,7 @@ function buildEmailHtml(allData) {
     { name: '🎯 Blended AOV', wCur: fmt(wowCur.aov), wPrev: fmt(wowPrev.aov), wG: formatDeltaText(wowCur.aov, wowPrev.aov, true), mCur: fmt(momCur.aov), mPrev: fmt(momPrev.aov), mG: formatDeltaText(momCur.aov, momPrev.aov, true) },
     { name: '🤝 Inside Sales Revenue', wCur: fmt(wowCur.pureInsideRev), wPrev: fmt(wowPrev.pureInsideRev), wG: formatDeltaText(wowCur.pureInsideRev, wowPrev.pureInsideRev, true), mCur: fmt(momCur.pureInsideRev), mPrev: fmt(momPrev.pureInsideRev), mG: formatDeltaText(momCur.pureInsideRev, momPrev.pureInsideRev, true) },
     { name: '🎤 Events Revenue', wCur: fmt(wowCur.eventsRev), wPrev: fmt(wowPrev.eventsRev), wG: formatDeltaText(wowCur.eventsRev, wowPrev.eventsRev, true), mCur: fmt(momCur.eventsRev), mPrev: fmt(momPrev.eventsRev), mG: formatDeltaText(momCur.eventsRev, momPrev.eventsRev, true) },
+    { name: '🏠 Rental Revenue', wCur: fmt(wowCur.rentalRev), wPrev: fmt(wowPrev.rentalRev), wG: formatDeltaText(wowCur.rentalRev, wowPrev.rentalRev, true), mCur: fmt(momCur.rentalRev), mPrev: fmt(momPrev.rentalRev), mG: formatDeltaText(momCur.rentalRev, momPrev.rentalRev, true) },
     { name: '🔄 Renewals Revenue', wCur: fmt(wowCur.renewalsRev), wPrev: fmt(wowPrev.renewalsRev), wG: formatDeltaText(wowCur.renewalsRev, wowPrev.renewalsRev, true), mCur: fmt(momCur.renewalsRev), mPrev: fmt(momPrev.renewalsRev), mG: formatDeltaText(momCur.renewalsRev, momPrev.renewalsRev, true) },
     { name: '🛍️ Direct Sales (Self Serve) Rev', wCur: fmt(wowCur.directRev), wPrev: fmt(wowPrev.directRev), wG: formatDeltaText(wowCur.directRev, wowPrev.directRev, true), mCur: fmt(momCur.directRev), mPrev: fmt(momPrev.directRev), mG: formatDeltaText(momCur.directRev, momPrev.directRev, true) },
     { name: '🔀 Overlap Deals Revenue', wCur: fmt(wowCur.overlapRev), wPrev: fmt(wowPrev.overlapRev), wG: formatDeltaText(wowCur.overlapRev, wowPrev.overlapRev, true), mCur: fmt(momCur.overlapRev), mPrev: fmt(momPrev.overlapRev), mG: formatDeltaText(momCur.overlapRev, momPrev.overlapRev, true) },

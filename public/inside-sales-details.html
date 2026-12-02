@@ -598,6 +598,7 @@
       const to = p.get('to') || p.get('end');
       const dateParam = p.get('date');
       const sourceParam = p.get('source');
+      const planParam = p.get('plan');
 
       if (sourceParam) {
         if (sourceParam.toLowerCase() === 'inside sales' || sourceParam.toLowerCase() === 'organic') {
@@ -607,6 +608,12 @@
         }
         const sourceSel = document.getElementById('source-filter');
         if (sourceSel) sourceSel.value = selectedSource;
+      }
+
+      if (planParam) {
+        selectedPlan = planParam;
+        const planSel = document.getElementById('plan-filter');
+        if (planSel) planSel.value = selectedPlan;
       }
 
       if (dateParam) {

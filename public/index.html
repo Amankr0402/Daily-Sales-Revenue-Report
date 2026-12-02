@@ -2025,8 +2025,8 @@
     const sd = iso => new Date(iso + 'T00:00:00').toLocaleDateString('en-IN', { month: 'short', day: 'numeric' });
     const fd = iso => new Date(iso + 'T00:00:00').toLocaleDateString('en-IN', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
     const ini = n => n.split(' ').map(x => x[0]).join('').substring(0, 2).toUpperCase();
-    const SRC_C = { Events: '#6366f1', Organic: '#10b981', Renewals: '#f59e0b', Upgrade: '#06b6d4', 'Self Subscription': '#8b5cf6', 'Direct Sale': '#ec4899', 'Self Upgrade': '#8b5cf6' };
-    const SRC_L = { Organic: '🤝 Inside Sales', Events: '🎤 Events', Renewals: '🔄 Renewals', Upgrade: '⬆️ Upgrades', 'Self Subscription': '📱 Self Sub', 'Direct Sale': '🛍️ Direct Sale', 'Self Upgrade': '🚀 Self Upgrade' };
+    const SRC_C = { Events: '#6366f1', Rental: '#14b8a6', Organic: '#10b981', Renewals: '#f59e0b', Upgrade: '#06b6d4', 'Self Subscription': '#8b5cf6', 'Direct Sale': '#ec4899', 'Self Upgrade': '#8b5cf6' };
+    const SRC_L = { Organic: '🤝 Inside Sales', Events: '🎤 Events', Rental: '🏠 Rental', Renewals: '🔄 Renewals', Upgrade: '⬆️ Upgrades', 'Self Subscription': '📱 Self Sub', 'Direct Sale': '🛍️ Direct Sale', 'Self Upgrade': '🚀 Self Upgrade' };
     const PC = ['#6366f1', '#10b981', '#06b6d4', '#f59e0b', '#f43f5e', '#8b5cf6', '#fb923c'];
 
     let globalReportData = [];
@@ -2244,6 +2244,7 @@
       let insideRev = 0, insideCnt = 0;
       let pureInsideRev = 0, pureInsideCnt = 0;
       let eventsRev = 0, eventsCnt = 0;
+      let rentalRev = 0, rentalCnt = 0;
       let renewalsRev = 0, renewalsCnt = 0;
       let directRev = 0, directCnt = 0;
       let overlapRev = 0, overlapCnt = 0;
@@ -2267,7 +2268,7 @@
           if (s === 'Organic' || s === 'Upgrade' || s === 'No') {
             dayPureIns += rev;
             dayPureInsCnt += cnt;
-          } else if (s === 'Events' || s === 'Renewals' || s === 'Yes' || s === 'Direct Sale' || s === 'Self Upgrade' || s === 'Disputed Sales' || s === 'Colliding Sales' || s === 'Overlap Deals') {
+          } else if (s === 'Events' || s === 'Rental' || s === 'Renewals' || s === 'Yes' || s === 'Direct Sale' || s === 'Self Upgrade' || s === 'Disputed Sales' || s === 'Colliding Sales' || s === 'Overlap Deals') {
             // Handled as dedicated categories
           } else {
             dayOther += rev;
@@ -2277,6 +2278,9 @@
 
         const dEvents = (d.sources && d.sources['Events'] && d.sources['Events'].revenue) || 0;
         const dEventsCnt = (d.sources && d.sources['Events'] && d.sources['Events'].count) || 0;
+
+        const dRental = (d.sources && d.sources['Rental'] && d.sources['Rental'].revenue) || 0;
+        const dRentalCnt = (d.sources && d.sources['Rental'] && d.sources['Rental'].count) || 0;
 
         const dRenewals = (d.sources && d.sources['Renewals'] && d.sources['Renewals'].revenue) || (d.sources && d.sources['Yes'] && d.sources['Yes'].revenue) || 0;
         const dRenewalsCnt = (d.sources && d.sources['Renewals'] && d.sources['Renewals'].count) || (d.sources && d.sources['Yes'] && d.sources['Yes'].count) || 0;
@@ -2301,6 +2305,8 @@
         pureInsideCnt += dayPureInsCnt;
         eventsRev += dEvents;
         eventsCnt += dEventsCnt;
+        rentalRev += dRental;
+        rentalCnt += dRentalCnt;
         renewalsRev += dRenewals;
         renewalsCnt += dRenewalsCnt;
         directRev += dDir;
@@ -2322,6 +2328,7 @@
         insideRev, insideCnt,
         pureInsideRev, pureInsideCnt,
         eventsRev, eventsCnt,
+        rentalRev, rentalCnt,
         renewalsRev, renewalsCnt,
         directRev, directCnt,
         overlapRev, overlapCnt,
@@ -2589,6 +2596,7 @@
         { name: '🎯 Blended AOV', wCur: fmt(wowCur.aov), wPrev: fmt(wowPrev.aov), wG: formatDeltaText(wowCur.aov, wowPrev.aov, true), mCur: fmt(momCur.aov), mPrev: fmt(momPrev.aov), mG: formatDeltaText(momCur.aov, momPrev.aov, true) },
         { name: '🤝 Inside Sales Revenue', wCur: fmt(wowCur.pureInsideRev), wPrev: fmt(wowPrev.pureInsideRev), wG: formatDeltaText(wowCur.pureInsideRev, wowPrev.pureInsideRev, true), mCur: fmt(momCur.pureInsideRev), mPrev: fmt(momPrev.pureInsideRev), mG: formatDeltaText(momCur.pureInsideRev, momPrev.pureInsideRev, true) },
         { name: '🎤 Events Revenue', wCur: fmt(wowCur.eventsRev), wPrev: fmt(wowPrev.eventsRev), wG: formatDeltaText(wowCur.eventsRev, wowPrev.eventsRev, true), mCur: fmt(momCur.eventsRev), mPrev: fmt(momPrev.eventsRev), mG: formatDeltaText(momCur.eventsRev, momPrev.eventsRev, true) },
+        { name: '🏠 Rental Revenue', wCur: fmt(wowCur.rentalRev), wPrev: fmt(wowPrev.rentalRev), wG: formatDeltaText(wowCur.rentalRev, wowPrev.rentalRev, true), mCur: fmt(momCur.rentalRev), mPrev: fmt(momPrev.rentalRev), mG: formatDeltaText(momCur.rentalRev, momPrev.rentalRev, true) },
         { name: '🔄 Renewals Revenue', wCur: fmt(wowCur.renewalsRev), wPrev: fmt(wowPrev.renewalsRev), wG: formatDeltaText(wowCur.renewalsRev, wowPrev.renewalsRev, true), mCur: fmt(momCur.renewalsRev), mPrev: fmt(momPrev.renewalsRev), mG: formatDeltaText(momCur.renewalsRev, momPrev.renewalsRev, true) },
         { name: '🛍️ Direct Sales (Self Serve) Rev', wCur: fmt(wowCur.directRev), wPrev: fmt(wowPrev.directRev), wG: formatDeltaText(wowCur.directRev, wowPrev.directRev, true), mCur: fmt(momCur.directRev), mPrev: fmt(momPrev.directRev), mG: formatDeltaText(momCur.directRev, momPrev.directRev, true) },
         { name: '🔄 Overlap Deals Revenue', wCur: fmt(wowCur.overlapRev), wPrev: fmt(wowPrev.overlapRev), wG: formatDeltaText(wowCur.overlapRev, wowPrev.overlapRev, true), mCur: fmt(momCur.overlapRev), mPrev: fmt(momPrev.overlapRev), mG: formatDeltaText(momCur.overlapRev, momPrev.overlapRev, true) },
@@ -2734,6 +2742,9 @@
           } else if (src === 'Events') {
             // Events — clickable with events-details.html
             sgHtml += '<div class="src-pill clickable-pill" onclick="window.open(\'events-details.html?date=' + yd.date + '\', \'_blank\')" style="cursor:pointer;transition:all 0.2s ease;" title="Click to view Events deal details in a new tab"><div class="src-dot" style="background:' + c + ';box-shadow:0 0 6px ' + c + '88"></div><div><div class="src-name">' + l + ' <span style="font-size:11px;color:var(--primary);font-weight:800;">↗</span></div><div class="src-val">' + fmt(d.revenue) + '</div><div class="src-cnt">' + d.count + ' deal' + (d.count !== 1 ? 's' : '') + '</div></div></div>';
+          } else if (src === 'Rental') {
+            // Rental — clickable with inside-sales-details.html?plan=Rental
+            sgHtml += '<div class="src-pill clickable-pill" onclick="window.open(\'inside-sales-details.html?date=' + yd.date + '&plan=Rental\', \'_blank\')" style="cursor:pointer;transition:all 0.2s ease;" title="Click to view Rental deal details in a new tab"><div class="src-dot" style="background:' + c + ';box-shadow:0 0 6px ' + c + '88"></div><div><div class="src-name">' + l + ' <span style="font-size:11px;color:var(--primary);font-weight:800;">↗</span></div><div class="src-val">' + fmt(d.revenue) + '</div><div class="src-cnt">' + d.count + ' deal' + (d.count !== 1 ? 's' : '') + '</div></div></div>';
           } else if (src === 'Self Upgrade') {
             // Self Upgrade — clickable with self-upgrade-details.html
             sgHtml += '<div class="src-pill clickable-pill" onclick="window.open(\'self-upgrade-details.html?date=' + yd.date + '\', \'_blank\')" style="border-color: rgba(139, 92, 246, 0.4); background: rgba(139, 92, 246, 0.08); cursor: pointer; transition: all 0.2s ease;" title="Click to view Self Upgrade deal details in a new tab"><div class="src-dot" style="background:#8b5cf6;box-shadow:0 0 6px #8b5cf688"></div><div><div class="src-name">🚀 Self Upgrade <span style="font-size:11px;color:var(--primary);font-weight:800;">↗</span></div><div class="src-val">' + fmt(d.revenue) + '</div><div class="src-cnt">' + d.count + ' deal' + (d.count !== 1 ? 's' : '') + '</div></div></div>';

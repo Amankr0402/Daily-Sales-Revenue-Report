@@ -411,7 +411,8 @@ async function syncSalesData() {
       addedCount++;
 
       const cleanPlan = plan || 'Annual Max';
-      const cleanSource = source || 'Organic';
+      const isRentalPlan = cleanPlan.toLowerCase().includes('rental');
+      const cleanSource = isRentalPlan ? 'Rental' : (source || 'Organic');
       const rawCustomer = (cols[5] && cols[5].toLowerCase() !== 'no' && cols[5].toLowerCase() !== 'yes') ? cols[5] : (cols[9] || '');
       const cleanCustomer = rawCustomer || (phone ? `Customer (${phone.slice(-4)})` : 'Customer');
 

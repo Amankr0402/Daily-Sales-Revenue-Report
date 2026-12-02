@@ -478,8 +478,8 @@ const fmtK = n => { n=Math.round(n||0); if(n>=100000) return '\u20b9'+(n/100000)
 const sd = iso => new Date(iso+'T00:00:00').toLocaleDateString('en-IN',{month:'short',day:'numeric'});
 const fd = iso => new Date(iso+'T00:00:00').toLocaleDateString('en-IN',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
 const ini = n => n.split(' ').map(x=>x[0]).join('').substring(0,2).toUpperCase();
-const SRC_C = {Events:'#6366f1',Organic:'#10b981',Renewals:'#f59e0b',Upgrade:'#06b6d4','Self Subscription':'#8b5cf6','Direct Sale':'#ec4899'};
-const SRC_L = {Organic:'🤝 Inside Sales',Events:'🎤 Events',Renewals:'🔄 Renewals',Upgrade:'⬆️ Upgrades','Self Subscription':'📱 Self Sub','Direct Sale':'🛍️ Direct Sale'};
+const SRC_C = {Events:'#6366f1',Rental:'#14b8a6',Organic:'#10b981',Renewals:'#f59e0b',Upgrade:'#06b6d4','Self Subscription':'#8b5cf6','Direct Sale':'#ec4899'};
+const SRC_L = {Organic:'🤝 Inside Sales',Events:'🎤 Events',Rental:'🏠 Rental',Renewals:'🔄 Renewals',Upgrade:'⬆️ Upgrades','Self Subscription':'📱 Self Sub','Direct Sale':'🛍️ Direct Sale'};
 const PC = ['#6366f1','#10b981','#06b6d4','#f59e0b','#f43f5e','#8b5cf6','#fb923c'];
 
 let globalReportData = [];
@@ -732,6 +732,8 @@ async function init() {
         sgHtml += '<div class="src-pill clickable-pill" onclick="window.open(&apos;inside-sales-details.html?filter=yesterday&source=Upgrade&apos;, &apos;_blank&apos;)" style="cursor:pointer;transition:all 0.2s ease;" title="Click to view Upgrades deal details in a new tab"><div class="src-dot" style="background:'+c+';box-shadow:0 0 6px '+c+'88"></div><div><div class="src-name">'+l+' <span style="font-size:11px;color:var(--primary);font-weight:800;">↗</span></div><div class="src-val">'+fmt(d.revenue)+'</div><div class="src-cnt">'+d.count+' deal'+(d.count!==1?'s':'')+'</div></div></div>';
       } else if (src === 'Events') {
         sgHtml += '<div class="src-pill clickable-pill" onclick="window.open(&apos;events-details.html?filter=yesterday&apos;, &apos;_blank&apos;)" style="cursor:pointer;transition:all 0.2s ease;" title="Click to view Events deal details in a new tab"><div class="src-dot" style="background:'+c+';box-shadow:0 0 6px '+c+'88"></div><div><div class="src-name">'+l+' <span style="font-size:11px;color:var(--primary);font-weight:800;">↗</span></div><div class="src-val">'+fmt(d.revenue)+'</div><div class="src-cnt">'+d.count+' deal'+(d.count!==1?'s':'')+'</div></div></div>';
+      } else if (src === 'Rental') {
+        sgHtml += '<div class="src-pill clickable-pill" onclick="window.open(&apos;inside-sales-details.html?date=' + yd.date + '&plan=Rental&apos;, &apos;_blank&apos;)" style="cursor:pointer;transition:all 0.2s ease;" title="Click to view Rental deal details in a new tab"><div class="src-dot" style="background:'+c+';box-shadow:0 0 6px '+c+'88"></div><div><div class="src-name">'+l+' <span style="font-size:11px;color:var(--primary);font-weight:800;">↗</span></div><div class="src-val">'+fmt(d.revenue)+'</div><div class="src-cnt">'+d.count+' deal'+(d.count!==1?'s':'')+'</div></div></div>';
       } else {
         sgHtml += '<div class="src-pill"><div class="src-dot" style="background:'+c+';box-shadow:0 0 6px '+c+'88"></div><div><div class="src-name">'+l+'</div><div class="src-val">'+fmt(d.revenue)+'</div><div class="src-cnt">'+d.count+' deal'+(d.count!==1?'s':'')+'</div></div></div>';
       }
