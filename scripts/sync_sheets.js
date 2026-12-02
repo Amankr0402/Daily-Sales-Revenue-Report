@@ -16,6 +16,7 @@ const fs = require('fs');
 const path = require('path');
 
 const SPREADSHEET_ID = process.env.GOOGLE_SPREADSHEET_ID || '1owfB7wTbt19N449iqAv26pnmUNUSIN5Fh27v5aKWEHM';
+const SPREADSHEET_ID_DEC = process.env.DECEMBER_SPREADSHEET_ID || '1HR79PiHD2QM5MfwjmC-H10dY-dhS5C0_rGI15KTCUek';
 const SPREADSHEET_ID_NOV = process.env.NOVEMBER_SPREADSHEET_ID || process.env.SECONDARY_SPREADSHEET_ID || '1zqo0qcMQDuSJK5UXyvVS2FD6_yprRyJwmk997Fjl7UM';
 const SPREADSHEET_ID_OCT = process.env.OCTOBER_SPREADSHEET_ID || '1AX5q7H8Umh__14_P-Ugs_8fVmYeyKN1uIlreSvTNvM4';
 const SPREADSHEET_ID_SEP = process.env.SEPTEMBER_SPREADSHEET_ID || '10j9ilpBqcVAyatDryXl5_33pducazaNOVOm-RYI9yV8';
@@ -385,9 +386,15 @@ async function syncSalesData() {
       const isoDate = parseDate(rawDate, expectedMonth);
       if (!isoDate || isoDate.length !== 10 || isoDate >= todayIST) continue;
 
-      // STRICT LOCK: Only November Go Getters sheet can provide deals for November (2026-11-01 onwards)!
-      // Never allow Master archive or older monthly sheets to inject or pollute November deals.
-      if (isoDate >= '2026-11-01' && label !== 'November Go Getters') {
+      // STRICT LOCK: Each monthly Go Getters sheet only provides deals for its own month!
+      // Never allow Master archive or older monthly sheets to inject or pollute Nov/Dec deals.
+      if (isoDate >= '2026-12-01' && label !== 'December Go Getters') {
+        continue;
+      }
+      if (label === 'December Go Getters' && !isoDate.startsWith('2026-12')) {
+        continue;
+      }
+      if (isoDate >= '2026-11-01' && isoDate < '2026-12-01' && label !== 'November Go Getters') {
         continue;
       }
       if (label === 'November Go Getters' && !isoDate.startsWith('2026-11')) {
@@ -475,14 +482,35 @@ async function syncSalesData() {
     console.log(`📊 [${label}] Processed ${lines.length - 2} rows: ${addedCount} deals added, ${skippedCount} duplicates skipped.`);
   }
 
-  // 1. Fetch November Go Getters sheet (Active live month)
+  // 0. Fetch December Go Getters sheet (Active live month)
+  let sheetDecCSV = '';
+  if (SPREADSHEET_ID_DEC) {
+    try {
+      console.log(`📡 Fetching December Go Getters sheet (${SPREADSHEET_ID_DEC})...`);
+      sheetDecCSV = await fetchSheetCSV(SPREADSHEET_ID_DEC, 'Sales/Rev (Auto)');
+      if (sheetDecCSV && sheetDecCSV.length > 50 && !sheetDecCSV.includes('<!DOCTYPE html>')) {
+        fs.writeFileSync(SECONDARY_SHEET_CACHE_FILE, stripTestPhonesFromCSV(sheetDecCSV), 'utf-8');
+        console.log(`✅ Cached Secondary Sales Sheet (Dec) to ${SECONDARY_SHEET_CACHE_FILE}`);
+        const sheetDecLines = sheetDecCSV.split('\n').map(l => l.trim()).filter(Boolean);
+        processSheetRows(sheetDecLines, 'December Go Getters', 12);
+      } else {
+        console.warn('⚠️ Warning: December sheet returned empty or unauthorized HTML page (ensure Google Sheet is shared with "Anyone with the link can view").');
+      }
+    } catch (sheetDecErr) {
+      console.warn('⚠️ Warning: Could not fetch December Go Getters sheet:', sheetDecErr.message);
+    }
+  }
+
+  // 1. Fetch November Go Getters sheet (Previous month)
   let sheetNovCSV = '';
   try {
     console.log(`📡 Fetching November Go Getters sheet (${SPREADSHEET_ID_NOV})...`);
     sheetNovCSV = await fetchSheetCSV(SPREADSHEET_ID_NOV, 'Sales/Rev (Auto)');
     if (sheetNovCSV && sheetNovCSV.length > 50 && !sheetNovCSV.includes('<!DOCTYPE html>')) {
-      fs.writeFileSync(SECONDARY_SHEET_CACHE_FILE, stripTestPhonesFromCSV(sheetNovCSV), 'utf-8');
-      console.log(`✅ Cached Secondary Sales Sheet to ${SECONDARY_SHEET_CACHE_FILE}`);
+      if (!sheetDecCSV || sheetDecCSV.length <= 50 || sheetDecCSV.includes('<!DOCTYPE html>')) {
+        fs.writeFileSync(SECONDARY_SHEET_CACHE_FILE, stripTestPhonesFromCSV(sheetNovCSV), 'utf-8');
+        console.log(`✅ Cached Secondary Sales Sheet (Nov) to ${SECONDARY_SHEET_CACHE_FILE}`);
+      }
       const sheetNovLines = sheetNovCSV.split('\n').map(l => l.trim()).filter(Boolean);
       processSheetRows(sheetNovLines, 'November Go Getters', 11);
     } else {
@@ -492,12 +520,16 @@ async function syncSalesData() {
     console.warn('⚠️ Warning: Could not fetch November Go Getters sheet:', sheetNovErr.message);
   }
 
-  // 1b. Fetch Attendance Roster sheets (combines October & November rosters)
+  // 1b. Fetch Attendance Roster sheets (combines October, November & December rosters)
   let rosterByDate = {};
   try {
-    console.log('📡 Fetching Attendance Rosters (Nov & Oct)...');
+    console.log('📡 Fetching Attendance Rosters (Dec, Nov & Oct)...');
+    let rosterDecCSV = '';
     let rosterNovCSV = '';
     let rosterOctCSV = '';
+    try {
+      rosterDecCSV = await fetchURLWithRedirect(`https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID_DEC}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent('Attendence Roaster')}`);
+    } catch (_) {}
     try {
       rosterNovCSV = await fetchURLWithRedirect(`https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID_NOV}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent('Attendence Roaster')}`);
     } catch (_) {}
@@ -507,13 +539,17 @@ async function syncSalesData() {
 
     const rosterOct = (rosterOctCSV && rosterOctCSV.length > 50 && !rosterOctCSV.includes('<!DOCTYPE html>')) ? parseRosterCSV(rosterOctCSV) : {};
     const rosterNov = (rosterNovCSV && rosterNovCSV.length > 50 && !rosterNovCSV.includes('<!DOCTYPE html>')) ? parseRosterCSV(rosterNovCSV) : {};
-    rosterByDate = { ...rosterOct, ...rosterNov };
+    const rosterDec = (rosterDecCSV && rosterDecCSV.length > 50 && !rosterDecCSV.includes('<!DOCTYPE html>')) ? parseRosterCSV(rosterDecCSV) : {};
+    rosterByDate = { ...rosterOct, ...rosterNov, ...rosterDec };
 
-    if (rosterNovCSV && rosterNovCSV.length > 50 && !rosterNovCSV.includes('<!DOCTYPE html>')) {
+    if (rosterDecCSV && rosterDecCSV.length > 50 && !rosterDecCSV.includes('<!DOCTYPE html>')) {
+      fs.writeFileSync(ATTENDANCE_ROSTER_FILE, rosterDecCSV, 'utf-8');
+      console.log(`✅ Cached December Attendance Roster to ${ATTENDANCE_ROSTER_FILE}`);
+    } else if (rosterNovCSV && rosterNovCSV.length > 50 && !rosterNovCSV.includes('<!DOCTYPE html>')) {
       fs.writeFileSync(ATTENDANCE_ROSTER_FILE, rosterNovCSV, 'utf-8');
       console.log(`✅ Cached November Attendance Roster to ${ATTENDANCE_ROSTER_FILE}`);
     }
-    console.log(`✅ Merged Attendance Roster: ${Object.keys(rosterByDate).length} dates active (Oct: ${Object.keys(rosterOct).length}, Nov: ${Object.keys(rosterNov).length})`);
+    console.log(`✅ Merged Attendance Roster: ${Object.keys(rosterByDate).length} dates active (Oct: ${Object.keys(rosterOct).length}, Nov: ${Object.keys(rosterNov).length}, Dec: ${Object.keys(rosterDec).length})`);
   } catch (rosterErr) {
     console.warn('⚠️ Warning: Could not fetch Attendance Roster:', rosterErr.message);
   }
@@ -575,7 +611,8 @@ async function syncSalesData() {
       const cols = parseCSVLine(line).map(c => c.replace(/^"|"$/g, '').trim());
       const d = parseDate(cols[1], expectedMonth);
       if (!d || d >= todayIST) return;
-      if (d >= '2026-11-01' && sheetTag !== 'NovemberSheet') return;
+      if (d >= '2026-12-01' && sheetTag !== 'DecemberSheet') return;
+      if (d >= '2026-11-01' && d < '2026-12-01' && sheetTag !== 'NovemberSheet') return;
       const phone = (cols[2] || '').replace(/\D/g, '').slice(-10);
       if (isTestPhone(phone) || lineContainsTestPhone(line)) return;
       const agent = (cols[3] || '').trim().toLowerCase();
@@ -586,6 +623,14 @@ async function syncSalesData() {
       allEvRows.push(`${line},"${sheetTag}"`);
     };
 
+    if (typeof sheetDecCSV === 'string' && sheetDecCSV && !sheetDecCSV.includes('<!DOCTYPE html>')) {
+      const linesDec = sheetDecCSV.split('\n').map(l => l.trim()).filter(Boolean);
+      for (let i = 2; i < linesDec.length; i++) {
+        if (linesDec[i].toLowerCase().includes('event')) {
+          addEventRow(linesDec[i], 'DecemberSheet', 12);
+        }
+      }
+    }
     if (typeof sheetNovCSV === 'string' && sheetNovCSV && !sheetNovCSV.includes('<!DOCTYPE html>')) {
       const linesNov = sheetNovCSV.split('\n').map(l => l.trim()).filter(Boolean);
       for (let i = 2; i < linesNov.length; i++) {
