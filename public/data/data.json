@@ -58394,9 +58394,9 @@
   },
   {
     "date": "2026-07-12",
-    "totalRevenue": 296982,
-    "salesCount": 27,
-    "transactions": 27,
+    "totalRevenue": 285982,
+    "salesCount": 26,
+    "transactions": 26,
     "highestSale": {
       "amount": 17073,
       "agent": "Self Serve",
@@ -58431,10 +58431,6 @@
         "revenue": 11000,
         "count": 1
       },
-      "Kausturi Roy Chowdhury": {
-        "revenue": 11000,
-        "count": 1
-      },
       "Sneha Anand": {
         "revenue": 5500,
         "count": 1
@@ -58450,8 +58446,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 278322,
-        "count": 23
+        "revenue": 267322,
+        "count": 22
       },
       "Quarterly Max": {
         "revenue": 4500,
@@ -58468,8 +58464,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 186500,
-        "count": 18
+        "revenue": 175500,
+        "count": 17
       },
       "Events": {
         "revenue": 41128,
@@ -58499,7 +58495,6 @@
       "Prasoon Dixit",
       "Tanveer Ahmed",
       "Chhaya Patel",
-      "Kausturi Roy Chowdhury",
       "Sneha Anand",
       "Shikha Singh",
       "Prerak Bhavsar"
@@ -60387,9 +60382,9 @@
   },
   {
     "date": "2026-07-25",
-    "totalRevenue": 280874,
-    "salesCount": 33,
-    "transactions": 33,
+    "totalRevenue": 276374,
+    "salesCount": 32,
+    "transactions": 32,
     "highestSale": {
       "amount": 17073,
       "agent": "Self Serve",
@@ -60428,10 +60423,6 @@
         "revenue": 37500,
         "count": 4
       },
-      "Kush Shah": {
-        "revenue": 4500,
-        "count": 1
-      },
       "Jivesh Harde": {
         "revenue": 22000,
         "count": 2
@@ -60455,8 +60446,8 @@
         "count": 23
       },
       "Quarterly Max": {
-        "revenue": 26500,
-        "count": 6
+        "revenue": 22000,
+        "count": 5
       },
       "Quarterly Plus": {
         "revenue": 9020,
@@ -60473,8 +60464,8 @@
         "count": 2
       },
       "Organic": {
-        "revenue": 167583,
-        "count": 20
+        "revenue": 163083,
+        "count": 19
       },
       "Events": {
         "revenue": 68504,
@@ -60505,7 +60496,6 @@
       "Prerak Bhavsar",
       "Prasoon Dixit",
       "Vivek Shah",
-      "Kush Shah",
       "Jivesh Harde",
       "Vikas Poonia",
       "Shivani Gupta",
@@ -65184,9 +65174,9 @@
   },
   {
     "date": "2026-08-22",
-    "totalRevenue": 273470,
-    "salesCount": 28,
-    "transactions": 28,
+    "totalRevenue": 261470,
+    "salesCount": 27,
+    "transactions": 27,
     "highestSale": {
       "amount": 13573,
       "agent": "Honey Talreja",
@@ -65221,10 +65211,6 @@
         "revenue": 12000,
         "count": 1
       },
-      "Sneha Anand": {
-        "revenue": 20537,
-        "count": 2
-      },
       "Shikha Singh": {
         "revenue": 22000,
         "count": 2
@@ -65235,6 +65221,10 @@
       },
       "Shubham Rai": {
         "revenue": 3000,
+        "count": 1
+      },
+      "Sneha Anand": {
+        "revenue": 8537,
         "count": 1
       },
       "Jivesh Harde": {
@@ -65252,8 +65242,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 235505,
-        "count": 21
+        "revenue": 223505,
+        "count": 20
       },
       "Quarterly Max": {
         "revenue": 15425,
@@ -65270,8 +65260,8 @@
         "count": 2
       },
       "Organic": {
-        "revenue": 193537,
-        "count": 19
+        "revenue": 181537,
+        "count": 18
       },
       "Events": {
         "revenue": 22000,
@@ -65341,10 +65331,10 @@
       "Honey Talreja",
       "Naveen Suwalka",
       "Preyashi Roy",
-      "Sneha Anand",
       "Shikha Singh",
       "Amol Landge",
       "Shubham Rai",
+      "Sneha Anand",
       "Jivesh Harde",
       "Tashrifa Ruhani Saikia",
       "Neeru Yadav"
