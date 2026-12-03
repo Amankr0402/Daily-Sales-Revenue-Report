@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"185,816",,,17,
+,,,,"319,818",,,31,
 1,12/1/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,12/1/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,12/1/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -14,25 +14,25 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 12,12/1/2026,8639625372,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
 13,12/1/2026,9032620458,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
 14,12/2/2026,7506053360,Prerak Bhavsar,"11,000",No,Annual Max,1,Organic
-15,12/2/2026,8879296943,Rani Singh,"19,571",No,Annual Max,1,Organic
-16,12/2/2026,,,,,,,
-17,12/2/2026,,,,,,,
-18,12/2/2026,,,,,,,
-19,12/2/2026,,,,,,,
-20,12/2/2026,,,,,,,
-21,12/2/2026,,,,,,,
-22,12/2/2026,,,,,,,
-23,12/2/2026,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
+15,12/2/2026,8879296943,Rani Singh,"3,000",No,Annual Max,1,Organic
+16,12/2/2026,9768512221,Jivesh Harde,"11,000",No,Annual Max,1,Organic
+17,12/2/2026,9953764284,Prerak Bhavsar,"14,000",No,Annual Max,1,Organic
+18,12/2/2026,9769746568,Honey Talreja,"18,000",No,Annual Max,2,Organic
+19,12/2/2026,9971510317,Rohit Jain,"12,000",No,Annual Max,1,Organic
+20,12/2/2026,9894057122,Preyashi Roy,"12,000",No,Annual Max,1,Organic
+21,12/2/2026,9895191166,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
+22,12/2/2026,8285813948,Amol Landge,"11,000",No,Annual Max,1,Renewals
+23,12/2/2026,9725299016,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
+24,12/2/2026,8431112148,Amol Landge,"5,000",No,Quarterly Max,0.5,Renewals
+25,12/2/2026,8490011483,Vikas Poonia,"11,000",No,Annual Max,1,Renewals
+26,12/2/2026,7532892952,Chhaya Patel,"5,000",No,Quarterly Max,0.5,Organic
+27,12/2/2026,9650009994,Shivaram Nimmala,"9,000",No,Annual Max,1,Organic
+28,12/2/2026,8769245123,,"11,000",No,Annual Max,1,Organic
+29,12/2/2026,,,,,,,
+30,12/2/2026,,,,,,,
+31,12/2/2026,,,,,,,
+32,12/2/2026,,,,,,,
+33,12/2/2026,,,,,,,
 FALSE,,,,,,,,
 FALSE,,,,,,,,
 FALSE,,,,,,,,
