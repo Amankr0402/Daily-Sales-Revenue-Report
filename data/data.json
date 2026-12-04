@@ -58666,9 +58666,9 @@
   },
   {
     "date": "2026-07-14",
-    "totalRevenue": 272893,
-    "salesCount": 27,
-    "transactions": 27,
+    "totalRevenue": 283393,
+    "salesCount": 28,
+    "transactions": 28,
     "highestSale": {
       "amount": 13573,
       "agent": "Self Serve",
@@ -58684,8 +58684,8 @@
         "count": 6
       },
       "Honey Talreja": {
-        "revenue": 37000,
-        "count": 4
+        "revenue": 47500,
+        "count": 5
       },
       "Jivesh Harde": {
         "revenue": 11000,
@@ -58726,8 +58726,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 264137,
-        "count": 25
+        "revenue": 274637,
+        "count": 26
       },
       "Quarterly Plus": {
         "revenue": 3000,
@@ -58740,8 +58740,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 157092,
-        "count": 15
+        "revenue": 167592,
+        "count": 16
       },
       "Renewals": {
         "revenue": 62256,
@@ -84435,9 +84435,9 @@
     "userBreakdown": {
       "signups": 372,
       "otpVerified": 340,
-      "serviceable": 274,
-      "serviceableWithPct": "274 (73.7%)",
-      "serviceablePct": "73.7%"
+      "serviceable": 275,
+      "serviceableWithPct": "275 (73.9%)",
+      "serviceablePct": "73.9%"
     },
     "directSaleCSV": {
       "count": 1,
@@ -84501,10 +84501,7 @@
       "Gaurav Kala",
       "Vikas Poonia",
       "Rohit Jain",
-      "Shivendra Singh Tomar",
       "Tanveer Ahmed",
-      "Vivek Shah",
-      "Kausturi Roy Chowdhury",
       "Neeru Yadav"
     ],
     "refundsLast7Days": {
@@ -84537,9 +84534,9 @@
   },
   {
     "date": "2026-12-03",
-    "totalRevenue": 138549.69,
-    "salesCount": 13,
-    "transactions": 13,
+    "totalRevenue": 149549.69,
+    "salesCount": 14,
+    "transactions": 14,
     "highestSale": {
       "amount": 16587,
       "agent": "Self Serve",
@@ -84569,20 +84566,28 @@
       "Vikas Poonia": {
         "revenue": 12216,
         "count": 1
+      },
+      "Jivesh Harde": {
+        "revenue": 0,
+        "count": 0
+      },
+      "Tanveer Ahmed": {
+        "revenue": 11000,
+        "count": 1
       }
     },
     "plans": {
       "Annual Max": {
-        "revenue": 85295,
-        "count": 7
+        "revenue": 96295,
+        "count": 8
       },
       "Quarterly Max": {
         "revenue": 17000,
         "count": 3
       },
       "Annual Plus": {
-        "revenue": 19667.690000000002,
-        "count": 2
+        "revenue": 8376,
+        "count": 1
       },
       "play-max-annually": {
         "revenue": 16587,
@@ -84591,14 +84596,14 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 73700,
-        "count": 7
+        "revenue": 84700,
+        "count": 8
       },
       "Renewals": {
         "revenue": 36971,
         "count": 4
       },
-      "Direct Sale": {
+      "Overlap Deals": {
         "revenue": 11291.69,
         "count": 1
       },
@@ -84618,6 +84623,48 @@
       "count": 1,
       "revenue": 11291.69
     },
+    "collidingDeals": [
+      {
+        "date": "2026-12-03",
+        "rawDate": "03/12/2026 21:53",
+        "customerName": "BALAKAVI PADMAJA",
+        "phone": "8309615020",
+        "agent": "Jivesh Harde",
+        "insideRevenue": 11825,
+        "revenue": 11291.69,
+        "directRevenue": 11291.69,
+        "plan": "Annual Plus",
+        "source": "Organic",
+        "directOrderId": "66b64054-6d2b-445c-8ed9-3e30cea84f9e",
+        "directUserId": "UR553981",
+        "disputeNote": "Logged by Inside Sales agent (Jivesh Harde) for ₹11825 and also completed on Direct Portal for ₹11291.69"
+      }
+    ],
+    "disputedDeals": [
+      {
+        "date": "2026-12-03",
+        "rawDate": "03/12/2026 21:53",
+        "customerName": "BALAKAVI PADMAJA",
+        "phone": "8309615020",
+        "agent": "Jivesh Harde",
+        "insideRevenue": 11825,
+        "revenue": 11291.69,
+        "directRevenue": 11291.69,
+        "plan": "Annual Plus",
+        "source": "Organic",
+        "directOrderId": "66b64054-6d2b-445c-8ed9-3e30cea84f9e",
+        "directUserId": "UR553981",
+        "disputeNote": "Logged by Inside Sales agent (Jivesh Harde) for ₹11825 and also completed on Direct Portal for ₹11291.69"
+      }
+    ],
+    "collidingTotal": {
+      "count": 1,
+      "revenue": 11291.69
+    },
+    "disputedTotal": {
+      "count": 1,
+      "revenue": 11291.69
+    },
     "deliveryFee": {
       "transactions": 1,
       "charge": 100,
@@ -84625,9 +84672,9 @@
       "total": 118
     },
     "missedLeads": {
-      "Connected": 172,
-      "Interested": 84,
-      "Paise Dega": 16
+      "Connected": 222,
+      "Interested": 94,
+      "Paise Dega": 25
     },
     "refunds": {
       "count": 7,
@@ -84711,8 +84758,8 @@
       "count": 23
     },
     "newUsers7d": 2787,
-    "newUsersYesterday": 366,
-    "activeSubs": 5358,
+    "newUsersYesterday": 277,
+    "activeSubs": 5361,
     "newSubs7d": 170,
     "teleCrmLeads": 333,
     "subsEnding5d": 69,
@@ -84720,26 +84767,26 @@
     "subsExpiringToday": 6,
     "planExpiringNoOrder": 1,
     "planExpNoOrder": 2433,
-    "activeSubNoOrder": 115,
+    "activeSubNoOrder": 108,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 34,
-      "Orders Placed": 34,
-      "Orders - CONFIRMED": 29,
-      "Orders Confirmed": 29,
+      "Orders - PLACED": 19,
+      "Orders Placed": 19,
+      "Orders - CONFIRMED": 19,
+      "Orders Confirmed": 19,
       "Orders - READY_TO_SHIP": 2,
       "Orders Ready to Ship": 2,
-      "Orders - SHIPPED": 4,
-      "Orders Shipped": 4,
-      "Orders - Not Delivered": 71,
-      "Orders Not Delivered": 69
+      "Orders - SHIPPED": 7,
+      "Orders Shipped": 7,
+      "Orders - Not Delivered": 48,
+      "Orders Not Delivered": 47
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 208,
-      "New Subscribers Orders that have been Delivered": 137,
-      "New Subscribers Orders yet to be Delivered": 71,
-      "New Subscribers Orders yet to be Delivered & Delayed": 8
+      "New Subscribers Orders that have been Delivered": 160,
+      "New Subscribers Orders yet to be Delivered": 48,
+      "New Subscribers Orders yet to be Delivered & Delayed": 10
     },
-    "teleCrmServiceableLeads": 254,
+    "teleCrmServiceableLeads": 253,
     "selfUpgrade": {
       "totalCount": 1,
       "totalRevenue": 16587,

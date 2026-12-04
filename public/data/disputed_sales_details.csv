@@ -1,4 +1,5 @@
 date,customer_name,phone,agent,inside_revenue,direct_revenue,plan,source,direct_order_id,direct_user_id,dispute_note
+"2026-12-03","BALAKAVI PADMAJA","8309615020","Jivesh Harde",11825,11291.69,"Annual Plus","Organic","66b64054-6d2b-445c-8ed9-3e30cea84f9e","UR553981","Logged by Inside Sales agent (Jivesh Harde) for ₹11825 and also completed on Direct Portal for ₹11291.69"
 "2026-12-01","Megha Varshney","7838925136","Shivani Gupta",12000,12000,"Annual Max","Organic","e1e8fc88-7c0b-4810-bbe1-b5f6b44b1523","UR563892","Logged by Inside Sales agent (Shivani Gupta) for ₹12000 and also completed on Direct Portal for ₹12000"
 "2026-12-01","Priya Yogi","8450949059","Tanveer Ahmed",7099,7099,"Quarterly Max","Organic","1e59141c-5552-4415-818c-da4cbb511638","UR562773","Logged by Inside Sales agent (Tanveer Ahmed) for ₹7099 and also completed on Direct Portal for ₹7099"
 "2026-12-01","Sai Pradeep Potturu","9985243543","Shivani Gupta",12000,12000,"Annual Max","Organic","1e9c9d8e-9115-4b5e-9967-8504c012cf1d","UR563808","Logged by Inside Sales agent (Shivani Gupta) for ₹12000 and also completed on Direct Portal for ₹12000"
