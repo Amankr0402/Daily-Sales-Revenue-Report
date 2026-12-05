@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"744,395",,,68.5,
+,,,,"839,114",,,76.5,
 1,12/1/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,12/1/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,12/1/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -66,13 +66,13 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 64,12/5/2026,7062311444,Shivani Gupta,"4,500",No,Annual Max,1,Upgrade
 65,12/5/2026,9824645899,Shivani Gupta,"6,000",Yes,Annual Max,0.5,Organic
 66,12/5/2026,9824645899,Honey Talreja,"6,000",Yes,Annual Max,0.5,Organic
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
+67,12/5/2026,7990572171,Honey Talreja,"19,573",No,Annual Max,2,Organic
+68,12/5/2026,8472965985,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
+69,12/5/2026,9599439588,Honey Talreja,"12,000",No,Annual Max,1,Organic
+70,12/5/2026,6200663766,Vivek Shah,"12,000",No,Annual Max,1,Organic
+71,12/5/2026,9879280055,Yuvraj Singh Dodiya,"9,786",Yes,Annual Max,1,Organic
+72,12/5/2026,9879280055,Honey Talreja,"9,787",Yes,Annual Max,1,Organic
+73,12/5/2026,9023286880,Jivesh Harde,"19,573",No,Annual Max,1,Organic
 FALSE,,,,,,,,
 FALSE,,,,,,,,
 FALSE,,,,,,,,
