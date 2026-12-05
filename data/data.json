@@ -60753,9 +60753,9 @@
   },
   {
     "date": "2026-07-27",
-    "totalRevenue": 286152.5,
-    "salesCount": 27,
-    "transactions": 27,
+    "totalRevenue": 275152.5,
+    "salesCount": 26,
+    "transactions": 26,
     "highestSale": {
       "amount": 15763.5,
       "agent": "Self Serve",
@@ -60767,8 +60767,8 @@
         "count": 2
       },
       "Honey Talreja": {
-        "revenue": 54000,
-        "count": 5
+        "revenue": 43000,
+        "count": 4
       },
       "Prerak Bhavsar": {
         "revenue": 19500,
@@ -60809,8 +60809,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 276575.5,
-        "count": 25
+        "revenue": 265575.5,
+        "count": 24
       },
       "Annual Mini": {
         "revenue": 5000,
@@ -60823,8 +60823,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 194092,
-        "count": 18
+        "revenue": 183092,
+        "count": 17
       },
       "Renewals": {
         "revenue": 48504,
@@ -61376,9 +61376,9 @@
   },
   {
     "date": "2026-08-01",
-    "totalRevenue": 473538,
-    "salesCount": 49,
-    "transactions": 49,
+    "totalRevenue": 459038,
+    "salesCount": 48,
+    "transactions": 48,
     "highestSale": {
       "amount": 17073,
       "agent": "Self Serve",
@@ -61425,10 +61425,6 @@
         "revenue": 12000,
         "count": 1
       },
-      "Vivek Shah": {
-        "revenue": 14500,
-        "count": 1
-      },
       "Kush Shah": {
         "revenue": 11000,
         "count": 1
@@ -61436,8 +61432,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 399282,
-        "count": 34
+        "revenue": 384782,
+        "count": 33
       },
       "Annual Mini": {
         "revenue": 5032,
@@ -61454,8 +61450,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 103248,
-        "count": 10
+        "revenue": 88748,
+        "count": 9
       },
       "Events": {
         "revenue": 206752,
@@ -61602,7 +61598,6 @@
       "Kausturi Roy Chowdhury",
       "Shivani Gupta",
       "Shubham Rai",
-      "Vivek Shah",
       "Kush Shah"
     ],
     "refundsLast7Days": {
@@ -65175,9 +65170,9 @@
   },
   {
     "date": "2026-08-22",
-    "totalRevenue": 273470,
-    "salesCount": 28,
-    "transactions": 28,
+    "totalRevenue": 262470,
+    "salesCount": 27,
+    "transactions": 27,
     "highestSale": {
       "amount": 13573,
       "agent": "Honey Talreja",
@@ -65232,10 +65227,6 @@
         "revenue": 11000,
         "count": 1
       },
-      "Tashrifa Ruhani Saikia": {
-        "revenue": 11000,
-        "count": 1
-      },
       "Neeru Yadav": {
         "revenue": 11000,
         "count": 1
@@ -65243,8 +65234,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 235505,
-        "count": 21
+        "revenue": 224505,
+        "count": 20
       },
       "Quarterly Max": {
         "revenue": 15425,
@@ -65265,8 +65256,8 @@
         "count": 19
       },
       "Events": {
-        "revenue": 22000,
-        "count": 2
+        "revenue": 11000,
+        "count": 1
       },
       "Overlap Deals": {
         "revenue": 13573,
@@ -65337,7 +65328,6 @@
       "Amol Landge",
       "Shubham Rai",
       "Jivesh Harde",
-      "Tashrifa Ruhani Saikia",
       "Neeru Yadav"
     ],
     "refundsLast7Days": {
@@ -83211,13 +83201,7 @@
         "count": 4
       }
     },
-    "userBreakdown": {
-      "signups": 132,
-      "otpVerified": 105,
-      "serviceable": 77,
-      "serviceableWithPct": "77 (58.3%)",
-      "serviceablePct": "58.3%"
-    },
+    "userBreakdown": null,
     "directSaleCSV": {
       "count": 4,
       "revenue": 47427

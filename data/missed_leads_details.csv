@@ -130,11 +130,8 @@ leadid,status,assignee,lead_created_on,last_called_on,last_call_age
 6b0ad4f4edf1a4951d957889,Connected,rohit.jain@theelefant.ai,2026-11-28T13:19:48Z,2026-12-03T13:40:52Z,24 hrs ago
 6b113f94db09254e8782a33a,Connected,shivani.gupta@theelefant.ai,2026-12-03T10:08:20Z,,Never called
 6b0efd2abab1f5d356e672fe,Connected,shivani.gupta@theelefant.ai,2026-12-01T17:00:26Z,,Never called
-6b0ae7a6b57706e59a2e4600,Connected,shivani.gupta@theelefant.ai,2026-11-28T14:39:34Z,,Never called
-6b0fd91a183739a2e67a1334,Connected,shivani.gupta@theelefant.ai,2026-12-02T08:38:50Z,,Never called
-6b10bc61125c83cfc39459cc,Connected,shivani.gupta@theelefant.ai,2026-12-03T00:48:33Z,,Never called
 6b113852f43d3294f64c33a5,Connected,shivani.gupta@theelefant.ai,2026-12-03T09:37:22Z,,Never called
-6b0fd5a2f0a255537bba1031,Connected,shivani.gupta@theelefant.ai,2026-12-02T08:24:02Z,,Never called
+6b0fd91a183739a2e67a1334,Connected,shivani.gupta@theelefant.ai,2026-12-02T08:38:50Z,,Never called
 6b0e5cdca9880022db1f764c,Connected,shivani.gupta@theelefant.ai,2026-12-01T05:36:28Z,,Never called
 6b0c0a8767d80be1cd8e548e,Connected,shivaram.nimmala@theelefant.ai,2026-11-29T11:20:39Z,,Never called
 6b0a968948120312eb793795,Connected,shivaram.nimmala@theelefant.ai,2026-11-28T08:53:29Z,2026-11-28T09:35:14Z,149 hrs ago
@@ -262,6 +259,8 @@ leadid,status,assignee,lead_created_on,last_called_on,last_call_age
 6b11368f3dc472cdd198403b,Interested,shivani.gupta@theelefant.ai,2026-12-03T09:29:51Z,,Never called
 6b124e145963b59dedaf3d43,Interested,shivani.gupta@theelefant.ai,2026-12-04T05:22:28Z,,Never called
 6b12759209d417fce72dd8cc,Interested,shivani.gupta@theelefant.ai,2026-12-04T08:10:58Z,,Never called
+6b124e145963b59dedaf3d43,Interested,shivani.gupta@theelefant.ai,2026-12-04T05:22:28Z,,Never called
+6b11368f3dc472cdd198403b,Interested,shivani.gupta@theelefant.ai,2026-12-03T09:29:51Z,,Never called
 6b0d7932e3620098fcbe74eb,Interested,shivani.gupta@theelefant.ai,2026-11-30T13:25:06Z,,Never called
 6b0c1a55da06acb167581fbf,Interested,shivani.gupta@theelefant.ai,2026-11-29T12:28:05Z,2026-11-29T13:24:50Z,121 hrs ago
 6b0ecb6349e77eb36d2f515b,Interested,shivani.gupta@theelefant.ai,2026-12-01T13:28:03Z,2026-12-03T07:19:45Z,31 hrs ago
