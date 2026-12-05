@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"548,263",,,51.5,
+,,,,"744,395",,,68.5,
 1,12/1/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,12/1/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,12/1/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -49,23 +49,23 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 47,12/4/2026,9974687612,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
 48,12/4/2026,9940362320,Amol Landge,"5,000",No,Quarterly Max,1,Renewals
 49,12/4/2026,9970849726,Honey Talreja,"12,000",No,Annual Max,1,Organic
-50,12/4/2026,,,,,,,
-51,12/4/2026,,,,,,,
-52,12/4/2026,,,,,,,
-53,12/4/2026,,,,,,,
-54,12/4/2026,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
+50,12/4/2026,9513537888,Jivesh Harde,"12,000",No,Annual Max,1,Organic
+51,12/5/2026,9723454305,Apurva Joshi,"12,000",No,Annual Max,1,Organic
+52,12/5/2026,7878577572,Honey Talreja,"12,000",No,Annual Max,1,Organic
+53,12/5/2026,9662323033,Shivaram Nimmala,"18,499",No,Ultra Annually,1,Organic
+54,12/5/2026,9313009831,Gaurav Kala,"12,000",No,Annual Max,1,Organic
+55,12/5/2026,9490139259,Preyashi Roy,"12,216",No,Annual Max,1,Organic
+56,12/5/2026,8885195330,Chhaya Patel,"19,573",No,Annual Max,2,Organic
+57,12/5/2026,8975096995,Kausturi Roy Chowdhury,"12,216",No,Annual Max,1,Organic
+58,12/5/2026,9870643835,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
+59,12/5/2026,9899975159,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
+60,12/5/2026,7997249009,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
+61,12/5/2026,9970435966,Amol Landge,"11,376",No,Annual Max,1,Renewals
+62,12/5/2026,9998915886,Amol Landge,"11,376",No,Annual Max,1,Renewals
+63,12/5/2026,9030278151,Honey Talreja,"12,000",No,Annual Max,1,Organic
+64,12/5/2026,7062311444,Shivani Gupta,"4,500",No,Annual Max,1,Upgrade
+65,12/5/2026,9824645899,Shivani Gupta,"6,000",Yes,Annual Max,0.5,Organic
+66,12/5/2026,9824645899,Honey Talreja,"6,000",Yes,Annual Max,0.5,Organic
 FALSE,,,,,,,,
 FALSE,,,,,,,,
 FALSE,,,,,,,,
