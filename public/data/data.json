@@ -60878,9 +60878,9 @@
   },
   {
     "date": "2026-07-28",
-    "totalRevenue": 276134,
-    "salesCount": 31,
-    "transactions": 31,
+    "totalRevenue": 273334,
+    "salesCount": 30,
+    "transactions": 30,
     "highestSale": {
       "amount": 12000,
       "agent": "Shivani Gupta",
@@ -60927,10 +60927,6 @@
         "revenue": 27000,
         "count": 3
       },
-      "Honey Talreja": {
-        "revenue": 2800,
-        "count": 1
-      },
       "Preyashi Roy": {
         "revenue": 4500,
         "count": 1
@@ -60948,10 +60944,6 @@
       "Quarterly Max": {
         "revenue": 33756,
         "count": 6
-      },
-      "Quarterly Plus": {
-        "revenue": 2800,
-        "count": 1
       }
     },
     "sources": {
@@ -60960,8 +60952,8 @@
         "count": 10
       },
       "Organic": {
-        "revenue": 152800,
-        "count": 18
+        "revenue": 150000,
+        "count": 17
       },
       "Direct Sale": {
         "revenue": 20078,
@@ -60990,7 +60982,6 @@
       "Prerak Bhavsar",
       "Shubham Rai",
       "Jivesh Harde",
-      "Honey Talreja",
       "Preyashi Roy"
     ],
     "refundsLast7Days": {
@@ -62848,9 +62839,9 @@
   },
   {
     "date": "2026-08-09",
-    "totalRevenue": 321234,
-    "salesCount": 34,
-    "transactions": 34,
+    "totalRevenue": 310858,
+    "salesCount": 33,
+    "transactions": 33,
     "highestSale": {
       "amount": 14000,
       "agent": "Shivani Gupta",
@@ -62866,8 +62857,8 @@
         "count": 3
       },
       "Vikas Poonia": {
-        "revenue": 47376,
-        "count": 5
+        "revenue": 37000,
+        "count": 4
       },
       "Rohit Jain": {
         "revenue": 11000,
@@ -62916,8 +62907,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 273297,
-        "count": 24
+        "revenue": 262921,
+        "count": 23
       },
       "Quarterly Max": {
         "revenue": 24256,
@@ -62938,8 +62929,8 @@
         "count": 19
       },
       "Events": {
-        "revenue": 47376,
-        "count": 5
+        "revenue": 37000,
+        "count": 4
       },
       "Upgrade": {
         "revenue": 0,
@@ -63048,9 +63039,9 @@
   },
   {
     "date": "2026-08-10",
-    "totalRevenue": 140062.58000000002,
-    "salesCount": 13,
-    "transactions": 13,
+    "totalRevenue": 151062.58000000002,
+    "salesCount": 14,
+    "transactions": 14,
     "highestSale": {
       "amount": 17073,
       "agent": "Honey Talreja",
@@ -63073,6 +63064,10 @@
         "revenue": 12216,
         "count": 1
       },
+      "Shubham Rai": {
+        "revenue": 11000,
+        "count": 1
+      },
       "Jivesh Harde": {
         "revenue": 11000,
         "count": 1
@@ -63084,8 +63079,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 114829.58,
-        "count": 10
+        "revenue": 125829.58,
+        "count": 11
       },
       "Quarterly Max": {
         "revenue": 5000,
@@ -63098,8 +63093,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 60216,
-        "count": 5
+        "revenue": 71216,
+        "count": 6
       },
       "Events": {
         "revenue": 16000,
@@ -63202,6 +63197,7 @@
       "Honey Talreja",
       "Tanveer Ahmed",
       "Kausturi Roy Chowdhury",
+      "Shubham Rai",
       "Jivesh Harde",
       "Amol Landge"
     ],
@@ -84518,11 +84514,6 @@
       "tax": 18,
       "total": 118
     },
-    "missedLeads": {
-      "Connected": 211,
-      "Interested": 86,
-      "Paise Dega": 13
-    },
     "refunds": {
       "count": 7,
       "total": 66361.5,
@@ -84604,36 +84595,6 @@
       "total": 240284.8,
       "count": 23
     },
-    "newUsers7d": 2787,
-    "newUsersYesterday": 366,
-    "activeSubs": 5362,
-    "newSubs7d": 170,
-    "teleCrmLeads": 333,
-    "subsEnding5d": 69,
-    "subsExpired7d": 105,
-    "subsExpiringToday": 6,
-    "planExpiringNoOrder": 1,
-    "planExpNoOrder": 2433,
-    "activeSubNoOrder": 109,
-    "newUsersDeliveryStatus": {
-      "Orders - PLACED": 18,
-      "Orders Placed": 18,
-      "Orders - CONFIRMED": 19,
-      "Orders Confirmed": 19,
-      "Orders - READY_TO_SHIP": 2,
-      "Orders Ready to Ship": 2,
-      "Orders - SHIPPED": 5,
-      "Orders Shipped": 5,
-      "Orders - Not Delivered": 45,
-      "Orders Not Delivered": 44
-    },
-    "allNewUsersOrderStatus": {
-      "New Subscribers who have Ordered": 208,
-      "New Subscribers Orders that have been Delivered": 163,
-      "New Subscribers Orders yet to be Delivered": 45,
-      "New Subscribers Orders yet to be Delivered & Delayed": 11
-    },
-    "teleCrmServiceableLeads": 253,
     "selfUpgrade": {
       "totalCount": 1,
       "totalRevenue": 16587,
@@ -84656,6 +84617,212 @@
           "inSecondarySheet": false
         }
       ]
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "totalRevenue": 145685.51,
+    "salesCount": 13,
+    "transactions": 12,
+    "highestSale": {
+      "amount": 17571.24,
+      "agent": "Self Serve",
+      "source": "Direct Sale"
+    },
+    "agents": {
+      "Vivek Shah": {
+        "revenue": 12000,
+        "count": 1
+      },
+      "Yuvraj Singh Dodiya": {
+        "revenue": 12000,
+        "count": 1
+      },
+      "Vikas Poonia": {
+        "revenue": 29949,
+        "count": 3
+      },
+      "Prerak Bhavsar": {
+        "revenue": 24000,
+        "count": 2
+      },
+      "Amol Landge": {
+        "revenue": 5000,
+        "count": 1
+      },
+      "Honey Talreja": {
+        "revenue": 12000,
+        "count": 1
+      }
+    },
+    "plans": {
+      "Annual Max": {
+        "revenue": 132066.51,
+        "count": 11
+      },
+      "Quarterly Max": {
+        "revenue": 5000,
+        "count": 1
+      },
+      "Quarterly Ultra": {
+        "revenue": 8619,
+        "count": 1
+      }
+    },
+    "sources": {
+      "Organic": {
+        "revenue": 60000,
+        "count": 5
+      },
+      "Renewals": {
+        "revenue": 34949,
+        "count": 4
+      },
+      "Direct Sale": {
+        "revenue": 50736.51,
+        "count": 4
+      }
+    },
+    "userBreakdown": {
+      "signups": 410,
+      "otpVerified": 375,
+      "serviceable": 307,
+      "serviceableWithPct": "307 (74.9%)",
+      "serviceablePct": "74.9%"
+    },
+    "directSaleCSV": {
+      "count": 4,
+      "revenue": 50736.51
+    },
+    "deliveryFee": {
+      "transactions": 1,
+      "charge": 100,
+      "tax": 18,
+      "total": 118
+    },
+    "missedLeads": {
+      "Connected": 211,
+      "Interested": 86,
+      "Paise Dega": 13
+    },
+    "refunds": {
+      "count": 7,
+      "total": 67800.76,
+      "items": [
+        {
+          "refundId": "rfnd_U7s8YuJNi9DAPz",
+          "paymentId": "pay_ToDsqyMSvgqJis",
+          "amount": 3539,
+          "status": "processed",
+          "date": "04/12/2026 12:03:50"
+        },
+        {
+          "refundId": "rfnd_U7upHYJL8kXkzV",
+          "paymentId": "pay_ToUN7AOM4dKqE1",
+          "amount": 5591,
+          "status": "processed",
+          "date": "04/12/2026 14:41:40"
+        },
+        {
+          "refundId": "rfnd_U7yO3tlCbQ1NYs",
+          "paymentId": "pay_TkZX5TXgdoWzy8",
+          "amount": 12000,
+          "status": "processed",
+          "date": "04/12/2026 18:10:40"
+        },
+        {
+          "refundId": "rfnd_U7yPC3IukMvWqJ",
+          "paymentId": "pay_TIA1hx1265Xt5M",
+          "amount": 10376,
+          "status": "processed",
+          "date": "04/12/2026 18:11:45"
+        },
+        {
+          "refundId": "rfnd_U7yQSChk7hp2kG",
+          "paymentId": "pay_TmW8vHRhinWmfH",
+          "amount": 12413.7,
+          "status": "processed",
+          "date": "04/12/2026 18:12:56"
+        },
+        {
+          "refundId": "rfnd_U7yZNJCvoP5Unz",
+          "paymentId": "pay_Tjo827mvtbllW2",
+          "amount": 11665.06,
+          "status": "processed",
+          "date": "04/12/2026 18:21:23"
+        },
+        {
+          "refundId": "rfnd_U7yaceLkns2qm5",
+          "paymentId": "pay_TnNtaEHhVDXo4p",
+          "amount": 12216,
+          "status": "processed",
+          "date": "04/12/2026 18:22:34"
+        }
+      ]
+    },
+    "workingAgents": [
+      "Honey Talreja",
+      "Rani Singh",
+      "Yuvraj Singh Dodiya",
+      "Shivani Gupta",
+      "Darshan KS",
+      "Richal",
+      "Apurva Joshi",
+      "Amol Landge",
+      "Prerak Bhavsar",
+      "Preyashi Roy",
+      "Jivesh Harde",
+      "Vidhi Bhargava",
+      "Gaurav Kala",
+      "Vikas Poonia",
+      "Shivendra Singh Tomar",
+      "Tanveer Ahmed",
+      "Vivek Shah",
+      "Kausturi Roy Chowdhury",
+      "Neeru Yadav"
+    ],
+    "refundsLast7Days": {
+      "total": 206259.26,
+      "count": 21
+    },
+    "newUsers7d": 2787,
+    "newUsersYesterday": 277,
+    "activeSubs": 5360,
+    "newSubs7d": 170,
+    "teleCrmLeads": 333,
+    "subsEnding5d": 69,
+    "subsExpired7d": 105,
+    "subsExpiringToday": 6,
+    "planExpiringNoOrder": 1,
+    "planExpNoOrder": 2433,
+    "activeSubNoOrder": 108,
+    "newUsersDeliveryStatus": {
+      "Orders - PLACED": 33,
+      "Orders Placed": 33,
+      "Orders - CONFIRMED": 20,
+      "Orders Confirmed": 20,
+      "Orders - READY_TO_SHIP": 2,
+      "Orders Ready to Ship": 2,
+      "Orders - SHIPPED": 5,
+      "Orders Shipped": 5,
+      "Orders - Not Delivered": 61,
+      "Orders Not Delivered": 60
+    },
+    "allNewUsersOrderStatus": {
+      "New Subscribers who have Ordered": 224,
+      "New Subscribers Orders that have been Delivered": 163,
+      "New Subscribers Orders yet to be Delivered": 61,
+      "New Subscribers Orders yet to be Delivered & Delayed": 11
+    },
+    "teleCrmServiceableLeads": 253,
+    "selfUpgrade": {
+      "totalCount": 0,
+      "totalRevenue": 0,
+      "coupon40Count": 0,
+      "coupon40Revenue": 0,
+      "otherCount": 0,
+      "otherRevenue": 0,
+      "deals": []
     }
   }
 ]
