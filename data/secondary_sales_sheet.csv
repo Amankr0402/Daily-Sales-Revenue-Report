@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"888,902",,,82.5,
+,,,,"1,108,424",,,102.5,
 1,12/1/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,12/1/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,12/1/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -76,27 +76,27 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 74,12/6/2026,9769958596,Honey Talreja,"18,000",No,Annual Max,2,Organic
 75,12/6/2026,9922752515,Darshan KS,"19,573",No,Annual Max,2,Organic
 76,12/6/2026,9892634355,Chhaya Patel,"12,215",No,Annual Max,1,Organic
-77,12/6/2026,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
+77,12/6/2026,9004284588,Rohit Jain,"9,000",No,Annual Plus,1,Organic
+78,12/6/2026,7558670404,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
+79,12/6/2026,8879622327,Shivani Gupta,"6,000",No,Quarterly Max,0.5,Organic
+80,12/6/2026,9372344725,Honey Talreja,"19,573",No,Annual Max,2,Organic
+81,12/6/2026,8690555100,Neeru Yadav,"19,573",No,Annual Max,2,Organic
+82,12/6/2026,,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
+83,12/6/2026,,Apurva Joshi,"6,000",No,Quarterly Max,0.5,Organic
+84,12/6/2026,,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
+85,12/6/2026,,Shubham Rai,"12,000",No,Annual Max,1,Organic
+86,12/6/2026,7019759118,Darshan KS,"11,000",No,Annual Max,1,Organic
+87,12/6/2026,7588638075,Apurva Joshi,"6,000",No,Quarterly Max,0.5,Organic
+88,12/6/2026,9833116301,Apurva Joshi,"12,000",No,Annual Max,1,Organic
+89,12/6/2026,9820783784,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
+90,12/6/2026,6366007537,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
+91,12/6/2026,9004655653,Apurva Joshi,"12,000",No,Annual Max,1,Organic
+92,12/6/2026,9376177555,Amol Landge,"11,376",No,Annual Max,1,Renewals
+93,12/6/2026,7760828828,Amol Landge,"5,000",No,Quarterly Max,0.5,Renewals
+94,12/6/2026,9716511218,Shubham Rai,"9,000",No,Annual Plus,1,Organic
+95,12/6/2026,7709961353,Amol Landge,"10,000",No,Annual Max,1,Renewals
+96,12/6/2026,9021434305,Apurva Joshi,"11,000",No,Annual Max,1,Organic
+97,12/6/2026,,,,,,,
 FALSE,,,,,,,,
 FALSE,,,,,,,,
 FALSE,,,,,,,,
