@@ -60753,9 +60753,9 @@
   },
   {
     "date": "2026-07-27",
-    "totalRevenue": 275152.5,
-    "salesCount": 26,
-    "transactions": 26,
+    "totalRevenue": 286152.5,
+    "salesCount": 27,
+    "transactions": 27,
     "highestSale": {
       "amount": 15763.5,
       "agent": "Self Serve",
@@ -60767,8 +60767,8 @@
         "count": 2
       },
       "Honey Talreja": {
-        "revenue": 43000,
-        "count": 4
+        "revenue": 54000,
+        "count": 5
       },
       "Prerak Bhavsar": {
         "revenue": 19500,
@@ -60809,8 +60809,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 265575.5,
-        "count": 24
+        "revenue": 276575.5,
+        "count": 25
       },
       "Annual Mini": {
         "revenue": 5000,
@@ -60823,8 +60823,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 183092,
-        "count": 17
+        "revenue": 194092,
+        "count": 18
       },
       "Renewals": {
         "revenue": 48504,
@@ -60878,9 +60878,9 @@
   },
   {
     "date": "2026-07-28",
-    "totalRevenue": 276134,
-    "salesCount": 31,
-    "transactions": 31,
+    "totalRevenue": 271634,
+    "salesCount": 30,
+    "transactions": 30,
     "highestSale": {
       "amount": 12000,
       "agent": "Shivani Gupta",
@@ -60920,8 +60920,8 @@
         "count": 4
       },
       "Shubham Rai": {
-        "revenue": 26500,
-        "count": 4
+        "revenue": 22000,
+        "count": 3
       },
       "Jivesh Harde": {
         "revenue": 27000,
@@ -60946,8 +60946,8 @@
         "count": 3
       },
       "Quarterly Max": {
-        "revenue": 33756,
-        "count": 6
+        "revenue": 29256,
+        "count": 5
       },
       "Quarterly Plus": {
         "revenue": 2800,
@@ -60960,8 +60960,8 @@
         "count": 10
       },
       "Organic": {
-        "revenue": 152800,
-        "count": 18
+        "revenue": 148300,
+        "count": 17
       },
       "Direct Sale": {
         "revenue": 20078,
@@ -83420,13 +83420,7 @@
         "count": 3
       }
     },
-    "userBreakdown": {
-      "signups": 173,
-      "otpVerified": 140,
-      "serviceable": 111,
-      "serviceableWithPct": "111 (64.2%)",
-      "serviceablePct": "64.2%"
-    },
+    "userBreakdown": null,
     "directSaleCSV": {
       "count": 6,
       "revenue": 58203
@@ -84906,9 +84900,9 @@
       "revenue": 36157
     },
     "missedLeads": {
-      "Connected": 214,
-      "Interested": 81,
-      "Paise Dega": 5
+      "Connected": 196,
+      "Interested": 103,
+      "Paise Dega": 9
     },
     "refunds": {
       "count": 5,
@@ -84979,36 +84973,36 @@
       "total": 211157.26,
       "count": 25
     },
-    "newUsers7d": 3065,
+    "newUsers7d": 3483,
     "newUsersYesterday": 386,
-    "activeSubs": 5374,
-    "newSubs7d": 166,
-    "teleCrmLeads": 442,
-    "subsEnding5d": 79,
-    "subsExpired7d": 95,
-    "subsExpiringToday": 10,
+    "activeSubs": 5375,
+    "newSubs7d": 171,
+    "teleCrmLeads": 666,
+    "subsEnding5d": 78,
+    "subsExpired7d": 90,
+    "subsExpiringToday": 15,
     "planExpiringNoOrder": 1,
     "planExpNoOrder": 2433,
     "activeSubNoOrder": 112,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 30,
-      "Orders Placed": 30,
+      "Orders - PLACED": 29,
+      "Orders Placed": 29,
       "Orders - CONFIRMED": 24,
       "Orders Confirmed": 24,
       "Orders - READY_TO_SHIP": 5,
       "Orders Ready to Ship": 5,
       "Orders - SHIPPED": 8,
       "Orders Shipped": 8,
-      "Orders - Not Delivered": 67,
-      "Orders Not Delivered": 67
+      "Orders - Not Delivered": 66,
+      "Orders Not Delivered": 66
     },
     "allNewUsersOrderStatus": {
-      "New Subscribers who have Ordered": 243,
+      "New Subscribers who have Ordered": 242,
       "New Subscribers Orders that have been Delivered": 176,
-      "New Subscribers Orders yet to be Delivered": 67,
-      "New Subscribers Orders yet to be Delivered & Delayed": 13
+      "New Subscribers Orders yet to be Delivered": 66,
+      "New Subscribers Orders yet to be Delivered & Delayed": 14
     },
-    "teleCrmServiceableLeads": 342,
+    "teleCrmServiceableLeads": 458,
     "selfUpgrade": {
       "totalCount": 0,
       "totalRevenue": 0,
