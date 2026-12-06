@@ -60878,9 +60878,9 @@
   },
   {
     "date": "2026-07-28",
-    "totalRevenue": 271634,
-    "salesCount": 30,
-    "transactions": 30,
+    "totalRevenue": 276134,
+    "salesCount": 31,
+    "transactions": 31,
     "highestSale": {
       "amount": 12000,
       "agent": "Shivani Gupta",
@@ -60920,8 +60920,8 @@
         "count": 4
       },
       "Shubham Rai": {
-        "revenue": 22000,
-        "count": 3
+        "revenue": 26500,
+        "count": 4
       },
       "Jivesh Harde": {
         "revenue": 27000,
@@ -60946,8 +60946,8 @@
         "count": 3
       },
       "Quarterly Max": {
-        "revenue": 29256,
-        "count": 5
+        "revenue": 33756,
+        "count": 6
       },
       "Quarterly Plus": {
         "revenue": 2800,
@@ -60960,8 +60960,8 @@
         "count": 10
       },
       "Organic": {
-        "revenue": 148300,
-        "count": 17
+        "revenue": 152800,
+        "count": 18
       },
       "Direct Sale": {
         "revenue": 20078,
@@ -61385,9 +61385,9 @@
   },
   {
     "date": "2026-08-01",
-    "totalRevenue": 473538,
-    "salesCount": 49,
-    "transactions": 49,
+    "totalRevenue": 462538,
+    "salesCount": 48,
+    "transactions": 48,
     "highestSale": {
       "amount": 17073,
       "agent": "Self Serve",
@@ -61407,8 +61407,8 @@
         "count": 2
       },
       "Amol Landge": {
-        "revenue": 109376,
-        "count": 10
+        "revenue": 98376,
+        "count": 9
       },
       "Vikas Poonia": {
         "revenue": 86752,
@@ -61445,8 +61445,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 399282,
-        "count": 34
+        "revenue": 388282,
+        "count": 33
       },
       "Annual Mini": {
         "revenue": 5032,
@@ -61467,8 +61467,8 @@
         "count": 10
       },
       "Events": {
-        "revenue": 206752,
-        "count": 19
+        "revenue": 195752,
+        "count": 18
       },
       "Renewals": {
         "revenue": 10376,
@@ -84453,10 +84453,10 @@
     },
     "userBreakdown": {
       "signups": 299,
-      "otpVerified": 265,
-      "serviceable": 217,
-      "serviceableWithPct": "217 (72.6%)",
-      "serviceablePct": "72.6%"
+      "otpVerified": 266,
+      "serviceable": 218,
+      "serviceableWithPct": "218 (72.9%)",
+      "serviceablePct": "72.9%"
     },
     "directSaleCSV": {
       "count": 1,
@@ -84791,12 +84791,12 @@
   {
     "date": "2026-12-05",
     "totalRevenue": 315008,
-    "salesCount": 27,
+    "salesCount": 28,
     "transactions": 25,
     "highestSale": {
-      "amount": 19573,
-      "agent": "Jivesh Harde",
-      "source": "Inside Sales"
+      "amount": 18584,
+      "agent": "Self Serve",
+      "source": "Direct Sale"
     },
     "agents": {
       "Apurva Joshi": {
@@ -84857,13 +84857,13 @@
       },
       "Jivesh Harde": {
         "revenue": 19573,
-        "count": 1
+        "count": 2
       }
     },
     "plans": {
       "Annual Max": {
         "revenue": 277925,
-        "count": 25
+        "count": 26
       },
       "Ultra Annually": {
         "revenue": 37083,
@@ -84873,7 +84873,7 @@
     "sources": {
       "Organic": {
         "revenue": 241223,
-        "count": 21
+        "count": 22
       },
       "Renewals": {
         "revenue": 33128,
@@ -84891,18 +84891,18 @@
     "userBreakdown": {
       "signups": 590,
       "otpVerified": 545,
-      "serviceable": 422,
-      "serviceableWithPct": "422 (71.5%)",
-      "serviceablePct": "71.5%"
+      "serviceable": 423,
+      "serviceableWithPct": "423 (71.7%)",
+      "serviceablePct": "71.7%"
     },
     "directSaleCSV": {
       "count": 2,
       "revenue": 36157
     },
     "missedLeads": {
-      "Connected": 196,
-      "Interested": 103,
-      "Paise Dega": 9
+      "Connected": 254,
+      "Interested": 161,
+      "Paise Dega": 14
     },
     "refunds": {
       "count": 5,
@@ -84974,10 +84974,10 @@
       "count": 25
     },
     "newUsers7d": 3483,
-    "newUsersYesterday": 386,
+    "newUsersYesterday": 540,
     "activeSubs": 5375,
     "newSubs7d": 171,
-    "teleCrmLeads": 666,
+    "teleCrmLeads": 667,
     "subsEnding5d": 78,
     "subsExpired7d": 90,
     "subsExpiringToday": 15,
@@ -84985,24 +84985,24 @@
     "planExpNoOrder": 2433,
     "activeSubNoOrder": 112,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 29,
-      "Orders Placed": 29,
-      "Orders - CONFIRMED": 24,
-      "Orders Confirmed": 24,
-      "Orders - READY_TO_SHIP": 5,
-      "Orders Ready to Ship": 5,
-      "Orders - SHIPPED": 8,
-      "Orders Shipped": 8,
-      "Orders - Not Delivered": 66,
-      "Orders Not Delivered": 66
+      "Orders - PLACED": 25,
+      "Orders Placed": 25,
+      "Orders - CONFIRMED": 11,
+      "Orders Confirmed": 11,
+      "Orders - READY_TO_SHIP": 3,
+      "Orders Ready to Ship": 3,
+      "Orders - SHIPPED": 17,
+      "Orders Shipped": 17,
+      "Orders - Not Delivered": 57,
+      "Orders Not Delivered": 56
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 242,
-      "New Subscribers Orders that have been Delivered": 176,
-      "New Subscribers Orders yet to be Delivered": 66,
-      "New Subscribers Orders yet to be Delivered & Delayed": 14
+      "New Subscribers Orders that have been Delivered": 185,
+      "New Subscribers Orders yet to be Delivered": 57,
+      "New Subscribers Orders yet to be Delivered & Delayed": 11
     },
-    "teleCrmServiceableLeads": 458,
+    "teleCrmServiceableLeads": 459,
     "selfUpgrade": {
       "totalCount": 0,
       "totalRevenue": 0,
