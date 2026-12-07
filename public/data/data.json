@@ -57990,8 +57990,8 @@
         "count": 1
       },
       "Sneha Anand": {
-        "revenue": 30500,
-        "count": 4
+        "revenue": 25000,
+        "count": 3
       },
       "Shikha Singh": {
         "revenue": 11000,
@@ -58038,10 +58038,6 @@
       "Quarterly Max": {
         "revenue": 18500,
         "count": 4
-      },
-      "Annual Mini": {
-        "revenue": 5500,
-        "count": 1
       }
     },
     "sources": {
@@ -64326,6 +64322,10 @@
         "revenue": 42789,
         "count": 3
       },
+      "Jivesh Harde": {
+        "revenue": 39000,
+        "count": 4
+      },
       "Kausturi Roy Chowdhury": {
         "revenue": 45216,
         "count": 4
@@ -64420,10 +64420,10 @@
     },
     "workingAgents": [
       "Rani Singh",
-      "Jivesh Harde",
       "Honey Talreja",
       "Kush Shah",
       "Vivek Shah",
+      "Jivesh Harde",
       "Kausturi Roy Chowdhury",
       "Naveen Suwalka",
       "Amol Landge",
