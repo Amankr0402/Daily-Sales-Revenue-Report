@@ -1,13 +1,13 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"1,108,424",,,102.5,
+,,,,"1,119,424",,,103.5,
 1,12/1/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,12/1/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,12/1/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
 4,12/1/2026,9409203143,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
 5,12/1/2026,9247708773,Honey Talreja,"11,000",No,Annual Max,1,Organic
-6,12/1/2026,9958725407,Amol Landge,"5,000",No,Quarterly Max,1,Organic
+6,12/1/2026,9958725407,Amol Landge,"5,000",No,Quarterly Max,0.5,Organic
 7,12/1/2026,9985243543,Shivani Gupta,"12,000",No,Annual Max,1,Organic
-8,12/1/2026,8450949059,Tanveer Ahmed,"7,099",No,Quarterly Max,1,Organic
+8,12/1/2026,8450949059,Tanveer Ahmed,"7,099",No,Quarterly Max,0.5,Organic
 9,12/1/2026,7798405429,Preyashi Roy,"12,000",No,Annual Max,1,Organic
 10,12/1/2026,9825473137,Shivani Gupta,"11,000",No,Annual Max,1,Organic
 11,12/1/2026,7838925136,Shivani Gupta,"12,000",No,Annual Max,1,Organic
@@ -52,7 +52,7 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 50,12/4/2026,9513537888,Jivesh Harde,"12,000",No,Annual Max,1,Organic
 51,12/5/2026,9723454305,Apurva Joshi,"12,000",No,Annual Max,1,Organic
 52,12/5/2026,7878577572,Honey Talreja,"12,000",No,Annual Max,1,Organic
-53,12/5/2026,9662323033,Shivaram Nimmala,"18,499",No,Ultra Annually,1,Organic
+53,12/5/2026,9662323033,Shivaram Nimmala,"18,499",No,Ultra Annually,2,Organic
 54,12/5/2026,9313009831,Gaurav Kala,"12,000",No,Annual Max,1,Organic
 55,12/5/2026,9490139259,Preyashi Roy,"12,216",No,Annual Max,1,Organic
 56,12/5/2026,8885195330,Chhaya Patel,"19,573",No,Annual Max,2,Organic
@@ -96,7 +96,7 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 94,12/6/2026,9716511218,Shubham Rai,"9,000",No,Annual Plus,1,Organic
 95,12/6/2026,7709961353,Amol Landge,"10,000",No,Annual Max,1,Renewals
 96,12/6/2026,9021434305,Apurva Joshi,"11,000",No,Annual Max,1,Organic
-97,12/6/2026,,,,,,,
+97,12/6/2026,9035018444,Jivesh Harde,"11,000",No,Annual Max,1,Organic
 FALSE,,,,,,,,
 FALSE,,,,,,,,
 FALSE,,,,,,,,
