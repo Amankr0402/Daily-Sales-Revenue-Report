@@ -1309,9 +1309,12 @@ function openPeriodModal(type) {
             '</thead>' +
             '<tbody>';
 
-  sortedAgents.slice(0, 8).forEach(function(item, i) {
+  var totalAgentDeals = 0, totalAgentRev = 0;
+  sortedAgents.forEach(function(item, i) {
     var agName = item[0];
     var agData = item[1];
+    totalAgentDeals += (agData.count || 0);
+    totalAgentRev += (agData.revenue || 0);
     outHtml += '<tr>' +
       '<td style="font-weight: 800; color: var(--muted); width: 24px;">' + (i + 1) + '</td>' +
       '<td style="font-weight: 700;">' + agName + '</td>' +
@@ -1319,6 +1322,14 @@ function openPeriodModal(type) {
       '<td style="text-align: right; font-weight: 800; color: var(--green);">' + fmt(agData.revenue) + '</td>' +
     '</tr>';
   });
+  if (sortedAgents.length) {
+    outHtml += '<tr style="background: #f8fafc; border-top: 2px solid #e2e8f0; font-weight: 900;">' +
+      '<td></td>' +
+      '<td>Total (' + sortedAgents.length + ' Agents)</td>' +
+      '<td style="text-align: center;">' + (Math.round(totalAgentDeals * 100) / 100) + '</td>' +
+      '<td style="text-align: right; color: var(--green);">' + fmt(totalAgentRev) + '</td>' +
+    '</tr>';
+  }
 
   outHtml += '</tbody></table></div></div>' +
       '<div>' +

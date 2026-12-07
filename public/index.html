@@ -3820,7 +3820,10 @@
                 <tbody>
       `;
 
-      sortedAgents.slice(0, 8).forEach(([agName, agData], i) => {
+      let totalAgentDeals = 0, totalAgentRev = 0;
+      sortedAgents.forEach(([agName, agData], i) => {
+        totalAgentDeals += (agData.count || 0);
+        totalAgentRev += (agData.revenue || 0);
         html += `
           <tr>
             <td style="font-weight: 800; color: var(--muted); width: 24px;">${i + 1}</td>
@@ -3830,6 +3833,16 @@
           </tr>
         `;
       });
+      if (sortedAgents.length) {
+        html += `
+          <tr style="background: #f8fafc; border-top: 2px solid #e2e8f0; font-weight: 900;">
+            <td></td>
+            <td>Total (${sortedAgents.length} Agents)</td>
+            <td style="text-align: center;">${Math.round(totalAgentDeals * 100) / 100}</td>
+            <td style="text-align: right; color: var(--green);">${fmt(totalAgentRev)}</td>
+          </tr>
+        `;
+      }
 
       html += `
                 </tbody>
