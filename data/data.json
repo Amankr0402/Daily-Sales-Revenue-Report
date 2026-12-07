@@ -57964,9 +57964,9 @@
   },
   {
     "date": "2026-07-09",
-    "totalRevenue": 173544,
-    "salesCount": 22,
-    "transactions": 22,
+    "totalRevenue": 168044,
+    "salesCount": 21,
+    "transactions": 21,
     "highestSale": {
       "amount": 12216,
       "agent": "Self Serve",
@@ -57990,8 +57990,8 @@
         "count": 1
       },
       "Sneha Anand": {
-        "revenue": 30500,
-        "count": 4
+        "revenue": 25000,
+        "count": 3
       },
       "Shikha Singh": {
         "revenue": 11000,
@@ -58038,16 +58038,12 @@
       "Quarterly Max": {
         "revenue": 18500,
         "count": 4
-      },
-      "Annual Mini": {
-        "revenue": 5500,
-        "count": 1
       }
     },
     "sources": {
       "Organic": {
-        "revenue": 121660,
-        "count": 16
+        "revenue": 116160,
+        "count": 15
       },
       "Upgrade": {
         "revenue": 0,
@@ -64297,9 +64293,9 @@
   },
   {
     "date": "2026-08-17",
-    "totalRevenue": 209611.81,
-    "salesCount": 23,
-    "transactions": 23,
+    "totalRevenue": 204111.81,
+    "salesCount": 22,
+    "transactions": 22,
     "highestSale": {
       "amount": 19573,
       "agent": "Vivek Shah",
@@ -64309,10 +64305,6 @@
       "Rani Singh": {
         "revenue": 12000,
         "count": 1
-      },
-      "Jivesh Harde": {
-        "revenue": 44500,
-        "count": 5
       },
       "Honey Talreja": {
         "revenue": 8369,
@@ -64325,6 +64317,10 @@
       "Vivek Shah": {
         "revenue": 42789,
         "count": 3
+      },
+      "Jivesh Harde": {
+        "revenue": 39000,
+        "count": 4
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 45216,
@@ -64353,8 +64349,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 178005,
-        "count": 16
+        "revenue": 172505,
+        "count": 15
       },
       "Quarterly Max": {
         "revenue": 25869,
@@ -64363,8 +64359,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 203874,
-        "count": 22
+        "revenue": 198374,
+        "count": 21
       },
       "Overlap Deals": {
         "revenue": 5737.81,
@@ -64420,10 +64416,10 @@
     },
     "workingAgents": [
       "Rani Singh",
-      "Jivesh Harde",
       "Honey Talreja",
       "Kush Shah",
       "Vivek Shah",
+      "Jivesh Harde",
       "Kausturi Roy Chowdhury",
       "Naveen Suwalka",
       "Amol Landge",
@@ -85143,9 +85139,9 @@
       "revenue": 18000
     },
     "missedLeads": {
-      "Connected": 272,
-      "Interested": 177,
-      "Paise Dega": 24
+      "Connected": 273,
+      "Interested": 175,
+      "Paise Dega": 19
     },
     "refunds": {
       "count": 3,
@@ -85213,21 +85209,21 @@
     "planExpNoOrder": 2434,
     "activeSubNoOrder": 115,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 37,
-      "Orders Placed": 37,
-      "Orders - CONFIRMED": 8,
-      "Orders Confirmed": 8,
+      "Orders - PLACED": 36,
+      "Orders Placed": 36,
+      "Orders - CONFIRMED": 9,
+      "Orders Confirmed": 9,
       "Orders - READY_TO_SHIP": 6,
       "Orders Ready to Ship": 6,
-      "Orders - SHIPPED": 11,
-      "Orders Shipped": 11,
-      "Orders - Not Delivered": 63,
-      "Orders Not Delivered": 62
+      "Orders - SHIPPED": 9,
+      "Orders Shipped": 9,
+      "Orders - Not Delivered": 61,
+      "Orders Not Delivered": 60
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 263,
-      "New Subscribers Orders that have been Delivered": 200,
-      "New Subscribers Orders yet to be Delivered": 63,
+      "New Subscribers Orders that have been Delivered": 202,
+      "New Subscribers Orders yet to be Delivered": 61,
       "New Subscribers Orders yet to be Delivered & Delayed": 9
     },
     "teleCrmServiceableLeads": 545,
