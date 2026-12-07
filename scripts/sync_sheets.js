@@ -783,11 +783,7 @@ async function syncSalesData() {
         day.disputedTotal.count += 1;
         day.disputedTotal.revenue += rev;
 
-        // 1. Deduct from Inside Sales Agent
-        if (inside.agent && day.agents[inside.agent]) {
-          day.agents[inside.agent].revenue = Math.max(0, day.agents[inside.agent].revenue - inside.revenue);
-          day.agents[inside.agent].count = Math.max(0, day.agents[inside.agent].count - insideCount);
-        }
+        // 1. Keep Inside Sales Agent MTD/Daily credit intact (do not deduct Overlap Deals from agent sales)
 
         // 2. Deduct from Inside Sales Source (e.g. Organic, Renewals, Upgrade)
         const insideSrc = inside.source || 'Organic';
