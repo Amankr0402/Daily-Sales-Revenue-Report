@@ -57990,8 +57990,8 @@
         "count": 1
       },
       "Sneha Anand": {
-        "revenue": 25000,
-        "count": 3
+        "revenue": 30500,
+        "count": 4
       },
       "Shikha Singh": {
         "revenue": 11000,
@@ -58038,6 +58038,10 @@
       "Quarterly Max": {
         "revenue": 18500,
         "count": 4
+      },
+      "Annual Mini": {
+        "revenue": 5500,
+        "count": 1
       }
     },
     "sources": {
@@ -59474,9 +59478,9 @@
   },
   {
     "date": "2026-07-19",
-    "totalRevenue": 326935,
-    "salesCount": 34,
-    "transactions": 34,
+    "totalRevenue": 337435,
+    "salesCount": 35,
+    "transactions": 35,
     "highestSale": {
       "amount": 17073,
       "agent": "Self Serve",
@@ -59520,8 +59524,8 @@
         "count": 2
       },
       "Sneha Anand": {
-        "revenue": 15000,
-        "count": 2
+        "revenue": 25500,
+        "count": 3
       },
       "Shikha Singh": {
         "revenue": 21000,
@@ -59542,8 +59546,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 275660,
-        "count": 26
+        "revenue": 286160,
+        "count": 27
       },
       "Annual Plus": {
         "revenue": 7000,
@@ -59560,8 +59564,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 188605,
-        "count": 20
+        "revenue": 199105,
+        "count": 21
       },
       "Renewals": {
         "revenue": 57500,
@@ -64322,10 +64326,6 @@
         "revenue": 42789,
         "count": 3
       },
-      "Jivesh Harde": {
-        "revenue": 39000,
-        "count": 4
-      },
       "Kausturi Roy Chowdhury": {
         "revenue": 45216,
         "count": 4
@@ -64420,10 +64420,10 @@
     },
     "workingAgents": [
       "Rani Singh",
+      "Jivesh Harde",
       "Honey Talreja",
       "Kush Shah",
       "Vivek Shah",
-      "Jivesh Harde",
       "Kausturi Roy Chowdhury",
       "Naveen Suwalka",
       "Amol Landge",
@@ -66342,9 +66342,9 @@
   },
   {
     "date": "2026-08-29",
-    "totalRevenue": 193209,
-    "salesCount": 18,
-    "transactions": 18,
+    "totalRevenue": 182833,
+    "salesCount": 17,
+    "transactions": 17,
     "highestSale": {
       "amount": 17073,
       "agent": "Self Serve",
@@ -66380,8 +66380,8 @@
         "count": 1
       },
       "Amol Landge": {
-        "revenue": 31128,
-        "count": 3
+        "revenue": 20752,
+        "count": 2
       },
       "Preyashi Roy": {
         "revenue": 12000,
@@ -66398,8 +66398,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 160884,
-        "count": 13
+        "revenue": 150508,
+        "count": 12
       },
       "Quarterly Max": {
         "revenue": 19500,
@@ -66412,8 +66412,8 @@
         "count": 10
       },
       "Renewals": {
-        "revenue": 31128,
-        "count": 3
+        "revenue": 20752,
+        "count": 2
       },
       "Direct Sale": {
         "revenue": 58756,
@@ -85143,9 +85143,9 @@
       "revenue": 18000
     },
     "missedLeads": {
-      "Connected": 278,
-      "Interested": 187,
-      "Paise Dega": 20
+      "Connected": 279,
+      "Interested": 190,
+      "Paise Dega": 21
     },
     "refunds": {
       "count": 3,
