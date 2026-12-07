@@ -35213,7 +35213,7 @@
   {
     "date": "2026-02-02",
     "totalRevenue": 51768,
-    "salesCount": 7,
+    "salesCount": 6,
     "transactions": 7,
     "highestSale": {
       "amount": 12500,
@@ -35227,11 +35227,11 @@
       },
       "Amol Landge": {
         "revenue": 12250,
-        "count": 2
+        "count": 1.5
       },
       "Tanu Chouhan": {
         "revenue": 2250,
-        "count": 1
+        "count": 0.5
       },
       "Honey Talreja": {
         "revenue": 24716,
@@ -35245,7 +35245,7 @@
       },
       "Annual Mini": {
         "revenue": 4500,
-        "count": 2
+        "count": 1
       },
       "Monthly Plus": {
         "revenue": 352,
@@ -35255,7 +35255,7 @@
     "sources": {
       "Organic": {
         "revenue": 28916,
-        "count": 4
+        "count": 3
       },
       "Events": {
         "revenue": 10000,
@@ -35770,7 +35770,7 @@
   {
     "date": "2026-02-08",
     "totalRevenue": 123242,
-    "salesCount": 15,
+    "salesCount": 14,
     "transactions": 15,
     "highestSale": {
       "amount": 12399,
@@ -35780,7 +35780,7 @@
     "agents": {
       "Kunj Panchal": {
         "revenue": 13000,
-        "count": 2
+        "count": 1.5
       },
       "Amol Landge": {
         "revenue": 12000,
@@ -35800,7 +35800,7 @@
       },
       "Tanu Chouhan": {
         "revenue": 2000,
-        "count": 1
+        "count": 0.5
       },
       "Aman Chag": {
         "revenue": 14900,
@@ -35826,7 +35826,7 @@
       },
       "Quarterly Max": {
         "revenue": 13461,
-        "count": 4
+        "count": 3
       },
       "Quarterly Plus": {
         "revenue": 2900,
@@ -35836,7 +35836,7 @@
     "sources": {
       "Organic": {
         "revenue": 80662,
-        "count": 10
+        "count": 9
       },
       "Renewals": {
         "revenue": 42580,
@@ -39229,7 +39229,7 @@
   {
     "date": "2026-03-14",
     "totalRevenue": 107996,
-    "salesCount": 13,
+    "salesCount": 12,
     "transactions": 13,
     "highestSale": {
       "amount": 13000,
@@ -39239,7 +39239,7 @@
     "agents": {
       "Aman Chag": {
         "revenue": 18350,
-        "count": 2
+        "count": 1.5
       },
       "Amol Landge": {
         "revenue": 24100,
@@ -39251,7 +39251,7 @@
       },
       "Prerak Bhavsar": {
         "revenue": 16850,
-        "count": 2
+        "count": 1.5
       },
       "Honey Talreja": {
         "revenue": 28500,
@@ -39265,7 +39265,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 83700,
-        "count": 8
+        "count": 7
       },
       "Annual Mini": {
         "revenue": 5700,
@@ -39283,7 +39283,7 @@
     "sources": {
       "Organic": {
         "revenue": 92459,
-        "count": 11
+        "count": 10
       },
       "Renewals": {
         "revenue": 12000,
@@ -41099,7 +41099,7 @@
   {
     "date": "2026-03-31",
     "totalRevenue": 320259,
-    "salesCount": 36,
+    "salesCount": 35,
     "transactions": 36,
     "highestSale": {
       "amount": 12216,
@@ -41125,7 +41125,7 @@
       },
       "Vikas Poonia": {
         "revenue": 65000,
-        "count": 7
+        "count": 6.5
       },
       "Riya Patel": {
         "revenue": 17000,
@@ -41137,7 +41137,7 @@
       },
       "Amol Landge": {
         "revenue": 50363,
-        "count": 6
+        "count": 5.5
       },
       "Aman Chag": {
         "revenue": 23400,
@@ -41151,7 +41151,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 287216,
-        "count": 29
+        "count": 28
       },
       "Quarterly Plus": {
         "revenue": 9218,
@@ -41177,7 +41177,7 @@
       },
       "Renewals": {
         "revenue": 153363,
-        "count": 17
+        "count": 16
       },
       "Upgrade": {
         "revenue": 8500,
@@ -42848,7 +42848,7 @@
   {
     "date": "2026-04-15",
     "totalRevenue": 140501,
-    "salesCount": 18,
+    "salesCount": 17,
     "transactions": 18,
     "highestSale": {
       "amount": 13796,
@@ -42858,7 +42858,7 @@
     "agents": {
       "Amol Landge": {
         "revenue": 19626,
-        "count": 3
+        "count": 2.5
       },
       "Aman Chag": {
         "revenue": 13700,
@@ -42870,7 +42870,7 @@
       },
       "Vikas Poonia": {
         "revenue": 5250,
-        "count": 1
+        "count": 0.5
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 11800,
@@ -42904,7 +42904,7 @@
       },
       "Annual Max": {
         "revenue": 101973,
-        "count": 10
+        "count": 9
       },
       "Annual Mini": {
         "revenue": 14843,
@@ -42918,7 +42918,7 @@
       },
       "Renewals": {
         "revenue": 10500,
-        "count": 2
+        "count": 1
       },
       "Direct Sale": {
         "revenue": 32766,
@@ -44010,7 +44010,7 @@
   {
     "date": "2026-04-23",
     "totalRevenue": 190332.93000000002,
-    "salesCount": 23,
+    "salesCount": 22.5,
     "transactions": 23,
     "highestSale": {
       "amount": 12976.98,
@@ -44056,11 +44056,11 @@
       },
       "Tanveer Ahmed": {
         "revenue": 3787,
-        "count": 1
+        "count": 0.5
       },
       "Rishabh Sharma": {
         "revenue": 3787,
-        "count": 1
+        "count": 0.5
       },
       "Jivesh Harde": {
         "revenue": 12216,
@@ -44082,7 +44082,7 @@
       },
       "Annual Plus": {
         "revenue": 3787,
-        "count": 1
+        "count": 0.5
       },
       "Quarterly Max": {
         "revenue": 28860,
@@ -44092,7 +44092,7 @@
     "sources": {
       "Organic": {
         "revenue": 120593,
-        "count": 14
+        "count": 13.5
       },
       "Renewals": {
         "revenue": 30000,
@@ -44387,7 +44387,7 @@
   {
     "date": "2026-04-25",
     "totalRevenue": 130121,
-    "salesCount": 20,
+    "salesCount": 19,
     "transactions": 20,
     "highestSale": {
       "amount": 12216,
@@ -44413,11 +44413,11 @@
       },
       "Preyashi Roy": {
         "revenue": 2182,
-        "count": 1
+        "count": 0.5
       },
       "Navjeevan Mishra": {
         "revenue": 2182,
-        "count": 1
+        "count": 0.5
       },
       "Sneha Anand": {
         "revenue": 12001,
@@ -44443,7 +44443,7 @@
       },
       "Quarterly Max": {
         "revenue": 36338,
-        "count": 9
+        "count": 8
       },
       "Annual Max": {
         "revenue": 70650,
@@ -44461,7 +44461,7 @@
       },
       "Organic": {
         "revenue": 38191,
-        "count": 6
+        "count": 5
       },
       "Direct Sale": {
         "revenue": 28095,
@@ -44553,7 +44553,7 @@
   {
     "date": "2026-04-26",
     "totalRevenue": 359569,
-    "salesCount": 44,
+    "salesCount": 43.5,
     "transactions": 44,
     "highestSale": {
       "amount": 14055,
@@ -44607,7 +44607,7 @@
       },
       "Shivani Gupta": {
         "revenue": 36250,
-        "count": 4
+        "count": 3.5
       },
       "Sneha Anand": {
         "revenue": 4000,
@@ -44617,7 +44617,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 284449,
-        "count": 27
+        "count": 26.5
       },
       "Quarterly Max": {
         "revenue": 50758,
@@ -44635,7 +44635,7 @@
       },
       "Events": {
         "revenue": 172343,
-        "count": 21
+        "count": 20.5
       },
       "Overlap Deals": {
         "revenue": 15116,
@@ -45582,7 +45582,7 @@
   {
     "date": "2026-05-01",
     "totalRevenue": 282543.07,
-    "salesCount": 36,
+    "salesCount": 35,
     "transactions": 36,
     "highestSale": {
       "amount": 12216,
@@ -45592,7 +45592,7 @@
     "agents": {
       "Somya Choraria": {
         "revenue": 22264,
-        "count": 3
+        "count": 2.5
       },
       "Sneha Anand": {
         "revenue": 26530,
@@ -45628,13 +45628,13 @@
       },
       "Tanveer Ahmed": {
         "revenue": 5900,
-        "count": 1
+        "count": 0.5
       }
     },
     "plans": {
       "Annual Max": {
         "revenue": 220111.67,
-        "count": 22
+        "count": 21
       },
       "Quarterly Max": {
         "revenue": 38884,
@@ -45656,7 +45656,7 @@
     "sources": {
       "Organic": {
         "revenue": 210187,
-        "count": 26
+        "count": 25
       },
       "Renewals": {
         "revenue": 12001,
@@ -46742,7 +46742,7 @@
   {
     "date": "2026-05-06",
     "totalRevenue": 189917,
-    "salesCount": 27,
+    "salesCount": 26,
     "transactions": 27,
     "highestSale": {
       "amount": 14680,
@@ -46752,7 +46752,7 @@
     "agents": {
       "Prerak Bhavsar": {
         "revenue": 21237,
-        "count": 4
+        "count": 3.5
       },
       "Somya Choraria": {
         "revenue": 4000,
@@ -46768,7 +46768,7 @@
       },
       "Amol Landge": {
         "revenue": 12000,
-        "count": 2
+        "count": 1.5
       },
       "Honey Talreja": {
         "revenue": 22651,
@@ -46806,7 +46806,7 @@
     "plans": {
       "Quarterly Max": {
         "revenue": 34268,
-        "count": 9
+        "count": 8
       },
       "Annual Mini": {
         "revenue": 22295,
@@ -46828,7 +46828,7 @@
       },
       "Renewals": {
         "revenue": 29376,
-        "count": 5
+        "count": 4
       },
       "Upgrade": {
         "revenue": 0,
@@ -47296,7 +47296,7 @@
   {
     "date": "2026-05-09",
     "totalRevenue": 238284,
-    "salesCount": 34,
+    "salesCount": 32.5,
     "transactions": 34,
     "highestSale": {
       "amount": 14499,
@@ -47314,15 +47314,15 @@
       },
       "Somya Choraria": {
         "revenue": 29000,
-        "count": 3
+        "count": 2.5
       },
       "Yash Sharma": {
         "revenue": 31583,
-        "count": 5
+        "count": 4.5
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 9000,
-        "count": 2
+        "count": 1.5
       },
       "Tanveer Ahmed": {
         "revenue": 4086,
@@ -47364,7 +47364,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 181170,
-        "count": 19
+        "count": 17.5
       },
       "Quarterly Max": {
         "revenue": 25086,
@@ -47386,7 +47386,7 @@
     "sources": {
       "Organic": {
         "revenue": 145275,
-        "count": 15
+        "count": 14.5
       },
       "Renewals": {
         "revenue": 14376,
@@ -47394,7 +47394,7 @@
       },
       "Events": {
         "revenue": 31000,
-        "count": 5
+        "count": 4
       },
       "Direct Sale": {
         "revenue": 28511,
@@ -48446,7 +48446,7 @@
   {
     "date": "2026-05-16",
     "totalRevenue": 232229,
-    "salesCount": 30,
+    "salesCount": 29,
     "transactions": 30,
     "highestSale": {
       "amount": 14975,
@@ -48476,7 +48476,7 @@
       },
       "Vikas Poonia": {
         "revenue": 17000,
-        "count": 2
+        "count": 1.5
       },
       "Shikha Singh": {
         "revenue": 12000,
@@ -48504,7 +48504,7 @@
       },
       "Honey Talreja": {
         "revenue": 9363,
-        "count": 2
+        "count": 1.5
       },
       "Sneha Anand": {
         "revenue": 10000,
@@ -48526,7 +48526,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 182663,
-        "count": 18
+        "count": 17
       },
       "Quarterly Max": {
         "revenue": 38038,
@@ -48540,7 +48540,7 @@
     "sources": {
       "Organic": {
         "revenue": 164030,
-        "count": 19
+        "count": 18
       },
       "Renewals": {
         "revenue": 10500,
@@ -49788,7 +49788,7 @@
   {
     "date": "2026-05-23",
     "totalRevenue": 201799,
-    "salesCount": 23,
+    "salesCount": 22,
     "transactions": 23,
     "highestSale": {
       "amount": 14975,
@@ -49818,11 +49818,11 @@
       },
       "Prasoon Dixit": {
         "revenue": 5150,
-        "count": 1
+        "count": 0.5
       },
       "Amol Landge": {
         "revenue": 5150,
-        "count": 1
+        "count": 0.5
       },
       "Tanveer Ahmed": {
         "revenue": 22216,
@@ -49852,7 +49852,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 171500,
-        "count": 18
+        "count": 17
       },
       "Quarterly Max": {
         "revenue": 14306,
@@ -49866,7 +49866,7 @@
     "sources": {
       "Organic": {
         "revenue": 141516,
-        "count": 16
+        "count": 15
       },
       "Upgrade": {
         "revenue": 10000,
@@ -50205,7 +50205,7 @@
   {
     "date": "2026-05-25",
     "totalRevenue": 160721.82,
-    "salesCount": 17,
+    "salesCount": 16,
     "transactions": 17,
     "highestSale": {
       "amount": 14000,
@@ -50219,7 +50219,7 @@
       },
       "Yash Sharma": {
         "revenue": 13000,
-        "count": 2
+        "count": 1.5
       },
       "Tanveer Ahmed": {
         "revenue": 24000,
@@ -50239,7 +50239,7 @@
       },
       "Honey Talreja": {
         "revenue": 5000,
-        "count": 1
+        "count": 0.5
       },
       "Sandeep Kumar": {
         "revenue": 10000,
@@ -50257,13 +50257,13 @@
       },
       "Annual Max": {
         "revenue": 147221.82,
-        "count": 15
+        "count": 14
       }
     },
     "sources": {
       "Organic": {
         "revenue": 125000,
-        "count": 13
+        "count": 12
       },
       "Renewals": {
         "revenue": 20376,
@@ -51313,7 +51313,7 @@
   {
     "date": "2026-05-31",
     "totalRevenue": 358143.54,
-    "salesCount": 38,
+    "salesCount": 37,
     "transactions": 38,
     "highestSale": {
       "amount": 12493,
@@ -51347,7 +51347,7 @@
       },
       "Honey Talreja": {
         "revenue": 36500,
-        "count": 4
+        "count": 3.5
       },
       "Navjeevan Mishra": {
         "revenue": 25000,
@@ -51375,7 +51375,7 @@
       },
       "Shivani Gupta": {
         "revenue": 4500,
-        "count": 1
+        "count": 0.5
       },
       "Yash Sharma": {
         "revenue": 40000,
@@ -51385,7 +51385,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 318839.75,
-        "count": 32
+        "count": 31
       },
       "Quarterly Max": {
         "revenue": 9500,
@@ -51403,7 +51403,7 @@
     "sources": {
       "Organic": {
         "revenue": 256500,
-        "count": 28
+        "count": 27
       },
       "Renewals": {
         "revenue": 59752,
@@ -52237,12 +52237,12 @@
   {
     "date": "2026-06-05",
     "totalRevenue": 169830,
-    "salesCount": 19,
+    "salesCount": 18.5,
     "transactions": 19,
     "highestSale": {
-      "amount": 12493,
-      "agent": "Self Serve",
-      "source": "Direct Sale"
+      "amount": 13200,
+      "agent": "Vivek Shah",
+      "source": "Inside Sales"
     },
     "agents": {
       "Vikas Poonia": {
@@ -52263,7 +52263,7 @@
       },
       "Vivek Shah": {
         "revenue": 6600,
-        "count": 1
+        "count": 0.5
       },
       "Somya Choraria": {
         "revenue": 6300,
@@ -52281,7 +52281,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 151814,
-        "count": 15
+        "count": 14.5
       },
       "Quarterly Plus": {
         "revenue": 5710,
@@ -52303,7 +52303,7 @@
       },
       "Organic": {
         "revenue": 105400,
-        "count": 11
+        "count": 10.5
       },
       "Direct Sale": {
         "revenue": 37054,
@@ -53478,17 +53478,17 @@
   {
     "date": "2026-06-12",
     "totalRevenue": 187036,
-    "salesCount": 20,
+    "salesCount": 19,
     "transactions": 20,
     "highestSale": {
-      "amount": 13600,
+      "amount": 27200,
       "agent": "Amol Landge",
       "source": "Inside Sales"
     },
     "agents": {
       "Amol Landge": {
         "revenue": 18299,
-        "count": 2
+        "count": 1.5
       },
       "Honey Talreja": {
         "revenue": 22000,
@@ -53508,7 +53508,7 @@
       },
       "Preyashi Roy": {
         "revenue": 15400,
-        "count": 2
+        "count": 1.5
       },
       "Sneha Anand": {
         "revenue": 12710,
@@ -53546,7 +53546,7 @@
       },
       "B2B": {
         "revenue": 17000,
-        "count": 2
+        "count": 1
       }
     },
     "sources": {
@@ -53556,7 +53556,7 @@
       },
       "B2B": {
         "revenue": 17000,
-        "count": 2
+        "count": 1
       },
       "Overlap Deals": {
         "revenue": 20232,
@@ -53715,7 +53715,7 @@
   {
     "date": "2026-06-13",
     "totalRevenue": 211908,
-    "salesCount": 25,
+    "salesCount": 23.5,
     "transactions": 25,
     "highestSale": {
       "amount": 13573,
@@ -53733,11 +53733,11 @@
       },
       "Yash Sharma": {
         "revenue": 5000,
-        "count": 1
+        "count": 0.5
       },
       "Preyashi Roy": {
         "revenue": 5000,
-        "count": 1
+        "count": 0.5
       },
       "Prasoon Dixit": {
         "revenue": 22000,
@@ -53753,7 +53753,7 @@
       },
       "Prerak Bhavsar": {
         "revenue": 37900,
-        "count": 5
+        "count": 4.5
       },
       "Tanveer Ahmed": {
         "revenue": 25789,
@@ -53779,11 +53779,11 @@
       },
       "Annual Max": {
         "revenue": 150393,
-        "count": 15
+        "count": 14.5
       },
       "Annual Mini": {
         "revenue": 10000,
-        "count": 2
+        "count": 1
       },
       "Quarterly Max": {
         "revenue": 15000,
@@ -53793,7 +53793,7 @@
     "sources": {
       "Organic": {
         "revenue": 112900,
-        "count": 14
+        "count": 12.5
       },
       "Upgrade": {
         "revenue": 7000,
@@ -53995,7 +53995,7 @@
   {
     "date": "2026-06-14",
     "totalRevenue": 295300,
-    "salesCount": 35,
+    "salesCount": 34,
     "transactions": 35,
     "highestSale": {
       "amount": 17000,
@@ -54021,11 +54021,11 @@
       },
       "Honey Talreja": {
         "revenue": 19900,
-        "count": 3
+        "count": 2.5
       },
       "Preyashi Roy": {
         "revenue": 29600,
-        "count": 3
+        "count": 2.5
       },
       "Yash Sharma": {
         "revenue": 20199,
@@ -54063,7 +54063,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 252094,
-        "count": 25
+        "count": 24
       },
       "Quarterly Max": {
         "revenue": 32699,
@@ -54081,7 +54081,7 @@
     "sources": {
       "Organic": {
         "revenue": 174600,
-        "count": 19
+        "count": 18
       },
       "Events": {
         "revenue": 105327,
@@ -54690,12 +54690,12 @@
   {
     "date": "2026-06-19",
     "totalRevenue": 217214.25,
-    "salesCount": 21,
+    "salesCount": 20,
     "transactions": 21,
     "highestSale": {
-      "amount": 13573,
-      "agent": "Self Serve",
-      "source": "Direct Sale"
+      "amount": 24000,
+      "agent": "Preyashi Roy",
+      "source": "Inside Sales"
     },
     "agents": {
       "Shikha Singh": {
@@ -54704,7 +54704,7 @@
       },
       "Preyashi Roy": {
         "revenue": 42216,
-        "count": 4
+        "count": 3.5
       },
       "Prerak Bhavsar": {
         "revenue": 23000,
@@ -54724,7 +54724,7 @@
       },
       "Honey Talreja": {
         "revenue": 12000,
-        "count": 1
+        "count": 0.5
       },
       "Prasoon Dixit": {
         "revenue": 22000,
@@ -54746,7 +54746,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 183522,
-        "count": 16
+        "count": 15
       },
       "Quarterly Max": {
         "revenue": 14756,
@@ -54760,7 +54760,7 @@
     "sources": {
       "Organic": {
         "revenue": 148000,
-        "count": 14
+        "count": 13
       },
       "Renewals": {
         "revenue": 24376,
@@ -54863,7 +54863,7 @@
   {
     "date": "2026-06-20",
     "totalRevenue": 193123,
-    "salesCount": 22,
+    "salesCount": 21,
     "transactions": 22,
     "highestSale": {
       "amount": 13573,
@@ -54873,7 +54873,7 @@
     "agents": {
       "Jivesh Harde": {
         "revenue": 16500,
-        "count": 2
+        "count": 1.5
       },
       "Prerak Bhavsar": {
         "revenue": 8000,
@@ -54885,7 +54885,7 @@
       },
       "Sneha Anand": {
         "revenue": 5500,
-        "count": 1
+        "count": 0.5
       },
       "Honey Talreja": {
         "revenue": 15500,
@@ -54911,7 +54911,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 172316,
-        "count": 18
+        "count": 17
       },
       "Quarterly Max": {
         "revenue": 10000,
@@ -54925,7 +54925,7 @@
     "sources": {
       "Organic": {
         "revenue": 92051,
-        "count": 11
+        "count": 10
       },
       "Upgrade": {
         "revenue": 8000,
@@ -55332,11 +55332,11 @@
   {
     "date": "2026-06-23",
     "totalRevenue": 139609,
-    "salesCount": 20,
+    "salesCount": 17,
     "transactions": 20,
     "highestSale": {
-      "amount": 12000,
-      "agent": "Naba Usama Saiedi",
+      "amount": 24000,
+      "agent": "Preyashi Roy",
       "source": "Inside Sales"
     },
     "agents": {
@@ -55346,7 +55346,7 @@
       },
       "Honey Talreja": {
         "revenue": 54000,
-        "count": 6
+        "count": 5.5
       },
       "Vikas Poonia": {
         "revenue": 10376,
@@ -55358,23 +55358,23 @@
       },
       "Prerak Bhavsar": {
         "revenue": 7000,
-        "count": 2
+        "count": 1.5
       },
       "Somya Choraria": {
         "revenue": 5000,
-        "count": 1
+        "count": 0.5
       },
       "Preyashi Roy": {
         "revenue": 12000,
-        "count": 1
+        "count": 0.5
       },
       "Shikha Singh": {
         "revenue": 4800,
-        "count": 1
+        "count": 0.5
       },
       "Shubham Rai": {
         "revenue": 5000,
-        "count": 1
+        "count": 0.5
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 3160,
@@ -55388,7 +55388,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 128289,
-        "count": 17
+        "count": 14
       },
       "Quarterly Max": {
         "revenue": 5000,
@@ -55402,7 +55402,7 @@
     "sources": {
       "Organic": {
         "revenue": 120800,
-        "count": 14
+        "count": 11
       },
       "Renewals": {
         "revenue": 10376,
@@ -55962,7 +55962,7 @@
   {
     "date": "2026-06-27",
     "totalRevenue": 324711,
-    "salesCount": 34,
+    "salesCount": 33,
     "transactions": 34,
     "highestSale": {
       "amount": 13573,
@@ -55984,7 +55984,7 @@
       },
       "Chhaya Patel": {
         "revenue": 26400,
-        "count": 3
+        "count": 2.5
       },
       "Prasoon Dixit": {
         "revenue": 17000,
@@ -55996,7 +55996,7 @@
       },
       "Honey Talreja": {
         "revenue": 54000,
-        "count": 6
+        "count": 5.5
       },
       "Vikas Poonia": {
         "revenue": 35326,
@@ -56026,7 +56026,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 302853,
-        "count": 29
+        "count": 28
       },
       "Quarterly Plus": {
         "revenue": 0,
@@ -56040,7 +56040,7 @@
     "sources": {
       "Organic": {
         "revenue": 287226,
-        "count": 30
+        "count": 29
       },
       "Renewals": {
         "revenue": 20752,
@@ -56264,11 +56264,11 @@
   {
     "date": "2026-06-29",
     "totalRevenue": 147358,
-    "salesCount": 15,
+    "salesCount": 14.5,
     "transactions": 15,
     "highestSale": {
-      "amount": 13573,
-      "agent": "Chhaya Patel",
+      "amount": 20400,
+      "agent": "Shikha Singh",
       "source": "Inside Sales"
     },
     "agents": {
@@ -56282,7 +56282,7 @@
       },
       "Shikha Singh": {
         "revenue": 10200,
-        "count": 1
+        "count": 0.5
       },
       "Sneha Anand": {
         "revenue": 11000,
@@ -56290,7 +56290,7 @@
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 6800,
-        "count": 1
+        "count": 0.5
       },
       "Chhaya Patel": {
         "revenue": 13573,
@@ -56316,7 +56316,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 108552,
-        "count": 11
+        "count": 10.5
       },
       "Annual Mini": {
         "revenue": 5000,
@@ -56326,7 +56326,7 @@
     "sources": {
       "Organic": {
         "revenue": 93176,
-        "count": 9
+        "count": 8.5
       },
       "Renewals": {
         "revenue": 15376,
@@ -57149,11 +57149,11 @@
   {
     "date": "2026-07-04",
     "totalRevenue": 364072.4,
-    "salesCount": 38,
+    "salesCount": 36,
     "transactions": 38,
     "highestSale": {
-      "amount": 14055,
-      "agent": "Kausturi Roy Chowdhury",
+      "amount": 20000,
+      "agent": "Chhaya Patel",
       "source": "Inside Sales"
     },
     "agents": {
@@ -57187,11 +57187,11 @@
       },
       "Honey Talreja": {
         "revenue": 38176,
-        "count": 5
+        "count": 4.5
       },
       "Shubham Rai": {
         "revenue": 19000,
-        "count": 3
+        "count": 2.5
       },
       "Shikha Singh": {
         "revenue": 12000,
@@ -57199,11 +57199,11 @@
       },
       "Chhaya Patel": {
         "revenue": 20000,
-        "count": 2
+        "count": 1.5
       },
       "Yash Sharma": {
         "revenue": 10000,
-        "count": 1
+        "count": 0.5
       },
       "Kush Shah": {
         "revenue": 10000,
@@ -57217,11 +57217,11 @@
     "plans": {
       "Quarterly Max": {
         "revenue": 20300,
-        "count": 5
+        "count": 4
       },
       "Annual Max": {
         "revenue": 287513.4,
-        "count": 27
+        "count": 26
       },
       "Annual Plus": {
         "revenue": 19667,
@@ -57235,7 +57235,7 @@
     "sources": {
       "Organic": {
         "revenue": 180892,
-        "count": 20
+        "count": 18
       },
       "Events": {
         "revenue": 106795,
@@ -57409,11 +57409,11 @@
   {
     "date": "2026-07-05",
     "totalRevenue": 389224,
-    "salesCount": 39,
+    "salesCount": 37,
     "transactions": 39,
     "highestSale": {
-      "amount": 17500,
-      "agent": "Jivesh Harde",
+      "amount": 22000,
+      "agent": "Yash Sharma",
       "source": "Inside Sales"
     },
     "agents": {
@@ -57431,7 +57431,7 @@
       },
       "Yash Sharma": {
         "revenue": 11000,
-        "count": 1
+        "count": 0.5
       },
       "Prerak Bhavsar": {
         "revenue": 6500,
@@ -57439,7 +57439,7 @@
       },
       "Honey Talreja": {
         "revenue": 50000,
-        "count": 5
+        "count": 3.5
       },
       "Jivesh Harde": {
         "revenue": 49500,
@@ -57473,7 +57473,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 347727,
-        "count": 32
+        "count": 30
       },
       "Quarterly Max": {
         "revenue": 24956,
@@ -57491,7 +57491,7 @@
     "sources": {
       "Organic": {
         "revenue": 191000,
-        "count": 19
+        "count": 17.5
       },
       "Events": {
         "revenue": 107752,
@@ -57503,7 +57503,7 @@
       },
       "Renewals": {
         "revenue": 55700,
-        "count": 6
+        "count": 5.5
       },
       "Direct Sale": {
         "revenue": 28272,
@@ -57768,7 +57768,7 @@
   {
     "date": "2026-07-08",
     "totalRevenue": 118620.9,
-    "salesCount": 16,
+    "salesCount": 15,
     "transactions": 16,
     "highestSale": {
       "amount": 14055,
@@ -57778,11 +57778,11 @@
     "agents": {
       "Prerak Bhavsar": {
         "revenue": 1400,
-        "count": 1
+        "count": 0.5
       },
       "Kush Shah": {
         "revenue": 5900,
-        "count": 2
+        "count": 1.5
       },
       "Vikas Poonia": {
         "revenue": 18756,
@@ -57816,7 +57816,7 @@
     "plans": {
       "Quarterly Plus": {
         "revenue": 5500,
-        "count": 3
+        "count": 2
       },
       "Annual Max": {
         "revenue": 91555,
@@ -57830,7 +57830,7 @@
     "sources": {
       "Organic": {
         "revenue": 79500,
-        "count": 11
+        "count": 10
       },
       "Upgrade": {
         "revenue": 3000,
@@ -57965,7 +57965,7 @@
   {
     "date": "2026-07-09",
     "totalRevenue": 173544,
-    "salesCount": 22,
+    "salesCount": 21.5,
     "transactions": 22,
     "highestSale": {
       "amount": 12216,
@@ -58003,11 +58003,11 @@
       },
       "Tanveer Ahmed": {
         "revenue": 3160,
-        "count": 1
+        "count": 0.5
       },
       "Amol Landge": {
         "revenue": 3160,
-        "count": 1
+        "count": 0.5
       },
       "Prerak Bhavsar": {
         "revenue": 5000,
@@ -58029,7 +58029,7 @@
     "plans": {
       "Quarterly Plus": {
         "revenue": 5960,
-        "count": 2
+        "count": 1.5
       },
       "Annual Max": {
         "revenue": 134668,
@@ -58047,7 +58047,7 @@
     "sources": {
       "Organic": {
         "revenue": 121660,
-        "count": 16
+        "count": 15.5
       },
       "Upgrade": {
         "revenue": 0,
@@ -58180,11 +58180,11 @@
   {
     "date": "2026-07-10",
     "totalRevenue": 127036,
-    "salesCount": 14,
+    "salesCount": 13,
     "transactions": 14,
     "highestSale": {
-      "amount": 12000,
-      "agent": "Vivek Shah",
+      "amount": 21000,
+      "agent": "Kush Shah",
       "source": "Inside Sales"
     },
     "agents": {
@@ -58210,7 +58210,7 @@
       },
       "Kush Shah": {
         "revenue": 25500,
-        "count": 3
+        "count": 2.5
       },
       "Jivesh Harde": {
         "revenue": 22000,
@@ -58222,7 +58222,7 @@
       },
       "Preyashi Roy": {
         "revenue": 10500,
-        "count": 1
+        "count": 0.5
       }
     },
     "plans": {
@@ -58232,7 +58232,7 @@
       },
       "Annual Max": {
         "revenue": 109376,
-        "count": 10
+        "count": 9
       },
       "Quarterly Max": {
         "revenue": 8500,
@@ -58246,7 +58246,7 @@
     "sources": {
       "Organic": {
         "revenue": 109000,
-        "count": 11
+        "count": 10
       },
       "Renewals": {
         "revenue": 14876,
@@ -58395,7 +58395,7 @@
   {
     "date": "2026-07-12",
     "totalRevenue": 296982,
-    "salesCount": 27,
+    "salesCount": 26,
     "transactions": 27,
     "highestSale": {
       "amount": 17073,
@@ -58413,7 +58413,7 @@
       },
       "Honey Talreja": {
         "revenue": 42500,
-        "count": 5
+        "count": 4.5
       },
       "Vikas Poonia": {
         "revenue": 20752,
@@ -58437,7 +58437,7 @@
       },
       "Sneha Anand": {
         "revenue": 5500,
-        "count": 1
+        "count": 0.5
       },
       "Shikha Singh": {
         "revenue": 12000,
@@ -58459,7 +58459,7 @@
       },
       "Annual Mini": {
         "revenue": 11000,
-        "count": 2
+        "count": 1
       },
       "Quarterly Plus": {
         "revenue": 3160,
@@ -58469,7 +58469,7 @@
     "sources": {
       "Organic": {
         "revenue": 186500,
-        "count": 18
+        "count": 17
       },
       "Events": {
         "revenue": 41128,
@@ -59025,7 +59025,7 @@
   {
     "date": "2026-07-16",
     "totalRevenue": 217266.55,
-    "salesCount": 22,
+    "salesCount": 21.5,
     "transactions": 22,
     "highestSale": {
       "amount": 15681.55,
@@ -59055,7 +59055,7 @@
       },
       "Honey Talreja": {
         "revenue": 13100,
-        "count": 3
+        "count": 2.5
       },
       "Prerak Bhavsar": {
         "revenue": 43500,
@@ -59073,7 +59073,7 @@
       },
       "Annual Max": {
         "revenue": 201997.55,
-        "count": 19
+        "count": 18.5
       },
       "Quarterly Max": {
         "revenue": 9000,
@@ -59083,7 +59083,7 @@
     "sources": {
       "Organic": {
         "revenue": 146716,
-        "count": 15
+        "count": 14.5
       },
       "Renewals": {
         "revenue": 45000,
@@ -59187,7 +59187,7 @@
   {
     "date": "2026-07-17",
     "totalRevenue": 103236,
-    "salesCount": 15,
+    "salesCount": 14.5,
     "transactions": 15,
     "highestSale": {
       "amount": 14500,
@@ -59201,7 +59201,7 @@
       },
       "Honey Talreja": {
         "revenue": 11500,
-        "count": 3
+        "count": 2.5
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 10500,
@@ -59227,7 +59227,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 75000,
-        "count": 8
+        "count": 7.5
       },
       "Quarterly Max": {
         "revenue": 18756,
@@ -59249,7 +59249,7 @@
       },
       "Renewals": {
         "revenue": 30000,
-        "count": 4
+        "count": 3.5
       },
       "Overlap Deals": {
         "revenue": 3160,
@@ -59478,9 +59478,9 @@
   },
   {
     "date": "2026-07-19",
-    "totalRevenue": 337435,
-    "salesCount": 35,
-    "transactions": 35,
+    "totalRevenue": 326935,
+    "salesCount": 34,
+    "transactions": 34,
     "highestSale": {
       "amount": 17073,
       "agent": "Self Serve",
@@ -59524,8 +59524,8 @@
         "count": 2
       },
       "Sneha Anand": {
-        "revenue": 25500,
-        "count": 3
+        "revenue": 15000,
+        "count": 2
       },
       "Shikha Singh": {
         "revenue": 21000,
@@ -59546,8 +59546,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 286160,
-        "count": 27
+        "revenue": 275660,
+        "count": 26
       },
       "Annual Plus": {
         "revenue": 7000,
@@ -59564,8 +59564,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 199105,
-        "count": 21
+        "revenue": 188605,
+        "count": 20
       },
       "Renewals": {
         "revenue": 57500,
@@ -59908,12 +59908,12 @@
   {
     "date": "2026-07-22",
     "totalRevenue": 158229.1,
-    "salesCount": 17,
+    "salesCount": 16,
     "transactions": 17,
     "highestSale": {
-      "amount": 12597.1,
-      "agent": "Self Serve",
-      "source": "Direct Sale"
+      "amount": 13200,
+      "agent": "Kush Shah",
+      "source": "Inside Sales"
     },
     "agents": {
       "Amol Landge": {
@@ -59934,11 +59934,11 @@
       },
       "Kush Shah": {
         "revenue": 6600,
-        "count": 1
+        "count": 0.5
       },
       "Jivesh Harde": {
         "revenue": 4400,
-        "count": 1
+        "count": 0.5
       },
       "Vivek Shah": {
         "revenue": 11000,
@@ -59964,7 +59964,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 145473.1,
-        "count": 15
+        "count": 14
       },
       "Quarterly Max": {
         "revenue": 7000,
@@ -59978,7 +59978,7 @@
       },
       "Organic": {
         "revenue": 105500,
-        "count": 11
+        "count": 10
       },
       "Upgrade": {
         "revenue": 4624,
@@ -60388,7 +60388,7 @@
   {
     "date": "2026-07-25",
     "totalRevenue": 280874,
-    "salesCount": 33,
+    "salesCount": 32.5,
     "transactions": 33,
     "highestSale": {
       "amount": 17073,
@@ -60402,7 +60402,7 @@
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 8383,
-        "count": 2
+        "count": 1.5
       },
       "Sneha Anand": {
         "revenue": 4500,
@@ -60452,7 +60452,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 240354,
-        "count": 23
+        "count": 22.5
       },
       "Quarterly Max": {
         "revenue": 26500,
@@ -60474,7 +60474,7 @@
       },
       "Organic": {
         "revenue": 167583,
-        "count": 20
+        "count": 19.5
       },
       "Events": {
         "revenue": 68504,
@@ -61136,7 +61136,7 @@
   {
     "date": "2026-07-30",
     "totalRevenue": 255894,
-    "salesCount": 28,
+    "salesCount": 27,
     "transactions": 28,
     "highestSale": {
       "amount": 17073,
@@ -61146,7 +61146,7 @@
     "agents": {
       "Vikas Poonia": {
         "revenue": 46752,
-        "count": 5
+        "count": 4.5
       },
       "Shubham Rai": {
         "revenue": 17500,
@@ -61154,7 +61154,7 @@
       },
       "Amol Landge": {
         "revenue": 37876,
-        "count": 4
+        "count": 3.5
       },
       "Honey Talreja": {
         "revenue": 42241,
@@ -61184,7 +61184,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 230972,
-        "count": 23
+        "count": 22
       },
       "Annual Mini": {
         "revenue": 4241,
@@ -61202,7 +61202,7 @@
       },
       "Organic": {
         "revenue": 160833,
-        "count": 19
+        "count": 18
       },
       "Events": {
         "revenue": 22000,
@@ -61257,12 +61257,12 @@
   {
     "date": "2026-07-31",
     "totalRevenue": 433923.3,
-    "salesCount": 44,
+    "salesCount": 43.5,
     "transactions": 44,
     "highestSale": {
-      "amount": 15763.5,
-      "agent": "Self Serve",
-      "source": "Direct Sale"
+      "amount": 22000,
+      "agent": "Honey Talreja",
+      "source": "Inside Sales"
     },
     "agents": {
       "Amol Landge": {
@@ -61299,7 +61299,7 @@
       },
       "Honey Talreja": {
         "revenue": 65000,
-        "count": 6
+        "count": 5.5
       },
       "Shikha Singh": {
         "revenue": 11000,
@@ -61313,7 +61313,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 394995.3,
-        "count": 36
+        "count": 35.5
       },
       "Quarterly Max": {
         "revenue": 35768,
@@ -61331,7 +61331,7 @@
       },
       "Organic": {
         "revenue": 218432,
-        "count": 22
+        "count": 21.5
       },
       "Upgrade": {
         "revenue": 3500,
@@ -64298,7 +64298,7 @@
   {
     "date": "2026-08-17",
     "totalRevenue": 209611.81,
-    "salesCount": 23,
+    "salesCount": 21.5,
     "transactions": 23,
     "highestSale": {
       "amount": 19573,
@@ -64312,11 +64312,11 @@
       },
       "Jivesh Harde": {
         "revenue": 44500,
-        "count": 5
+        "count": 4.5
       },
       "Honey Talreja": {
         "revenue": 8369,
-        "count": 2
+        "count": 1
       },
       "Kush Shah": {
         "revenue": 9000,
@@ -64348,23 +64348,23 @@
       },
       "Shivani Gupta": {
         "revenue": 2869,
-        "count": 1
+        "count": 0.5
       }
     },
     "plans": {
       "Annual Max": {
         "revenue": 178005,
-        "count": 16
+        "count": 15
       },
       "Quarterly Max": {
         "revenue": 25869,
-        "count": 6
+        "count": 5.5
       }
     },
     "sources": {
       "Organic": {
         "revenue": 203874,
-        "count": 22
+        "count": 20.5
       },
       "Overlap Deals": {
         "revenue": 5737.81,
@@ -64773,7 +64773,7 @@
   {
     "date": "2026-08-20",
     "totalRevenue": 269106.4,
-    "salesCount": 30,
+    "salesCount": 29.5,
     "transactions": 30,
     "highestSale": {
       "amount": 13000,
@@ -64807,7 +64807,7 @@
       },
       "Honey Talreja": {
         "revenue": 31188,
-        "count": 4
+        "count": 3.5
       },
       "Preyashi Roy": {
         "revenue": 23000,
@@ -64833,7 +64833,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 207788.4,
-        "count": 20
+        "count": 19.5
       },
       "Quarterly Max": {
         "revenue": 24756,
@@ -64851,7 +64851,7 @@
     "sources": {
       "Organic": {
         "revenue": 169688,
-        "count": 19
+        "count": 18.5
       },
       "Renewals": {
         "revenue": 61880,
@@ -64955,7 +64955,7 @@
   {
     "date": "2026-08-21",
     "totalRevenue": 314082,
-    "salesCount": 31,
+    "salesCount": 30,
     "transactions": 31,
     "highestSale": {
       "amount": 25500,
@@ -64965,11 +64965,11 @@
     "agents": {
       "Honey Talreja": {
         "revenue": 79946,
-        "count": 7
+        "count": 6.5
       },
       "Tanveer Ahmed": {
         "revenue": 36000,
-        "count": 4
+        "count": 3.5
       },
       "Sneha Anand": {
         "revenue": 11000,
@@ -65031,7 +65031,7 @@
       },
       "Annual Max": {
         "revenue": 216803,
-        "count": 21
+        "count": 20
       },
       "Annual Plus": {
         "revenue": 7000,
@@ -65045,7 +65045,7 @@
     "sources": {
       "Organic": {
         "revenue": 250227,
-        "count": 24
+        "count": 23
       },
       "Renewals": {
         "revenue": 17376,
@@ -65185,11 +65185,11 @@
   {
     "date": "2026-08-22",
     "totalRevenue": 273470,
-    "salesCount": 28,
+    "salesCount": 27.5,
     "transactions": 28,
     "highestSale": {
-      "amount": 13573,
-      "agent": "Honey Talreja",
+      "amount": 17074,
+      "agent": "Sneha Anand",
       "source": "Inside Sales"
     },
     "agents": {
@@ -65223,7 +65223,7 @@
       },
       "Sneha Anand": {
         "revenue": 20537,
-        "count": 2
+        "count": 1.5
       },
       "Shikha Singh": {
         "revenue": 22000,
@@ -65253,7 +65253,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 235505,
-        "count": 21
+        "count": 20.5
       },
       "Quarterly Max": {
         "revenue": 15425,
@@ -65271,7 +65271,7 @@
       },
       "Organic": {
         "revenue": 193537,
-        "count": 19
+        "count": 18.5
       },
       "Events": {
         "revenue": 22000,
@@ -65371,11 +65371,11 @@
   {
     "date": "2026-08-23",
     "totalRevenue": 380056,
-    "salesCount": 40,
+    "salesCount": 39,
     "transactions": 40,
     "highestSale": {
-      "amount": 12216,
-      "agent": "Vivek Shah",
+      "amount": 15000,
+      "agent": "Honey Talreja",
       "source": "Inside Sales"
     },
     "agents": {
@@ -65389,7 +65389,7 @@
       },
       "Honey Talreja": {
         "revenue": 47000,
-        "count": 5
+        "count": 4.5
       },
       "Vivek Shah": {
         "revenue": 24216,
@@ -65433,7 +65433,7 @@
       },
       "Tanveer Ahmed": {
         "revenue": 3500,
-        "count": 1
+        "count": 0.5
       },
       "Shikha Singh": {
         "revenue": 22000,
@@ -65455,7 +65455,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 343344,
-        "count": 32
+        "count": 31
       },
       "Quarterly Max": {
         "revenue": 28256,
@@ -65469,7 +65469,7 @@
     "sources": {
       "Organic": {
         "revenue": 194416,
-        "count": 22
+        "count": 21
       },
       "Events": {
         "revenue": 153376,
@@ -66720,7 +66720,7 @@
   {
     "date": "2026-08-31",
     "totalRevenue": 293474,
-    "salesCount": 30,
+    "salesCount": 29,
     "transactions": 30,
     "highestSale": {
       "amount": 17000,
@@ -66746,7 +66746,7 @@
       },
       "Honey Talreja": {
         "revenue": 43500,
-        "count": 4
+        "count": 3.5
       },
       "Chhaya Patel": {
         "revenue": 22000,
@@ -66758,7 +66758,7 @@
       },
       "Tanveer Ahmed": {
         "revenue": 10000,
-        "count": 2
+        "count": 1.5
       },
       "Yuvraj Singh Dodiya": {
         "revenue": 11000,
@@ -66780,7 +66780,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 251425,
-        "count": 24
+        "count": 23
       },
       "Quarterly Max": {
         "revenue": 18049,
@@ -66798,7 +66798,7 @@
     "sources": {
       "Organic": {
         "revenue": 154500,
-        "count": 15
+        "count": 14
       },
       "Renewals": {
         "revenue": 103636,
@@ -66856,7 +66856,7 @@
   {
     "date": "2026-09-01",
     "totalRevenue": 235508,
-    "salesCount": 25,
+    "salesCount": 24,
     "transactions": 25,
     "highestSale": {
       "amount": 18000,
@@ -66878,7 +66878,7 @@
       },
       "Kush Shah": {
         "revenue": 24500,
-        "count": 3
+        "count": 2
       },
       "Shubham Rai": {
         "revenue": 22000,
@@ -66924,7 +66924,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 179716,
-        "count": 17
+        "count": 16
       },
       "Quarterly Plus": {
         "revenue": 3160,
@@ -66942,7 +66942,7 @@
     "sources": {
       "No": {
         "revenue": 181000,
-        "count": 19
+        "count": 18
       },
       "Yes": {
         "revenue": 18000,
@@ -67078,7 +67078,7 @@
   {
     "date": "2026-09-02",
     "totalRevenue": 119650,
-    "salesCount": 15,
+    "salesCount": 14,
     "transactions": 15,
     "highestSale": {
       "amount": 12000,
@@ -67088,7 +67088,7 @@
     "agents": {
       "Honey Talreja": {
         "revenue": 31376,
-        "count": 4
+        "count": 3.5
       },
       "Chhaya Patel": {
         "revenue": 4500,
@@ -67096,7 +67096,7 @@
       },
       "Tanveer Ahmed": {
         "revenue": 5500,
-        "count": 1
+        "count": 0.5
       },
       "Jivesh Harde": {
         "revenue": 22000,
@@ -67126,7 +67126,7 @@
       },
       "Annual Max": {
         "revenue": 98413,
-        "count": 10
+        "count": 9
       },
       "Quarterly Plus": {
         "revenue": 3160,
@@ -67136,7 +67136,7 @@
     "sources": {
       "No": {
         "revenue": 100876,
-        "count": 12
+        "count": 11
       },
       "Direct Sale": {
         "revenue": 18774,
@@ -68164,7 +68164,7 @@
   {
     "date": "2026-09-07",
     "totalRevenue": 151521,
-    "salesCount": 19,
+    "salesCount": 18.5,
     "transactions": 19,
     "highestSale": {
       "amount": 13073,
@@ -68194,7 +68194,7 @@
       },
       "Sneha Anand": {
         "revenue": 2000,
-        "count": 1
+        "count": 0.5
       },
       "Rani Singh": {
         "revenue": 3160,
@@ -68232,7 +68232,7 @@
       },
       "Quarterly Max": {
         "revenue": 11000,
-        "count": 3
+        "count": 2.5
       },
       "Quarterly Plus": {
         "revenue": 9188,
@@ -68242,7 +68242,7 @@
     "sources": {
       "No": {
         "revenue": 123212,
-        "count": 14
+        "count": 13.5
       },
       "Direct Sale": {
         "revenue": 19393,
@@ -68409,7 +68409,7 @@
   {
     "date": "2026-09-08",
     "totalRevenue": 207225.86,
-    "salesCount": 24,
+    "salesCount": 23,
     "transactions": 24,
     "highestSale": {
       "amount": 13573,
@@ -68427,7 +68427,7 @@
       },
       "Prerak Bhavsar": {
         "revenue": 7382,
-        "count": 2
+        "count": 1.5
       },
       "Abhijeet Mathur": {
         "revenue": 12000,
@@ -68447,7 +68447,7 @@
       },
       "Amol Landge": {
         "revenue": 2000,
-        "count": 1
+        "count": 0.5
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 12215,
@@ -68489,7 +68489,7 @@
       },
       "Quarterly Max": {
         "revenue": 29652,
-        "count": 7
+        "count": 6
       },
       "Quarterly Plus": {
         "revenue": 3184,
@@ -68503,7 +68503,7 @@
     "sources": {
       "No": {
         "revenue": 149671,
-        "count": 18
+        "count": 17
       },
       "Yes": {
         "revenue": 0,
@@ -68784,7 +68784,7 @@
   {
     "date": "2026-09-10",
     "totalRevenue": 184896,
-    "salesCount": 21,
+    "salesCount": 20,
     "transactions": 21,
     "highestSale": {
       "amount": 12216,
@@ -68838,11 +68838,11 @@
       },
       "Kunal Sharma": {
         "revenue": 5500,
-        "count": 1
+        "count": 0.5
       },
       "Tanveer Ahmed": {
         "revenue": 5500,
-        "count": 1
+        "count": 0.5
       },
       "Others": {
         "revenue": 10376,
@@ -68852,7 +68852,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 154968,
-        "count": 15
+        "count": 14
       },
       "Quarterly Max": {
         "revenue": 26768,
@@ -68866,7 +68866,7 @@
     "sources": {
       "No": {
         "revenue": 164468,
-        "count": 17
+        "count": 16
       },
       "Direct Sale": {
         "revenue": 20428,
@@ -70124,10 +70124,10 @@
   {
     "date": "2026-09-17",
     "totalRevenue": 358965,
-    "salesCount": 36,
+    "salesCount": 34,
     "transactions": 36,
     "highestSale": {
-      "amount": 20000,
+      "amount": 40000,
       "agent": "Amol Landge",
       "source": "Inside Sales"
     },
@@ -70138,7 +70138,7 @@
       },
       "Shashank Tiwari": {
         "revenue": 27500,
-        "count": 3
+        "count": 2.5
       },
       "Chhaya Patel": {
         "revenue": 11000,
@@ -70162,15 +70162,15 @@
       },
       "Amol Landge": {
         "revenue": 50376,
-        "count": 3
+        "count": 2.5
       },
       "Yuvraj Singh Dodiya": {
         "revenue": 31500,
-        "count": 4
+        "count": 3.5
       },
       "Shivani Gupta": {
         "revenue": 18000,
-        "count": 2
+        "count": 1.5
       },
       "Kunal Sharma": {
         "revenue": 16000,
@@ -70208,7 +70208,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 295760,
-        "count": 25
+        "count": 23
       },
       "Quarterly Max": {
         "revenue": 42756,
@@ -70218,11 +70218,11 @@
     "sources": {
       "No": {
         "revenue": 238468,
-        "count": 27
+        "count": 25.5
       },
       "Yes": {
         "revenue": 40000,
-        "count": 2
+        "count": 1.5
       },
       "Direct Sale": {
         "revenue": 60048,
@@ -70862,7 +70862,7 @@
   {
     "date": "2026-09-20",
     "totalRevenue": 259292,
-    "salesCount": 29,
+    "salesCount": 28,
     "transactions": 29,
     "highestSale": {
       "amount": 12000,
@@ -70884,7 +70884,7 @@
       },
       "Yuvraj Singh Dodiya": {
         "revenue": 39000,
-        "count": 4
+        "count": 3.5
       },
       "Sneha Anand": {
         "revenue": 16000,
@@ -70896,7 +70896,7 @@
       },
       "Prerak Bhavsar": {
         "revenue": 18000,
-        "count": 2
+        "count": 1.5
       },
       "Vivek Shah": {
         "revenue": 44000,
@@ -70934,7 +70934,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 221376,
-        "count": 21
+        "count": 20
       },
       "Quarterly Max": {
         "revenue": 34756,
@@ -70948,7 +70948,7 @@
     "sources": {
       "No": {
         "revenue": 256132,
-        "count": 28
+        "count": 27
       },
       "Overlap Deals": {
         "revenue": 3160,
@@ -71047,7 +71047,7 @@
   {
     "date": "2026-09-21",
     "totalRevenue": 251898,
-    "salesCount": 26,
+    "salesCount": 24.5,
     "transactions": 26,
     "highestSale": {
       "amount": 13573,
@@ -71073,7 +71073,7 @@
       },
       "Preyashi Roy": {
         "revenue": 16500,
-        "count": 2
+        "count": 1.5
       },
       "Shubham Rai": {
         "revenue": 22000,
@@ -71085,7 +71085,7 @@
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 15167,
-        "count": 2
+        "count": 1.5
       },
       "Shivani Gupta": {
         "revenue": 16000,
@@ -71093,7 +71093,7 @@
       },
       "Tanveer Ahmed": {
         "revenue": 5500,
-        "count": 1
+        "count": 0.5
       },
       "Tashrifa Ruhani Saikia": {
         "revenue": 11000,
@@ -71119,7 +71119,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 217573,
-        "count": 21
+        "count": 19.5
       },
       "Annual Plus": {
         "revenue": 8146,
@@ -71133,7 +71133,7 @@
     "sources": {
       "No": {
         "revenue": 209000,
-        "count": 21
+        "count": 19.5
       },
       "Overlap Deals": {
         "revenue": 15423,
@@ -72492,11 +72492,11 @@
   {
     "date": "2026-09-28",
     "totalRevenue": 276780,
-    "salesCount": 29,
+    "salesCount": 28,
     "transactions": 29,
     "highestSale": {
-      "amount": 13573,
-      "agent": "Kush Shah",
+      "amount": 20752,
+      "agent": "Vikas Poonia",
       "source": "Inside Sales"
     },
     "agents": {
@@ -72514,7 +72514,7 @@
       },
       "Vikas Poonia": {
         "revenue": 28110,
-        "count": 4
+        "count": 3.5
       },
       "Vivek Shah": {
         "revenue": 24216,
@@ -72522,7 +72522,7 @@
       },
       "Amol Landge": {
         "revenue": 32752,
-        "count": 3
+        "count": 2.5
       },
       "Soumya Pandey": {
         "revenue": 12000,
@@ -72552,7 +72552,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 220724,
-        "count": 19
+        "count": 18
       },
       "Quarterly Max": {
         "revenue": 25710,
@@ -72570,7 +72570,7 @@
     "sources": {
       "No": {
         "revenue": 224509,
-        "count": 22
+        "count": 21
       },
       "Yes": {
         "revenue": 0,
@@ -72987,10 +72987,10 @@
   {
     "date": "2026-09-30",
     "totalRevenue": 403533.71,
-    "salesCount": 40,
+    "salesCount": 39,
     "transactions": 40,
     "highestSale": {
-      "amount": 13573,
+      "amount": 13574,
       "agent": "Yuvraj Singh Dodiya",
       "source": "Inside Sales"
     },
@@ -73009,11 +73009,11 @@
       },
       "Yuvraj Singh Dodiya": {
         "revenue": 32360,
-        "count": 3
+        "count": 2.5
       },
       "Honey Talreja": {
         "revenue": 49361,
-        "count": 5
+        "count": 4.5
       },
       "Kush Shah": {
         "revenue": 24215,
@@ -73053,7 +73053,7 @@
       },
       "Prerak Bhavsar": {
         "revenue": 7400,
-        "count": 2
+        "count": 1.5
       },
       "Rani Singh": {
         "revenue": 32329,
@@ -73071,7 +73071,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 328954,
-        "count": 29
+        "count": 28
       },
       "Quarterly Max": {
         "revenue": 18198,
@@ -73089,7 +73089,7 @@
     "sources": {
       "No": {
         "revenue": 310006,
-        "count": 31
+        "count": 30
       },
       "Yes": {
         "revenue": 26573,
@@ -73334,7 +73334,7 @@
   {
     "date": "2026-10-01",
     "totalRevenue": 140641,
-    "salesCount": 15,
+    "salesCount": 14.5,
     "transactions": 15,
     "highestSale": {
       "amount": 12216,
@@ -73364,7 +73364,7 @@
       },
       "Honey Talreja": {
         "revenue": 5000,
-        "count": 1
+        "count": 0.5
       },
       "Rani Singh": {
         "revenue": 12000,
@@ -73374,7 +73374,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 128868,
-        "count": 13
+        "count": 12.5
       },
       "Ultra Quarterly": {
         "revenue": 6017,
@@ -73388,7 +73388,7 @@
     "sources": {
       "Organic": {
         "revenue": 91541,
-        "count": 10
+        "count": 9.5
       },
       "Renewals": {
         "revenue": 43344,
@@ -73448,7 +73448,7 @@
   {
     "date": "2026-10-02",
     "totalRevenue": 209025,
-    "salesCount": 23,
+    "salesCount": 22.5,
     "transactions": 21,
     "highestSale": {
       "amount": 13573,
@@ -73474,7 +73474,7 @@
       },
       "Rohit Jain": {
         "revenue": 15600,
-        "count": 2
+        "count": 1.5
       },
       "Jivesh Harde": {
         "revenue": 31573,
@@ -73500,13 +73500,13 @@
       },
       "Annual Max": {
         "revenue": 164535,
-        "count": 15
+        "count": 14.5
       }
     },
     "sources": {
       "Organic": {
         "revenue": 138746,
-        "count": 13
+        "count": 12.5
       },
       "Renewals": {
         "revenue": 4198,
@@ -73647,7 +73647,7 @@
   {
     "date": "2026-10-03",
     "totalRevenue": 337193,
-    "salesCount": 34,
+    "salesCount": 32,
     "transactions": 32,
     "highestSale": {
       "amount": 12573,
@@ -73661,7 +73661,7 @@
       },
       "Shivani Gupta": {
         "revenue": 6108,
-        "count": 1
+        "count": 0.5
       },
       "Amol Landge": {
         "revenue": 96000,
@@ -73669,7 +73669,7 @@
       },
       "Honey Talreja": {
         "revenue": 30108,
-        "count": 3
+        "count": 2.5
       },
       "Rohit Jain": {
         "revenue": 22733,
@@ -73677,7 +73677,7 @@
       },
       "Kush Shah": {
         "revenue": 18000,
-        "count": 2
+        "count": 1.5
       },
       "Chhaya Patel": {
         "revenue": 19573,
@@ -73689,7 +73689,7 @@
       },
       "Prerak Bhavsar": {
         "revenue": 30000,
-        "count": 3
+        "count": 2.5
       },
       "Jivesh Harde": {
         "revenue": 12000,
@@ -73719,7 +73719,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 314365,
-        "count": 29
+        "count": 27
       },
       "Quarterly Plus": {
         "revenue": 0,
@@ -73733,11 +73733,11 @@
     "sources": {
       "Organic": {
         "revenue": 163362,
-        "count": 16
+        "count": 14.5
       },
       "Events": {
         "revenue": 138430,
-        "count": 12
+        "count": 11.5
       },
       "Upgrade": {
         "revenue": 2400,
@@ -73925,7 +73925,7 @@
   {
     "date": "2026-10-04",
     "totalRevenue": 520745.26,
-    "salesCount": 50,
+    "salesCount": 48.5,
     "transactions": 46,
     "highestSale": {
       "amount": 12573,
@@ -73935,7 +73935,7 @@
     "agents": {
       "Honey Talreja": {
         "revenue": 105578,
-        "count": 10
+        "count": 9.5
       },
       "Rohit Jain": {
         "revenue": 16198,
@@ -73987,11 +73987,11 @@
       },
       "Yuvraj Singh Dodiya": {
         "revenue": 6000,
-        "count": 1
+        "count": 0.5
       },
       "Preyashi Roy": {
         "revenue": 6000,
-        "count": 1
+        "count": 0.5
       },
       "Prerak Bhavsar": {
         "revenue": 12000,
@@ -74001,7 +74001,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 478095,
-        "count": 44
+        "count": 42.5
       },
       "Quarterly Max": {
         "revenue": 14198,
@@ -74019,7 +74019,7 @@
     "sources": {
       "Organic": {
         "revenue": 287513,
-        "count": 29
+        "count": 27.5
       },
       "Renewals": {
         "revenue": 4198,
@@ -74364,12 +74364,12 @@
   {
     "date": "2026-10-06",
     "totalRevenue": 214010,
-    "salesCount": 22,
+    "salesCount": 20,
     "transactions": 20,
     "highestSale": {
-      "amount": 17073,
-      "agent": "Self Serve",
-      "source": "Direct Sale"
+      "amount": 20000,
+      "agent": "Honey Talreja",
+      "source": "Inside Sales"
     },
     "agents": {
       "Amol Landge": {
@@ -74390,7 +74390,7 @@
       },
       "Honey Talreja": {
         "revenue": 47573,
-        "count": 5
+        "count": 4
       },
       "Vivek Shah": {
         "revenue": 24216,
@@ -74398,11 +74398,11 @@
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 18215,
-        "count": 2
+        "count": 1.5
       },
       "Shubham Rai": {
         "revenue": 2000,
-        "count": 1
+        "count": 0.5
       },
       "Preyashi Roy": {
         "revenue": 12215,
@@ -74412,7 +74412,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 202690,
-        "count": 19
+        "count": 17
       },
       "Quarterly Max": {
         "revenue": 5000,
@@ -74426,11 +74426,11 @@
     "sources": {
       "Renewals": {
         "revenue": 38752,
-        "count": 4
+        "count": 3.5
       },
       "Organic": {
         "revenue": 137952,
-        "count": 15
+        "count": 13.5
       },
       "Direct Sale": {
         "revenue": 37306,
@@ -74480,11 +74480,11 @@
   {
     "date": "2026-10-07",
     "totalRevenue": 219070,
-    "salesCount": 21,
+    "salesCount": 20,
     "transactions": 21,
     "highestSale": {
-      "amount": 18171,
-      "agent": "Honey Talreja",
+      "amount": 20752,
+      "agent": "Kush Shah",
       "source": "Inside Sales"
     },
     "agents": {
@@ -74498,11 +74498,11 @@
       },
       "Kush Shah": {
         "revenue": 29950,
-        "count": 3
+        "count": 2.5
       },
       "Vikas Poonia": {
         "revenue": 10376,
-        "count": 1
+        "count": 0.5
       },
       "Honey Talreja": {
         "revenue": 27958,
@@ -74532,7 +74532,7 @@
       },
       "Annual Max": {
         "revenue": 166390,
-        "count": 15
+        "count": 14
       },
       "Ultra Annually": {
         "revenue": 18171,
@@ -74550,7 +74550,7 @@
       },
       "Renewals": {
         "revenue": 35752,
-        "count": 4
+        "count": 3
       },
       "Direct Sale": {
         "revenue": 57996,
@@ -75378,17 +75378,17 @@
   {
     "date": "2026-10-11",
     "totalRevenue": 242534.62999999998,
-    "salesCount": 23,
+    "salesCount": 20.5,
     "transactions": 23,
     "highestSale": {
-      "amount": 13573,
-      "agent": "Self Serve",
-      "source": "Direct Sale"
+      "amount": 24000,
+      "agent": "Shubham Rai",
+      "source": "Inside Sales"
     },
     "agents": {
       "Honey Talreja": {
         "revenue": 34243,
-        "count": 4
+        "count": 3.5
       },
       "Preyashi Roy": {
         "revenue": 36000,
@@ -75404,15 +75404,15 @@
       },
       "Prerak Bhavsar": {
         "revenue": 6787,
-        "count": 1
+        "count": 0.5
       },
       "Shubham Rai": {
         "revenue": 36787,
-        "count": 4
+        "count": 3
       },
       "Kush Shah": {
         "revenue": 29600,
-        "count": 3
+        "count": 2
       },
       "Tanveer Ahmed": {
         "revenue": 12000,
@@ -75422,7 +75422,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 188244.21,
-        "count": 17
+        "count": 14.5
       },
       "Quarterly Max": {
         "revenue": 17259.21,
@@ -75432,7 +75432,7 @@
     "sources": {
       "Organic": {
         "revenue": 160846,
-        "count": 16
+        "count": 13.5
       },
       "Direct Sale": {
         "revenue": 44657.42,
@@ -76055,7 +76055,7 @@
   {
     "date": "2026-10-14",
     "totalRevenue": 214216,
-    "salesCount": 20,
+    "salesCount": 19.5,
     "transactions": 19,
     "highestSale": {
       "amount": 13573,
@@ -76089,7 +76089,7 @@
       },
       "Kush Shah": {
         "revenue": 5000,
-        "count": 1
+        "count": 0.5
       },
       "Tanveer Ahmed": {
         "revenue": 11000,
@@ -76119,7 +76119,7 @@
       },
       "B2B School": {
         "revenue": 5000,
-        "count": 1
+        "count": 0.5
       },
       "Annual Plus": {
         "revenue": 9325,
@@ -76129,7 +76129,7 @@
     "sources": {
       "Organic": {
         "revenue": 148573,
-        "count": 14
+        "count": 13.5
       },
       "Renewals": {
         "revenue": 10000,
@@ -76195,7 +76195,7 @@
   {
     "date": "2026-10-15",
     "totalRevenue": 231185.68,
-    "salesCount": 21,
+    "salesCount": 20,
     "transactions": 21,
     "highestSale": {
       "amount": 17073,
@@ -76221,11 +76221,11 @@
       },
       "Honey Talreja": {
         "revenue": 13625,
-        "count": 2
+        "count": 1.5
       },
       "Shubham Rai": {
         "revenue": 30200,
-        "count": 3
+        "count": 2.5
       },
       "Supratim Dutta": {
         "revenue": 12000,
@@ -76255,7 +76255,7 @@
       },
       "Annual Max": {
         "revenue": 194665,
-        "count": 17
+        "count": 16
       },
       "Annual Plus": {
         "revenue": 0,
@@ -76265,7 +76265,7 @@
     "sources": {
       "Organic": {
         "revenue": 159376,
-        "count": 15
+        "count": 14
       },
       "Renewals": {
         "revenue": 17216,
@@ -77398,7 +77398,7 @@
   {
     "date": "2026-10-22",
     "totalRevenue": 236676,
-    "salesCount": 23,
+    "salesCount": 22.5,
     "transactions": 22,
     "highestSale": {
       "amount": 12216,
@@ -77408,7 +77408,7 @@
     "agents": {
       "Kush Shah": {
         "revenue": 13216,
-        "count": 2
+        "count": 1.5
       },
       "Neeru Yadav": {
         "revenue": 12000,
@@ -77466,7 +77466,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 217917,
-        "count": 20
+        "count": 19.5
       },
       "Ultra Quarterly": {
         "revenue": 7500,
@@ -77484,7 +77484,7 @@
     "sources": {
       "Organic": {
         "revenue": 204548,
-        "count": 20
+        "count": 19.5
       },
       "Renewals": {
         "revenue": 32128,
@@ -77954,7 +77954,7 @@
   {
     "date": "2026-10-25",
     "totalRevenue": 381031,
-    "salesCount": 34,
+    "salesCount": 33.5,
     "transactions": 32,
     "highestSale": {
       "amount": 26999,
@@ -77964,7 +77964,7 @@
     "agents": {
       "Vikas Poonia": {
         "revenue": 97573,
-        "count": 10
+        "count": 9.5
       },
       "Kush Shah": {
         "revenue": 29574,
@@ -78014,7 +78014,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 372031,
-        "count": 33
+        "count": 32.5
       },
       "Annual Plus": {
         "revenue": 9000,
@@ -78028,7 +78028,7 @@
       },
       "Events": {
         "revenue": 154454,
-        "count": 15
+        "count": 14.5
       },
       "Organic": {
         "revenue": 169005,
@@ -78094,7 +78094,7 @@
   {
     "date": "2026-10-26",
     "totalRevenue": 116908.06,
-    "salesCount": 10,
+    "salesCount": 9,
     "transactions": 10,
     "highestSale": {
       "amount": 24496.55,
@@ -78108,11 +78108,11 @@
       },
       "Kush Shah": {
         "revenue": 10000,
-        "count": 1
+        "count": 0.5
       },
       "Honey Talreja": {
         "revenue": 14000,
-        "count": 2
+        "count": 1.5
       },
       "Shivani Gupta": {
         "revenue": 9000,
@@ -78130,7 +78130,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 83411.51,
-        "count": 8
+        "count": 7
       },
       "Annual Plus": {
         "revenue": 9000,
@@ -78148,7 +78148,7 @@
       },
       "Organic": {
         "revenue": 68000,
-        "count": 7
+        "count": 6
       },
       "Direct Sale": {
         "revenue": 37532.06,
@@ -78623,7 +78623,7 @@
   {
     "date": "2026-10-29",
     "totalRevenue": 211770,
-    "salesCount": 21,
+    "salesCount": 20,
     "transactions": 21,
     "highestSale": {
       "amount": 14573,
@@ -78653,7 +78653,7 @@
       },
       "Vivek Shah": {
         "revenue": 18000,
-        "count": 2
+        "count": 1.5
       },
       "Prerak Bhavsar": {
         "revenue": 12000,
@@ -78669,19 +78669,19 @@
       },
       "Preyashi Roy": {
         "revenue": 18000,
-        "count": 2
+        "count": 1.5
       }
     },
     "plans": {
       "Annual Max": {
         "revenue": 211770,
-        "count": 21
+        "count": 20
       }
     },
     "sources": {
       "Organic": {
         "revenue": 117574,
-        "count": 12
+        "count": 11
       },
       "Renewals": {
         "revenue": 66504,
@@ -78774,7 +78774,7 @@
   {
     "date": "2026-10-30",
     "totalRevenue": 390837,
-    "salesCount": 38,
+    "salesCount": 36.5,
     "transactions": 35,
     "highestSale": {
       "amount": 14573,
@@ -78812,7 +78812,7 @@
       },
       "Yuvraj Singh Dodiya": {
         "revenue": 25000,
-        "count": 3
+        "count": 2.5
       },
       "Chhaya Patel": {
         "revenue": 23216,
@@ -78832,7 +78832,7 @@
       },
       "Shivaram Nimmala": {
         "revenue": 3000,
-        "count": 1
+        "count": 0.5
       },
       "Prerak Bhavsar": {
         "revenue": 19573,
@@ -78840,7 +78840,7 @@
       },
       "Darshan KS": {
         "revenue": 3000,
-        "count": 1
+        "count": 0.5
       },
       "Kush Shah": {
         "revenue": 12000,
@@ -78850,7 +78850,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 373337,
-        "count": 35
+        "count": 33.5
       },
       "Annual Plus": {
         "revenue": 7500,
@@ -78872,7 +78872,7 @@
       },
       "Organic": {
         "revenue": 254362,
-        "count": 25
+        "count": 23.5
       },
       "Direct Sale": {
         "revenue": 29146,
@@ -78929,11 +78929,11 @@
   {
     "date": "2026-10-31",
     "totalRevenue": 419873.24,
-    "salesCount": 41,
+    "salesCount": 38,
     "transactions": 38,
     "highestSale": {
-      "amount": 18500,
-      "agent": "Shivendra Singh Tomar",
+      "amount": 22000,
+      "agent": "Kush Shah",
       "source": "Inside Sales"
     },
     "agents": {
@@ -78947,7 +78947,7 @@
       },
       "Darshan KS": {
         "revenue": 2000,
-        "count": 1
+        "count": 0.5
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 31573,
@@ -78955,7 +78955,7 @@
       },
       "Shivani Gupta": {
         "revenue": 47000,
-        "count": 5
+        "count": 4.5
       },
       "Tanveer Ahmed": {
         "revenue": 36000,
@@ -78967,11 +78967,11 @@
       },
       "Vikas Poonia": {
         "revenue": 112701,
-        "count": 11
+        "count": 10.5
       },
       "Honey Talreja": {
         "revenue": 12376,
-        "count": 2
+        "count": 1
       },
       "Prerak Bhavsar": {
         "revenue": 12000,
@@ -78983,11 +78983,11 @@
       },
       "Kush Shah": {
         "revenue": 11000,
-        "count": 1
+        "count": 0.5
       },
       "Chhaya Patel": {
         "revenue": 13000,
-        "count": 2
+        "count": 1.5
       },
       "Rani Singh": {
         "revenue": 24000,
@@ -78997,7 +78997,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 362597.24,
-        "count": 35
+        "count": 32
       },
       "Quarterly Max": {
         "revenue": 11000,
@@ -79019,11 +79019,11 @@
     "sources": {
       "Organic": {
         "revenue": 258573,
-        "count": 26
+        "count": 23.5
       },
       "Renewals": {
         "revenue": 133453,
-        "count": 13
+        "count": 12.5
       },
       "Direct Sale": {
         "revenue": 17571.24,
@@ -79147,11 +79147,11 @@
   {
     "date": "2026-11-01",
     "totalRevenue": 215290.7,
-    "salesCount": 23,
+    "salesCount": 21.5,
     "transactions": 22,
     "highestSale": {
-      "amount": 12216,
-      "agent": "Chhaya Patel",
+      "amount": 22000,
+      "agent": "Yuvraj Singh Dodiya",
       "source": "Inside Sales"
     },
     "agents": {
@@ -79161,7 +79161,7 @@
       },
       "Yuvraj Singh Dodiya": {
         "revenue": 35000,
-        "count": 3
+        "count": 2.5
       },
       "Shivendra Singh Tomar": {
         "revenue": 12000,
@@ -79177,7 +79177,7 @@
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 22216,
-        "count": 2
+        "count": 1.5
       },
       "Honey Talreja": {
         "revenue": 25574,
@@ -79189,7 +79189,7 @@
       },
       "Neeru Yadav": {
         "revenue": 32500,
-        "count": 4
+        "count": 3.5
       },
       "Preyashi Roy": {
         "revenue": 3000,
@@ -79207,11 +79207,11 @@
       },
       "Annual Max": {
         "revenue": 148506,
-        "count": 14
+        "count": 13.5
       },
       "Ultra Annually": {
         "revenue": 24000,
-        "count": 3
+        "count": 2
       },
       "Annual Plus": {
         "revenue": 9066.7,
@@ -79225,7 +79225,7 @@
     "sources": {
       "Organic": {
         "revenue": 190506,
-        "count": 20
+        "count": 18.5
       },
       "Direct Sale": {
         "revenue": 24784.7,
@@ -79323,21 +79323,21 @@
   {
     "date": "2026-11-02",
     "totalRevenue": 164362,
-    "salesCount": 17,
+    "salesCount": 14,
     "transactions": 17,
     "highestSale": {
-      "amount": 14573,
-      "agent": "Self Serve",
-      "source": "Direct Sale"
+      "amount": 15000,
+      "agent": "Shivani Gupta",
+      "source": "Inside Sales"
     },
     "agents": {
       "Rani Singh": {
         "revenue": 6000,
-        "count": 1
+        "count": 0.5
       },
       "Honey Talreja": {
         "revenue": 22500,
-        "count": 3
+        "count": 2
       },
       "Prerak Bhavsar": {
         "revenue": 24000,
@@ -79349,11 +79349,11 @@
       },
       "Shubham Rai": {
         "revenue": 18000,
-        "count": 2
+        "count": 1.5
       },
       "Shivani Gupta": {
         "revenue": 7500,
-        "count": 1
+        "count": 0.5
       },
       "Tanveer Ahmed": {
         "revenue": 12000,
@@ -79365,7 +79365,7 @@
       },
       "Yuvraj Singh Dodiya": {
         "revenue": 6000,
-        "count": 1
+        "count": 0.5
       },
       "Chhaya Patel": {
         "revenue": 12216,
@@ -79375,7 +79375,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 159362,
-        "count": 16
+        "count": 13
       },
       "Quarterly Max": {
         "revenue": 5000,
@@ -79385,7 +79385,7 @@
     "sources": {
       "Organic": {
         "revenue": 132216,
-        "count": 14
+        "count": 11
       },
       "Renewals": {
         "revenue": 5000,
@@ -79470,7 +79470,7 @@
   {
     "date": "2026-11-03",
     "totalRevenue": 165577,
-    "salesCount": 16,
+    "salesCount": 15,
     "transactions": 16,
     "highestSale": {
       "amount": 12126,
@@ -79496,11 +79496,11 @@
       },
       "Amol Landge": {
         "revenue": 10688,
-        "count": 2
+        "count": 1.5
       },
       "Vikas Poonia": {
         "revenue": 27064,
-        "count": 3
+        "count": 2.5
       },
       "Shivani Gupta": {
         "revenue": 12000,
@@ -79526,7 +79526,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 160577,
-        "count": 15
+        "count": 14
       },
       "Quarterly Max": {
         "revenue": 5000,
@@ -79540,7 +79540,7 @@
       },
       "Renewals": {
         "revenue": 37752,
-        "count": 5
+        "count": 4
       }
     },
     "userBreakdown": null,
@@ -79585,12 +79585,12 @@
   {
     "date": "2026-11-04",
     "totalRevenue": 251386,
-    "salesCount": 23,
+    "salesCount": 22,
     "transactions": 19,
     "highestSale": {
-      "amount": 17573,
-      "agent": "Self Serve",
-      "source": "Direct Sale"
+      "amount": 20430,
+      "agent": "Chhaya Patel",
+      "source": "Inside Sales"
     },
     "agents": {
       "Prerak Bhavsar": {
@@ -79611,7 +79611,7 @@
       },
       "Honey Talreja": {
         "revenue": 33573,
-        "count": 4
+        "count": 3.5
       },
       "Yuvraj Singh Dodiya": {
         "revenue": 12000,
@@ -79627,7 +79627,7 @@
       },
       "Chhaya Patel": {
         "revenue": 10215,
-        "count": 1
+        "count": 0.5
       },
       "Amol Landge": {
         "revenue": 23376,
@@ -79641,7 +79641,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 218029,
-        "count": 20
+        "count": 19
       },
       "Quarterly Max": {
         "revenue": 5459,
@@ -79655,7 +79655,7 @@
     "sources": {
       "Organic": {
         "revenue": 185883,
-        "count": 18
+        "count": 17
       },
       "Renewals": {
         "revenue": 5459,
@@ -79790,7 +79790,7 @@
   {
     "date": "2026-11-05",
     "totalRevenue": 311735.11,
-    "salesCount": 32,
+    "salesCount": 28,
     "transactions": 31,
     "highestSale": {
       "amount": 18000,
@@ -79804,11 +79804,11 @@
       },
       "Vikas Poonia": {
         "revenue": 35473,
-        "count": 4
+        "count": 3.5
       },
       "Honey Talreja": {
         "revenue": 37073,
-        "count": 4
+        "count": 3.5
       },
       "Rohit Jain": {
         "revenue": 15573,
@@ -79820,11 +79820,11 @@
       },
       "Preyashi Roy": {
         "revenue": 34073,
-        "count": 3
+        "count": 2.5
       },
       "Shubham Rai": {
         "revenue": 41361,
-        "count": 6
+        "count": 4.5
       },
       "Vivek Shah": {
         "revenue": 9000,
@@ -79832,11 +79832,11 @@
       },
       "Tanveer Ahmed": {
         "revenue": 6000,
-        "count": 1
+        "count": 0.5
       },
       "Darshan KS": {
         "revenue": 30216,
-        "count": 3
+        "count": 2.5
       },
       "Chhaya Patel": {
         "revenue": 24215,
@@ -79854,7 +79854,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 233714,
-        "count": 24
+        "count": 21.5
       },
       "Ultra Annually": {
         "revenue": 18000,
@@ -79862,11 +79862,11 @@
       },
       "Annual Plus": {
         "revenue": 18000,
-        "count": 2
+        "count": 1.5
       },
       "One Month Max": {
         "revenue": 6000,
-        "count": 2
+        "count": 1
       },
       "Quarterly Max": {
         "revenue": 8000,
@@ -79876,7 +79876,7 @@
     "sources": {
       "Organic": {
         "revenue": 266797,
-        "count": 28
+        "count": 24
       },
       "Renewals": {
         "revenue": 11376,
@@ -80369,11 +80369,11 @@
   {
     "date": "2026-11-09",
     "totalRevenue": 72048.01,
-    "salesCount": 7,
+    "salesCount": 6.5,
     "transactions": 7,
     "highestSale": {
-      "amount": 12216,
-      "agent": "Shivani Gupta",
+      "amount": 12574,
+      "agent": "Prerak Bhavsar",
       "source": "Inside Sales"
     },
     "agents": {
@@ -80387,17 +80387,17 @@
       },
       "Prerak Bhavsar": {
         "revenue": 6287,
-        "count": 1
+        "count": 0.5
       },
       "Honey Talreja": {
         "revenue": 11287,
-        "count": 2
+        "count": 1.5
       }
     },
     "plans": {
       "Annual Max": {
         "revenue": 54475.01,
-        "count": 5
+        "count": 4.5
       },
       "Quarterly Max": {
         "revenue": 5000,
@@ -80411,7 +80411,7 @@
       },
       "Renewals": {
         "revenue": 11287,
-        "count": 2
+        "count": 1.5
       },
       "Overlap Deals": {
         "revenue": 12573,
@@ -80575,7 +80575,7 @@
   {
     "date": "2026-11-11",
     "totalRevenue": 186571,
-    "salesCount": 19,
+    "salesCount": 18.5,
     "transactions": 18,
     "highestSale": {
       "amount": 12573,
@@ -80589,7 +80589,7 @@
       },
       "Vikas Poonia": {
         "revenue": 31373,
-        "count": 4
+        "count": 3.5
       },
       "Neeru Yadav": {
         "revenue": 12000,
@@ -80623,7 +80623,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 171571,
-        "count": 16
+        "count": 15.5
       },
       "Quarterly Max": {
         "revenue": 15000,
@@ -80637,7 +80637,7 @@
       },
       "Renewals": {
         "revenue": 52749,
-        "count": 7
+        "count": 6.5
       },
       "Upgrade": {
         "revenue": 6244,
@@ -81469,7 +81469,7 @@
   {
     "date": "2026-11-16",
     "totalRevenue": 150187,
-    "salesCount": 15,
+    "salesCount": 14.5,
     "transactions": 14,
     "highestSale": {
       "amount": 16073,
@@ -81507,13 +81507,13 @@
       },
       "Preyashi Roy": {
         "revenue": 1000,
-        "count": 1
+        "count": 0.5
       }
     },
     "plans": {
       "Annual Max": {
         "revenue": 144187,
-        "count": 14
+        "count": 13.5
       },
       "Quarterly Max": {
         "revenue": 6000,
@@ -81527,7 +81527,7 @@
       },
       "Organic": {
         "revenue": 97165,
-        "count": 10
+        "count": 9.5
       },
       "Renewals": {
         "revenue": 21376,
@@ -81590,7 +81590,7 @@
   {
     "date": "2026-11-17",
     "totalRevenue": 234344,
-    "salesCount": 23,
+    "salesCount": 22,
     "transactions": 20,
     "highestSale": {
       "amount": 12216,
@@ -81604,11 +81604,11 @@
       },
       "Prerak Bhavsar": {
         "revenue": 24761,
-        "count": 3
+        "count": 2.5
       },
       "Vikas Poonia": {
         "revenue": 24761,
-        "count": 3
+        "count": 2.5
       },
       "Honey Talreja": {
         "revenue": 15787,
@@ -81642,7 +81642,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 221245,
-        "count": 21
+        "count": 20
       },
       "Quarterly Max": {
         "revenue": 13099,
@@ -81656,7 +81656,7 @@
       },
       "Renewals": {
         "revenue": 29949,
-        "count": 4
+        "count": 3
       },
       "Direct Sale": {
         "revenue": 19243,
@@ -81845,7 +81845,7 @@
   {
     "date": "2026-11-19",
     "totalRevenue": 143139,
-    "salesCount": 13,
+    "salesCount": 12.5,
     "transactions": 11,
     "highestSale": {
       "amount": 20000,
@@ -81863,7 +81863,7 @@
       },
       "Yuvraj Singh Dodiya": {
         "revenue": 1000,
-        "count": 1
+        "count": 0.5
       },
       "Jivesh Harde": {
         "revenue": 12000,
@@ -81897,7 +81897,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 111522,
-        "count": 11
+        "count": 10.5
       },
       "Ultra Annually": {
         "revenue": 0,
@@ -81907,7 +81907,7 @@
     "sources": {
       "Organic": {
         "revenue": 100146,
-        "count": 10
+        "count": 9.5
       },
       "Renewals": {
         "revenue": 11376,
@@ -82047,12 +82047,12 @@
   {
     "date": "2026-11-20",
     "totalRevenue": 189446,
-    "salesCount": 19,
+    "salesCount": 18,
     "transactions": 19,
     "highestSale": {
-      "amount": 12573,
-      "agent": "Self Serve",
-      "source": "Direct Sale"
+      "amount": 20000,
+      "agent": "Honey Talreja",
+      "source": "Inside Sales"
     },
     "agents": {
       "Yuvraj Singh Dodiya": {
@@ -82065,7 +82065,7 @@
       },
       "Neeru Yadav": {
         "revenue": 34574,
-        "count": 4
+        "count": 3.5
       },
       "Prerak Bhavsar": {
         "revenue": 18000,
@@ -82085,7 +82085,7 @@
       },
       "Honey Talreja": {
         "revenue": 22000,
-        "count": 2
+        "count": 1.5
       },
       "Shivaram Nimmala": {
         "revenue": 7200,
@@ -82103,7 +82103,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 163147,
-        "count": 15
+        "count": 14
       },
       "Quarterly Max": {
         "revenue": 19099,
@@ -82117,7 +82117,7 @@
     "sources": {
       "Organic": {
         "revenue": 159774,
-        "count": 16
+        "count": 15
       },
       "Renewals": {
         "revenue": 10000,
@@ -82192,17 +82192,17 @@
   {
     "date": "2026-11-21",
     "totalRevenue": 285292,
-    "salesCount": 28,
+    "salesCount": 26.5,
     "transactions": 24,
     "highestSale": {
-      "amount": 12000,
-      "agent": "Shivaram Nimmala",
+      "amount": 18000,
+      "agent": "Neeru Yadav",
       "source": "Inside Sales"
     },
     "agents": {
       "Shivaram Nimmala": {
         "revenue": 70573,
-        "count": 7
+        "count": 6.5
       },
       "Shivendra Singh Tomar": {
         "revenue": 12000,
@@ -82218,7 +82218,7 @@
       },
       "Neeru Yadav": {
         "revenue": 9000,
-        "count": 1
+        "count": 0.5
       },
       "Tanveer Ahmed": {
         "revenue": 24000,
@@ -82230,7 +82230,7 @@
       },
       "Vikas Poonia": {
         "revenue": 40000,
-        "count": 5
+        "count": 4.5
       },
       "Amol Landge": {
         "revenue": 12000,
@@ -82252,7 +82252,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 280292,
-        "count": 27
+        "count": 25.5
       },
       "Quarterly Max": {
         "revenue": 5000,
@@ -82262,11 +82262,11 @@
     "sources": {
       "Events": {
         "revenue": 148573,
-        "count": 15
+        "count": 14
       },
       "Organic": {
         "revenue": 126719,
-        "count": 12
+        "count": 11.5
       },
       "Renewals": {
         "revenue": 10000,
@@ -82332,17 +82332,17 @@
   {
     "date": "2026-11-22",
     "totalRevenue": 437868.54,
-    "salesCount": 44,
+    "salesCount": 41,
     "transactions": 42,
     "highestSale": {
-      "amount": 12000,
-      "agent": "Vivek Shah",
+      "amount": 15146,
+      "agent": "Tanveer Ahmed",
       "source": "Inside Sales"
     },
     "agents": {
       "Tanveer Ahmed": {
         "revenue": 43573,
-        "count": 4
+        "count": 3.5
       },
       "Honey Talreja": {
         "revenue": 6000,
@@ -82358,11 +82358,11 @@
       },
       "Amol Landge": {
         "revenue": 122400,
-        "count": 11
+        "count": 10.5
       },
       "Vikas Poonia": {
         "revenue": 54000,
-        "count": 8
+        "count": 6
       },
       "Shivani Gupta": {
         "revenue": 12000,
@@ -82396,7 +82396,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 402495,
-        "count": 39
+        "count": 36
       },
       "Quarterly Max": {
         "revenue": 19099,
@@ -82410,7 +82410,7 @@
     "sources": {
       "Events": {
         "revenue": 302119,
-        "count": 31
+        "count": 28
       },
       "Organic": {
         "revenue": 112376,
@@ -82545,7 +82545,7 @@
   {
     "date": "2026-11-23",
     "totalRevenue": 90515,
-    "salesCount": 9,
+    "salesCount": 8.5,
     "transactions": 9,
     "highestSale": {
       "amount": 12216,
@@ -82559,7 +82559,7 @@
       },
       "Honey Talreja": {
         "revenue": 21299,
-        "count": 3
+        "count": 2.5
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 12216,
@@ -82589,7 +82589,7 @@
       },
       "Rental": {
         "revenue": 2299,
-        "count": 1
+        "count": 0.5
       }
     },
     "sources": {
@@ -82599,7 +82599,7 @@
       },
       "Rental": {
         "revenue": 2299,
-        "count": 1
+        "count": 0.5
       }
     },
     "userBreakdown": null,
@@ -82642,7 +82642,7 @@
     "salesCount": 18,
     "transactions": 18,
     "highestSale": {
-      "amount": 18573,
+      "amount": 24000,
       "agent": "Preyashi Roy",
       "source": "Inside Sales"
     },
@@ -83155,7 +83155,7 @@
   {
     "date": "2026-11-27",
     "totalRevenue": 215771,
-    "salesCount": 22,
+    "salesCount": 19.5,
     "transactions": 22,
     "highestSale": {
       "amount": 17573,
@@ -83165,15 +83165,15 @@
     "agents": {
       "Prerak Bhavsar": {
         "revenue": 2000,
-        "count": 1
+        "count": 0.5
       },
       "Vivek Shah": {
         "revenue": 8000,
-        "count": 2
+        "count": 1.5
       },
       "Shivaram Nimmala": {
         "revenue": 18000,
-        "count": 2
+        "count": 1.5
       },
       "Vikas Poonia": {
         "revenue": 22216,
@@ -83185,11 +83185,11 @@
       },
       "Honey Talreja": {
         "revenue": 30000,
-        "count": 3
+        "count": 2.5
       },
       "Amol Landge": {
         "revenue": 65128,
-        "count": 6
+        "count": 5.5
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 11000,
@@ -83199,21 +83199,21 @@
     "plans": {
       "Quarterly Max": {
         "revenue": 15099,
-        "count": 3
+        "count": 2.5
       },
       "Annual Max": {
         "revenue": 200672,
-        "count": 19
+        "count": 17
       }
     },
     "sources": {
       "Organic": {
         "revenue": 81000,
-        "count": 10
+        "count": 8
       },
       "Renewals": {
         "revenue": 87344,
-        "count": 8
+        "count": 7.5
       },
       "Direct Sale": {
         "revenue": 47427,
@@ -83581,7 +83581,7 @@
   {
     "date": "2026-11-29",
     "totalRevenue": 395342,
-    "salesCount": 42,
+    "salesCount": 41.5,
     "transactions": 37,
     "highestSale": {
       "amount": 18000,
@@ -83615,7 +83615,7 @@
       },
       "Yuvraj Singh Dodiya": {
         "revenue": 16000,
-        "count": 2
+        "count": 1.5
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 63573,
@@ -83657,7 +83657,7 @@
       },
       "Quarterly Max": {
         "revenue": 11000,
-        "count": 2
+        "count": 1.5
       },
       "Quarterly Plus": {
         "revenue": 4000,
@@ -83671,7 +83671,7 @@
     "sources": {
       "Organic": {
         "revenue": 296485,
-        "count": 30
+        "count": 29.5
       },
       "Rental": {
         "revenue": 2329,
@@ -83996,7 +83996,7 @@
   {
     "date": "2026-12-01",
     "totalRevenue": 200438.54,
-    "salesCount": 19,
+    "salesCount": 18.5,
     "transactions": 17,
     "highestSale": {
       "amount": 16902.54,
@@ -84026,7 +84026,7 @@
       },
       "Amol Landge": {
         "revenue": 5000,
-        "count": 1
+        "count": 0.5
       },
       "Shivani Gupta": {
         "revenue": 35000,
@@ -84034,7 +84034,7 @@
       },
       "Tanveer Ahmed": {
         "revenue": 30099,
-        "count": 3
+        "count": 2.5
       },
       "Preyashi Roy": {
         "revenue": 12000,
@@ -84048,7 +84048,7 @@
       },
       "Quarterly Max": {
         "revenue": 12099,
-        "count": 2
+        "count": 1.5
       },
       "Quarterly Ultra": {
         "revenue": 8619,
@@ -84062,7 +84062,7 @@
     "sources": {
       "Organic": {
         "revenue": 128573,
-        "count": 12
+        "count": 11.5
       },
       "Renewals": {
         "revenue": 19573,
@@ -84185,7 +84185,7 @@
   {
     "date": "2026-12-02",
     "totalRevenue": 190572,
-    "salesCount": 18,
+    "salesCount": 17,
     "transactions": 16,
     "highestSale": {
       "amount": 25999,
@@ -84223,7 +84223,7 @@
       },
       "Amol Landge": {
         "revenue": 16000,
-        "count": 2
+        "count": 1.5
       },
       "Vikas Poonia": {
         "revenue": 30573,
@@ -84231,7 +84231,7 @@
       },
       "Chhaya Patel": {
         "revenue": 5000,
-        "count": 1
+        "count": 0.5
       },
       "Gaurav Kala": {
         "revenue": 11000,
@@ -84245,7 +84245,7 @@
       },
       "Quarterly Max": {
         "revenue": 10000,
-        "count": 2
+        "count": 1
       },
       "Ultra Annually": {
         "revenue": 25999,
@@ -84255,11 +84255,11 @@
     "sources": {
       "Organic": {
         "revenue": 118000,
-        "count": 12
+        "count": 11.5
       },
       "Renewals": {
         "revenue": 46573,
-        "count": 5
+        "count": 4.5
       },
       "Direct Sale": {
         "revenue": 25999,
@@ -84368,7 +84368,7 @@
   {
     "date": "2026-12-03",
     "totalRevenue": 149549.69,
-    "salesCount": 14,
+    "salesCount": 12.5,
     "transactions": 14,
     "highestSale": {
       "amount": 16587,
@@ -84386,15 +84386,15 @@
       },
       "Chhaya Patel": {
         "revenue": 6000,
-        "count": 1
+        "count": 0.5
       },
       "Yuvraj Singh Dodiya": {
         "revenue": 18000,
-        "count": 2
+        "count": 1.5
       },
       "Amol Landge": {
         "revenue": 24755,
-        "count": 3
+        "count": 2.5
       },
       "Vikas Poonia": {
         "revenue": 12216,
@@ -84416,7 +84416,7 @@
       },
       "Quarterly Max": {
         "revenue": 17000,
-        "count": 3
+        "count": 1.5
       },
       "Annual Plus": {
         "revenue": 8376,
@@ -84430,11 +84430,11 @@
     "sources": {
       "Organic": {
         "revenue": 84700,
-        "count": 8
+        "count": 7
       },
       "Renewals": {
         "revenue": 36971,
-        "count": 4
+        "count": 3.5
       },
       "Overlap Deals": {
         "revenue": 11291.69,
@@ -84785,7 +84785,7 @@
   {
     "date": "2026-12-05",
     "totalRevenue": 315008,
-    "salesCount": 29,
+    "salesCount": 28,
     "transactions": 25,
     "highestSale": {
       "amount": 18584,
@@ -84799,7 +84799,7 @@
       },
       "Honey Talreja": {
         "revenue": 71360,
-        "count": 7
+        "count": 6.5
       },
       "Shivaram Nimmala": {
         "revenue": 18499,
@@ -84839,7 +84839,7 @@
       },
       "Shivani Gupta": {
         "revenue": 10500,
-        "count": 2
+        "count": 1.5
       },
       "Prerak Bhavsar": {
         "revenue": 12000,
@@ -84857,7 +84857,7 @@
     "plans": {
       "Annual Max": {
         "revenue": 277925,
-        "count": 26
+        "count": 25
       },
       "Ultra Annually": {
         "revenue": 37083,
@@ -84867,7 +84867,7 @@
     "sources": {
       "Organic": {
         "revenue": 241223,
-        "count": 23
+        "count": 22
       },
       "Renewals": {
         "revenue": 33128,
@@ -84988,7 +84988,7 @@
   {
     "date": "2026-12-06",
     "totalRevenue": 302941.72,
-    "salesCount": 30,
+    "salesCount": 28,
     "transactions": 27,
     "highestSale": {
       "amount": 12215,
@@ -85018,7 +85018,7 @@
       },
       "Shivani Gupta": {
         "revenue": 6000,
-        "count": 1
+        "count": 0.5
       },
       "Neeru Yadav": {
         "revenue": 19573,
@@ -85030,7 +85030,7 @@
       },
       "Apurva Joshi": {
         "revenue": 47000,
-        "count": 5
+        "count": 4
       },
       "Shubham Rai": {
         "revenue": 21000,
@@ -85046,7 +85046,7 @@
       },
       "Amol Landge": {
         "revenue": 26376,
-        "count": 3
+        "count": 2.5
       },
       "Jivesh Harde": {
         "revenue": 11000,
@@ -85064,7 +85064,7 @@
       },
       "Quarterly Max": {
         "revenue": 37012.72,
-        "count": 6
+        "count": 4
       },
       "Quarterly Ultra": {
         "revenue": 8619,
@@ -85074,11 +85074,11 @@
     "sources": {
       "Organic": {
         "revenue": 235934,
-        "count": 23
+        "count": 21.5
       },
       "Renewals": {
         "revenue": 26376,
-        "count": 3
+        "count": 2.5
       },
       "Direct Sale": {
         "revenue": 22631.72,
@@ -85143,9 +85143,9 @@
       "revenue": 18000
     },
     "missedLeads": {
-      "Connected": 272,
-      "Interested": 177,
-      "Paise Dega": 24
+      "Connected": 278,
+      "Interested": 187,
+      "Paise Dega": 20
     },
     "refunds": {
       "count": 3,
@@ -85213,21 +85213,21 @@
     "planExpNoOrder": 2434,
     "activeSubNoOrder": 115,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 37,
-      "Orders Placed": 37,
+      "Orders - PLACED": 36,
+      "Orders Placed": 36,
       "Orders - CONFIRMED": 8,
       "Orders Confirmed": 8,
       "Orders - READY_TO_SHIP": 6,
       "Orders Ready to Ship": 6,
-      "Orders - SHIPPED": 11,
-      "Orders Shipped": 11,
-      "Orders - Not Delivered": 63,
-      "Orders Not Delivered": 62
+      "Orders - SHIPPED": 9,
+      "Orders Shipped": 9,
+      "Orders - Not Delivered": 60,
+      "Orders Not Delivered": 59
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 263,
-      "New Subscribers Orders that have been Delivered": 200,
-      "New Subscribers Orders yet to be Delivered": 63,
+      "New Subscribers Orders that have been Delivered": 203,
+      "New Subscribers Orders yet to be Delivered": 60,
       "New Subscribers Orders yet to be Delivered & Delayed": 9
     },
     "teleCrmServiceableLeads": 545,

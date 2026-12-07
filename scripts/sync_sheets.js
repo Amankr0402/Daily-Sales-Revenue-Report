@@ -372,7 +372,7 @@ async function syncSalesData() {
       const agent = cols[3];
       const rawRev = cols[4];
       const plan = cols[6];
-      const count = parseInt(cols[7], 10) || 1;
+      const count = parseFloat(cols[7]) || 1;
       const source = cols[8] || 'Organic';
 
       if (phone && phone.length >= 10) {
