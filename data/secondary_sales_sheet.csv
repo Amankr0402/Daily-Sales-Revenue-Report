@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"1,119,424",,,103.5,
+,,,,"1,273,570",,,119,
 1,12/1/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,12/1/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,12/1/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -73,7 +73,7 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 71,12/5/2026,9879280055,Yuvraj Singh Dodiya,"9,786",Yes,Annual Max,1,Organic
 72,12/5/2026,9879280055,Honey Talreja,"9,787",Yes,Annual Max,1,Organic
 73,12/5/2026,9023286880,Jivesh Harde,"19,573",No,Annual Max,2,Organic
-74,12/6/2026,9769958596,Honey Talreja,"18,000",No,Annual Max,2,Organic
+74,12/6/2026,9769958596,Honey Talreja,"18,000",No,Ultra Annually,2,Organic
 75,12/6/2026,9922752515,Darshan KS,"19,573",No,Annual Max,2,Organic
 76,12/6/2026,9892634355,Chhaya Patel,"12,215",No,Annual Max,1,Organic
 77,12/6/2026,9004284588,Rohit Jain,"9,000",No,Annual Plus,1,Organic
@@ -97,20 +97,20 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 95,12/6/2026,7709961353,Amol Landge,"10,000",No,Annual Max,1,Renewals
 96,12/6/2026,9021434305,Apurva Joshi,"11,000",No,Annual Max,1,Organic
 97,12/6/2026,9035018444,Jivesh Harde,"11,000",No,Annual Max,1,Organic
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
+98,12/7/2026,8758655846,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
+99,12/7/2026,8971780717,Shubham Rai,"12,000",No,Annual Max,1,Organic
+100,12/7/2026,9619659434,Kausturi Roy Chowdhury,"28,000",No,Ultra Annually,4,Organic
+101,12/7/2026,7337356950,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
+102,12/7/2026,9664557415,Shubham Rai,"12,000",No,Annual Max,1,Organic
+103,12/7/2026,9922533802,Prerak Bhavsar,"6,000",No,Quarterly Max,0.5,Organic
+104,12/7/2026,9560704196,Amol Landge,"12,000",No,Annual Max,1,Renewals
+105,12/7/2026,9850344398,Shubham Rai,"9,000",No,Annual Plus,1,Organic
+106,12/7/2026,7276547744,Kausturi Roy Chowdhury,"19,573",No,Annual Max,2,Organic
+107,12/7/2026,9971791490,Honey Talreja,"19,573",No,Annual Max,2,Organic
+108,12/7/2026,9428596132,Jivesh Harde,"12,000",No,Annual Max,1,Organic
+109,12/7/2026,,,,,,,
+110,12/7/2026,,,,,,,
+111,12/7/2026,,,,,,,
 FALSE,,,,,,,,
 FALSE,,,,,,,,
 FALSE,,,,,,,,
