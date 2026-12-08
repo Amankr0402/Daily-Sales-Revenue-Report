@@ -1294,8 +1294,16 @@ function openPeriodModal(type) {
   outHtml += '</tbody></table></div></div>' +
     '<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">' +
       '<div>' +
-        '<div style="font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 8px;">' +
-          '🏆 Top Sales Reps (' + sd(startDate) + '–' + sd(endDate) + ')' +
+        '<div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 8px;">' +
+          '<div id="reps-range-label" style="font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted);">' +
+            '🏆 Top Sales Reps (' + sd(startDate) + '–' + sd(endDate) + ')' +
+          '</div>' +
+          '<div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">' +
+            '<input type="date" id="reps-date-from" value="' + startDate + '" min="' + ((globalReportData[0] && globalReportData[0].date) || '2024-01-01') + '" max="' + ((globalReportData[globalReportData.length - 1] && globalReportData[globalReportData.length - 1].date) || endDate) + '" onchange="updateModalRepsTable()" style="padding: 4px 6px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 11px; font-weight: 600; color: var(--text);">' +
+            '<span style="font-size: 11px; color: var(--muted); font-weight: 700;">to</span>' +
+            '<input type="date" id="reps-date-to" value="' + endDate + '" min="' + ((globalReportData[0] && globalReportData[0].date) || '2024-01-01') + '" max="' + ((globalReportData[globalReportData.length - 1] && globalReportData[globalReportData.length - 1].date) || endDate) + '" onchange="updateModalRepsTable()" style="padding: 4px 6px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 11px; font-weight: 600; color: var(--text);">' +
+            '<button type="button" onclick="exportModalRepsPDF()" class="pm-btn" style="padding: 4px 10px; font-size: 11px; background: #5b3e9b; color: #ffffff; border-color: #5b3e9b;">📄 PDF</button>' +
+          '</div>' +
         '</div>' +
         '<div class="pm-table-wrap">' +
           '<table class="pm-tbl">' +
@@ -1307,7 +1315,7 @@ function openPeriodModal(type) {
                 '<th style="text-align: right;">Revenue</th>' +
               '</tr>' +
             '</thead>' +
-            '<tbody>';
+            '<tbody id="reps-modal-tbody">';
 
   var totalAgentDeals = 0, totalAgentRev = 0;
   sortedAgents.forEach(function(item, i) {
@@ -1408,6 +1416,75 @@ function exportPeriodPDF(title, startDate, endDate) {
     subtitle: 'Period: ' + startDate + ' to ' + endDate + ' (' + pDays.length + ' days) • Generated on ' + new Date().toLocaleDateString('en-IN', {day:'numeric', month:'short', year:'numeric', hour:'2-digit', minute:'2-digit'}),
     filename: 'period_revenue_' + startDate + '_' + endDate + '.pdf',
     head: head,
+    body: body
+  });
+}
+
+function getAgentsForRange(fromDate, toDate) {
+  var days = (globalReportData || []).filter(function(d) { return d.date >= fromDate && d.date <= toDate; });
+  var agMap = {};
+  days.forEach(function(d) {
+    Object.entries(d.agents || {}).forEach(function(entry) {
+      var name = entry[0], info = entry[1];
+      if (!agMap[name]) agMap[name] = { revenue: 0, count: 0 };
+      agMap[name].revenue += (info.revenue || 0);
+      agMap[name].count += (info.count || 0);
+    });
+  });
+  var sorted = Object.entries(agMap).sort(function(a, b) { return b[1].revenue - a[1].revenue; });
+  return { days: days, sorted: sorted };
+}
+
+function updateModalRepsTable() {
+  var fromEl = document.getElementById('reps-date-from');
+  var toEl = document.getElementById('reps-date-to');
+  var tbody = document.getElementById('reps-modal-tbody');
+  var lbl = document.getElementById('reps-range-label');
+  if (!fromEl || !toEl || !tbody) return;
+  var fromDate = fromEl.value, toDate = toEl.value;
+  if (!fromDate || !toDate) return;
+  if (fromDate > toDate) { var t = fromDate; fromDate = toDate; toDate = t; }
+  if (lbl) lbl.textContent = '🏆 Top Sales Reps (' + sd(fromDate) + '–' + sd(toDate) + ')';
+  var res = getAgentsForRange(fromDate, toDate);
+  if (!res.sorted.length) {
+    tbody.innerHTML = '<tr><td colspan="4" style="text-align:center;color:var(--muted);padding:16px;">No agent sales in selected range</td></tr>';
+    return;
+  }
+  var totDeals = 0, totRev = 0, rowsHtml = '';
+  res.sorted.forEach(function(item, i) {
+    var cnt = Math.round((item[1].count || 0) * 100) / 100;
+    totDeals += (item[1].count || 0);
+    totRev += (item[1].revenue || 0);
+    rowsHtml += '<tr><td style="font-weight: 800; color: var(--muted); width: 24px;">' + (i + 1) + '</td><td style="font-weight: 700;">' + item[0] + '</td><td style="text-align: center;">' + cnt + '</td><td style="text-align: right; font-weight: 800; color: var(--green);">' + fmt(item[1].revenue) + '</td></tr>';
+  });
+  rowsHtml += '<tr style="background: #f8fafc; border-top: 2px solid #e2e8f0; font-weight: 900;"><td></td><td>Total (' + res.sorted.length + ' Agents)</td><td style="text-align: center;">' + (Math.round(totDeals * 100) / 100) + '</td><td style="text-align: right; color: var(--green);">' + fmt(totRev) + '</td></tr>';
+  tbody.innerHTML = rowsHtml;
+}
+
+function exportModalRepsPDF() {
+  if (!window.exportTableToPDF || !globalReportData) {
+    alert('PDF generator is loading, please try again in a second.');
+    return;
+  }
+  var fromEl = document.getElementById('reps-date-from');
+  var toEl = document.getElementById('reps-date-to');
+  var fromDate = fromEl ? fromEl.value : '', toDate = toEl ? toEl.value : '';
+  if (!fromDate || !toDate) return;
+  if (fromDate > toDate) { var t = fromDate; fromDate = toDate; toDate = t; }
+  var res = getAgentsForRange(fromDate, toDate);
+  var totDeals = 0, totRev = 0;
+  var body = res.sorted.map(function(item, i) {
+    var cnt = Math.round((item[1].count || 0) * 100) / 100;
+    totDeals += (item[1].count || 0);
+    totRev += (item[1].revenue || 0);
+    return [i + 1, item[0], cnt, '₹' + Math.round(item[1].revenue || 0).toLocaleString('en-IN')];
+  });
+  body.push(['', 'Total (' + res.sorted.length + ' Agents)', Math.round(totDeals * 100) / 100, '₹' + Math.round(totRev).toLocaleString('en-IN')]);
+  window.exportTableToPDF({
+    title: 'Agent-wise Sales & Revenue (' + sd(fromDate) + ' – ' + sd(toDate) + ')',
+    subtitle: 'Period: ' + fromDate + ' to ' + toDate + ' (' + res.days.length + ' days, ' + res.sorted.length + ' agents) • Total Units: ' + (Math.round(totDeals * 100) / 100) + ' • Total Revenue: ₹' + Math.round(totRev).toLocaleString('en-IN'),
+    filename: 'agent_sales_' + fromDate + '_' + toDate + '.pdf',
+    head: [['#', 'Agent Name', 'Units (Deals)', 'Revenue (₹)']],
     body: body
   });
 }
