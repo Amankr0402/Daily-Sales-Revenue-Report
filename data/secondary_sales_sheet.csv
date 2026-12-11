@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"1,936,843",,,180,
+,,,,"2,015,241",,,187,
 1,12/1/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,12/1/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,12/1/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -155,7 +155,7 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 153,12/10/2026,9160139180,Honey Talreja,"12,000",No,Annual Max,1,Organic
 154,12/10/2026,9033428089,Jivesh Harde,"12,000",No,Annual Max,1,Organic
 155,12/10/2026,9424512673,Amol Landge,"12,000",No,Annual Max,1,Renewals
-156,12/10/2026,7259988527,Kausturi Roy Chowdhury,"12,216",Yes,Annual Max,1,Organic
+156,12/10/2026,7259988527,Kausturi Roy Chowdhury,"12,216",No,Annual Max,1,Organic
 157,12/10/2026,8369699569,Apurva Joshi,"12,000",No,Annual Max,1,Organic
 158,12/10/2026,8745908535,Vikas Poonia,"11,000",No,Annual Max,1,Renewals
 159,12/10/2026,8984384428,Vivek Shah,"8,325",No,Annual Plus,1,Organic
@@ -166,12 +166,12 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 164,12/10/2026,9619910002,Shubham Rai,"11,000",No,Annual Max,1,Renewals
 165,12/10/2026,9652636013,Kausturi Roy Chowdhury,"12,216",No,Annual Max,1,Organic
 166,12/10/2026,9958000814,Shivani Gupta,"12,000",No,Annual Max,1,Organic
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
+167,12/11/2026,9867819220,Jivesh Harde,"12,000",No,Annual Max,1,Organic
+168,12/11/2026,9000003233,Kausturi Roy Chowdhury,"11,825",No,Annual Max,1,Organic
+169,12/11/2026,9694080796,Neeru Yadav,"12,000",No,Annual Max,1,Organic
+170,12/11/2026,7749885252,Kausturi Roy Chowdhury,"19,573",No,Annual Max,2,Organic
+171,12/11/2026,9618626246,Vikas Poonia,"11,000",No,Annual Max,1,Renewals
+172,12/11/2026,9769752851,Shubham Rai,"12,000",No,Annual Max,1,Organic
 FALSE,,,,,,,,
 FALSE,,,,,,,,
 FALSE,,,,,,,,
