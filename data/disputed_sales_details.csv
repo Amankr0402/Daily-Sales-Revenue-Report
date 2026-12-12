@@ -1,4 +1,6 @@
 date,customer_name,phone,agent,inside_revenue,direct_revenue,plan,source,direct_order_id,direct_user_id,dispute_note
+"2026-12-12","kushal Jain","9870926130","Shivani Gupta",11573,11573,"Annual Max","Organic","06a1b7a7-3c34-4eeb-a9cc-247db52447f2","UR344164","Logged by Inside Sales agent (Shivani Gupta) for ₹11573 and also completed on Direct Portal for ₹11573"
+"2026-12-11","riddhi","8369491369","Shubham Rai",16073,16073,"Annual Max","Organic","fd2cceda-9a16-4325-b8e4-90c17f3132e7","UR568926","Logged by Inside Sales agent (Shubham Rai) for ₹16073 and also completed on Direct Portal for ₹16073"
 "2026-12-11","ROHIT SANGOLE","7798736866","Yuvraj Singh Dodiya",5500,10000,"Annual Max","Organic","e2ca777a-5fc6-4216-8999-16205aaf4b16","UR566627","Logged by Inside Sales agent (Yuvraj Singh Dodiya) for ₹5500 and also completed on Direct Portal for ₹10000"
 "2026-12-11","Vishwani","9000003233","Kausturi Roy Chowdhury",11825,11825,"Annual Plus","Organic","bcefe1e8-c3b2-4e19-91a5-172ebc7a4305","UR570927","Logged by Inside Sales agent (Kausturi Roy Chowdhury) for ₹11825 and also completed on Direct Portal for ₹11825"
 "2026-12-10","Bhargavi","9618965976","Honey Talreja",18000,18000,"Ultra Annually","Organic","40b9fcaf-cd9d-412b-8fb7-82291ed20e82","UR568524","Logged by Inside Sales agent (Honey Talreja) for ₹18000 and also completed on Direct Portal for ₹18000"
