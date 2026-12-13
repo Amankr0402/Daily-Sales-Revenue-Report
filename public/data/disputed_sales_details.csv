@@ -1,4 +1,6 @@
 date,customer_name,phone,agent,inside_revenue,direct_revenue,plan,source,direct_order_id,direct_user_id,dispute_note
+"2026-12-12","Namrata jindal","9266882897","Prerak Bhavsar",11000,11000,"Annual Max","Organic","8e912832-7e06-4896-87d3-4a34b4e01da1","UR561497","Logged by Inside Sales agent (Prerak Bhavsar) for ₹11000 and also completed on Direct Portal for ₹11000"
+"2026-12-12","charvi patel","9825127833","Gaurav Kala",4000,4000,"Quarterly Plus","Organic","7165ef4e-8b32-457e-a636-01c197f89bd2","UR568727","Logged by Inside Sales agent (Gaurav Kala) for ₹4000 and also completed on Direct Portal for ₹4000"
 "2026-12-12","kushal Jain","9870926130","Shivani Gupta",11573,11573,"Annual Max","Organic","06a1b7a7-3c34-4eeb-a9cc-247db52447f2","UR344164","Logged by Inside Sales agent (Shivani Gupta) for ₹11573 and also completed on Direct Portal for ₹11573"
 "2026-12-11","riddhi","8369491369","Shubham Rai",16073,16073,"Annual Max","Organic","fd2cceda-9a16-4325-b8e4-90c17f3132e7","UR568926","Logged by Inside Sales agent (Shubham Rai) for ₹16073 and also completed on Direct Portal for ₹16073"
 "2026-12-11","ROHIT SANGOLE","7798736866","Yuvraj Singh Dodiya",5500,10000,"Annual Max","Organic","e2ca777a-5fc6-4216-8999-16205aaf4b16","UR566627","Logged by Inside Sales agent (Yuvraj Singh Dodiya) for ₹5500 and also completed on Direct Portal for ₹10000"
