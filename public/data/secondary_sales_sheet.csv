@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"2,518,842",,,233,
+,,,,"2,968,332",,,274,
 1,12/1/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,12/1/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,12/1/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -218,16 +218,44 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 216,12/12/2026,9825127833,Gaurav Kala,"4,000",No,Quarterly Max,0.5,Organic
 217,12/12/2026,9266882897,Prerak Bhavsar,"11,000",No,Annual Max,1,Organic
 218,12/12/2026,9820233667,Vikas Poonia,"18,000",No,Annual Max,2,Renewals
-219,12/12/2026,,,,,,,
-220,12/12/2026,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
-FALSE,,,,,,,,
+219,12/13/2026,9971284914,Shubham Rai,"9,000",No,Annual Plus,1,Events
+220,12/13/2026,8800813108,Vikas Poonia,"11,000",No,Annual Max,1,Events
+221,12/13/2026,8904012220,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
+222,12/13/2026,9428362693,Darshan KS,"6,000",No,Quarterly Max,0.5,Organic
+223,12/13/2026,9167277122,Amol Landge,"11,000",No,Annual Max,1,Events
+224,12/13/2026,7499125704,Kausturi Roy Chowdhury,"6,000",No,Quarterly Max,0.5,Organic
+225,12/13/2026,9619909308,Prerak Bhavsar,"11,000",No,Annual Max,1,Events
+226,12/13/2026,8758637576,Apurva Joshi,"12,000",No,Annual Max,1,Organic
+227,12/13/2026,9818966023,Amol Landge,"11,000",Yes,Annual Max,1,Events
+228,12/13/2026,9029535706,Amol Landge,"11,000",No,Annual Max,1,Events
+229,12/13/2026,9173994179,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
+230,12/13/2026,8884152999,Amol Landge,"27,500",No,Annual Max,2,B2B
+231,12/13/2026,8884152606,Amol Landge,"27,500",No,Annual Max,2,B2B
+232,13/12/2026,7838434398,Vikas Poonia,"11,000",No,Annual Max,1,Events
+233,13/12/2026,9870355886,Prerak Bhavsar,"11,000",Yes,Annual Max,1,Events
+234,13/12/2026,9176223144,Vikas Poonia,"11,000",No,Annual Max,1,Events
+235,13/12/2026,9736270847,Shubham Rai,"11,000",No,Annual Max,1,Events
+236,13/12/2026,9986984510,Kausturi Roy Chowdhury,"12,216",No,Annual Max,1,Organic
+237,13/12/2026,9860477866,Vivek Shah,"19,573",No,Annual Max,2,Organic
+238,13/12/2026,9711072170,Vikas Poonia,"11,000",No,Annual Max,1,Events
+239,13/12/2026,8983093312,Amol Landge,"11,000",No,Annual Max,1,Events
+240,13/12/2026,,Preyashi Roy,"12,000",No,Annual Max,1,Events
+241,13/12/2026,9742315935,Honey Talreja,"12,000",No,Annual Max,1,Organic
+242,13/12/2026,7069234456,Honey Talreja,"12,000",No,Annual Max,1,Organic
+243,13/12/2026,9619253277,Richal Christian,"12,000",No,Annual Max,1,Organic
+244,13/12/2026,9987041304,Richal Christian,"1,000",No,Annual Max,1,Organic
+245,13/12/2026,,Prerak Bhavsar,"11,000",No,Annual Max,1,Events
+246,13/12/2026,8287999240,Shubham Rai,"11,000",No,Annual Max,1,Events
+247,13/12/2026,9840553542,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
+248,13/12/2026,8447574907,Kausturi Roy Chowdhury,"10,376",No,Annual Max,1,Organic
+249,13/12/2026,9920607445,Prerak Bhavsar,"5,000",No,Quarterly Max,1,Events
+250,13/12/2026,7702275374,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
+251,13/12/2026,8160168656,Shivani Gupta,"12,000",No,Annual Max,1,Events
+252,13/12/2026,,Amol Landge,"11,000",No,Annual Max,1,Events
+253,13/12/2026,7666685544,Amol Landge,"11,000",No,Annual Max,1,Events
+254,13/12/2026,,Amol Landge,"11,000",No,Annual Max,1,Events
+255,13/12/2026,9911968618,Vivek Shah,"12,000",No,Annual Max,1,Organic
+256,13/12/2026,9920222243,Kausturi Roy Chowdhury,"11,000",No,Annual Max,1,Organic
+257,13/12/2026,9920139804,Shivendra Singh Tomar,"8,325",No,Annual Plus,1,Organic
+258,13/12/2026,,,,,,,
+259,13/12/2026,,,,,,,
