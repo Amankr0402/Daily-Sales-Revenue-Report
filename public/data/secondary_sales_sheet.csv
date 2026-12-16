@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"3,115,946",,,286.5,
+,,,,"3,314,674",,,303,
 1,01/12/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,01/12/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,01/12/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -243,7 +243,7 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 241,13/12/2026,9742315935,Honey Talreja,"12,000",No,Annual Max,1,Organic
 242,13/12/2026,7069234456,Honey Talreja,"12,000",No,Annual Max,1,Organic
 243,13/12/2026,9619253277,Richal Christian,"12,000",No,Annual Max,1,Organic
-244,13/12/2026,9987041304,Richal Christian,"1,000",No,Annual Max,1,Organic
+244,13/12/2026,9987041304,Richal Christian,"1,000",No,Annual Max,0.5,Organic
 245,13/12/2026,9137196493‬,Prerak Bhavsar,"11,000",No,Annual Max,1,Events
 246,13/12/2026,8287999240,Shubham Rai,"11,000",No,Annual Max,1,Events
 247,13/12/2026,9840553542,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
@@ -268,3 +268,21 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 266,14/12/2026,7990182878,Honey Talreja,"12,000",No,Annual Max,1,Organic
 267,14/12/2026,9833366988,Amol Landge,"11,376",No,Annual Max,1,Organic
 268,14/12/2026,9158143124,Rohit Jain,"12,000",No,Annual Max,1,Organic
+269,15/12/2026,9820888395,Tanveer Ahmed,"18,000",No,Ultra Annually,2,Organic
+270,15/12/2026,9320903432,Honey Talreja,"12,000",No,Annual Max,1,Organic
+271,15/12/2026,8238060721,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
+272,15/12/2026,8511555505,Tanveer Ahmed,"19,600",No,Annual Max,2,Organic
+273,15/12/2026,9987041304,Richal Christian,"12,000",Yes,Annual Max,0.5,Organic
+274,15/12/2026,7567059199,Shivani Gupta,"2,299",No,Rental,0.5,Events
+275,15/12/2026,9769071060,Amol Landge,"2,499",No,Rental,0.5,Renewals
+276,15/12/2026,9711785965,Kausturi Roy Chowdhury,"5,000",No,Quarterly Max,0.5,Organic
+277,15/12/2026,8347177133,Chhaya Patel,"12,330",No,Annual Max,1,Organic
+278,15/12/2026,9867411411,Neeru Yadav,"19,000",No,Rental,0.5,Organic
+279,15/12/2026,9939823849,Honey Talreja,"12,000",No,Annual Max,1,Organic
+280,15/12/2026,8200131592,Jivesh Harde,"12,000",No,Annual Max,1,Organic
+281,15/12/2026,9962087170,Darshan KS,"11,000",No,Annual Max,1,Organic
+282,15/12/2026,766500607,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
+283,15/12/2026,7383428881,Shubham Rai,"11,000",No,Annual Max,1,Organic
+284,15/12/2026,9587101069,Apurva Joshi,"12,000",No,Annual Max,1,Organic
+285,15/12/2026,9619165651,Darshan KS,"2,000",No,Annual Max,0.5,Organic
+286,15/12/2026,8898179479,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
