@@ -58666,9 +58666,9 @@
   },
   {
     "date": "2026-07-14",
-    "totalRevenue": 272393,
-    "salesCount": 27,
-    "transactions": 27,
+    "totalRevenue": 283393,
+    "salesCount": 28,
+    "transactions": 28,
     "highestSale": {
       "amount": 13573,
       "agent": "Self Serve",
@@ -58700,8 +58700,8 @@
         "count": 1
       },
       "Vivek Shah": {
-        "revenue": 12216,
-        "count": 1
+        "revenue": 23216,
+        "count": 2
       },
       "Sneha Anand": {
         "revenue": 11000,
@@ -58726,8 +58726,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 263637,
-        "count": 25
+        "revenue": 274637,
+        "count": 26
       },
       "Quarterly Plus": {
         "revenue": 3000,
@@ -58740,8 +58740,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 156592,
-        "count": 15
+        "revenue": 167592,
+        "count": 16
       },
       "Renewals": {
         "revenue": 62256,
@@ -59186,9 +59186,9 @@
   },
   {
     "date": "2026-07-17",
-    "totalRevenue": 103236,
-    "salesCount": 14.5,
-    "transactions": 15,
+    "totalRevenue": 93236,
+    "salesCount": 13.5,
+    "transactions": 14,
     "highestSale": {
       "amount": 14500,
       "agent": "Sneha Anand",
@@ -59216,8 +59216,8 @@
         "count": 1
       },
       "Amol Landge": {
-        "revenue": 21000,
-        "count": 2
+        "revenue": 11000,
+        "count": 1
       },
       "Jivesh Harde": {
         "revenue": 3160,
@@ -59226,8 +59226,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 75000,
-        "count": 7.5
+        "revenue": 65000,
+        "count": 6.5
       },
       "Quarterly Max": {
         "revenue": 18756,
@@ -59248,8 +59248,8 @@
         "count": 1
       },
       "Renewals": {
-        "revenue": 30000,
-        "count": 3.5
+        "revenue": 20000,
+        "count": 2.5
       },
       "Overlap Deals": {
         "revenue": 3160,
@@ -64088,9 +64088,9 @@
   },
   {
     "date": "2026-08-16",
-    "totalRevenue": 467135.4,
-    "salesCount": 45,
-    "transactions": 45,
+    "totalRevenue": 454919.4,
+    "salesCount": 44,
+    "transactions": 44,
     "highestSale": {
       "amount": 17073,
       "agent": "Shikha Singh",
@@ -64110,8 +64110,8 @@
         "count": 2
       },
       "Vivek Shah": {
-        "revenue": 57908,
-        "count": 6
+        "revenue": 45692,
+        "count": 5
       },
       "Prerak Bhavsar": {
         "revenue": 16000,
@@ -64168,8 +64168,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 417538.4,
-        "count": 36
+        "revenue": 405322.4,
+        "count": 35
       },
       "Quarterly Max": {
         "revenue": 30012,
@@ -64190,8 +64190,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 296969,
-        "count": 28
+        "revenue": 284753,
+        "count": 27
       },
       "Renewals": {
         "revenue": 22376,
@@ -87089,10 +87089,10 @@
     },
     "userBreakdown": {
       "signups": 509,
-      "otpVerified": 407,
-      "serviceable": 313,
-      "serviceableWithPct": "313 (61.5%)",
-      "serviceablePct": "61.5%"
+      "otpVerified": 408,
+      "serviceable": 314,
+      "serviceableWithPct": "314 (61.7%)",
+      "serviceablePct": "61.7%"
     },
     "directSaleCSV": {
       "count": 8,
@@ -87247,9 +87247,9 @@
   },
   {
     "date": "2026-12-16",
-    "totalRevenue": 180052.21,
-    "salesCount": 15.5,
-    "transactions": 17,
+    "totalRevenue": 192267.21,
+    "salesCount": 16.5,
+    "transactions": 18,
     "highestSale": {
       "amount": 16073,
       "agent": "Neeru Yadav",
@@ -87285,8 +87285,8 @@
         "count": 1
       },
       "Chhaya Patel": {
-        "revenue": 12215,
-        "count": 1
+        "revenue": 24430,
+        "count": 2
       },
       "Richal Christian": {
         "revenue": 1000,
@@ -87303,8 +87303,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 179052.21,
-        "count": 15
+        "revenue": 191267.21,
+        "count": 16
       },
       "Quarterly Max": {
         "revenue": 1000,
@@ -87313,8 +87313,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 124988,
-        "count": 10.5
+        "revenue": 137203,
+        "count": 11.5
       },
       "Renewals": {
         "revenue": 42140,
@@ -87337,9 +87337,9 @@
       "revenue": 12924.21
     },
     "missedLeads": {
-      "Connected": 296,
-      "Interested": 150,
-      "Paise Dega": 27
+      "Connected": 370,
+      "Interested": 242,
+      "Paise Dega": 54
     },
     "refunds": {
       "count": 2,
@@ -87386,8 +87386,8 @@
       "count": 12
     },
     "newUsers7d": 4794,
-    "newUsersYesterday": 468,
-    "activeSubs": 5473,
+    "newUsersYesterday": 378,
+    "activeSubs": 5476,
     "newSubs7d": 156,
     "teleCrmLeads": 431,
     "subsEnding5d": 101,
@@ -87397,22 +87397,22 @@
     "planExpNoOrder": 2434,
     "activeSubNoOrder": 116,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 41,
-      "Orders Placed": 41,
-      "Orders - CONFIRMED": 35,
-      "Orders Confirmed": 35,
-      "Orders - READY_TO_SHIP": 8,
-      "Orders Ready to Ship": 8,
-      "Orders - SHIPPED": 8,
-      "Orders Shipped": 8,
-      "Orders - Not Delivered": 92,
-      "Orders Not Delivered": 92
+      "Orders - PLACED": 36,
+      "Orders Placed": 36,
+      "Orders - CONFIRMED": 25,
+      "Orders Confirmed": 25,
+      "Orders - READY_TO_SHIP": 1,
+      "Orders Ready to Ship": 1,
+      "Orders - SHIPPED": 21,
+      "Orders Shipped": 21,
+      "Orders - Not Delivered": 83,
+      "Orders Not Delivered": 83
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 454,
-      "New Subscribers Orders that have been Delivered": 362,
-      "New Subscribers Orders yet to be Delivered": 92,
-      "New Subscribers Orders yet to be Delivered & Delayed": 17
+      "New Subscribers Orders that have been Delivered": 371,
+      "New Subscribers Orders yet to be Delivered": 83,
+      "New Subscribers Orders yet to be Delivered & Delayed": 19
     },
     "teleCrmServiceableLeads": 262,
     "selfUpgrade": {
