@@ -59024,9 +59024,9 @@
   },
   {
     "date": "2026-07-16",
-    "totalRevenue": 217266.55,
-    "salesCount": 21.5,
-    "transactions": 22,
+    "totalRevenue": 206766.55,
+    "salesCount": 20.5,
+    "transactions": 21,
     "highestSale": {
       "amount": 15681.55,
       "agent": "Self Serve",
@@ -59034,8 +59034,8 @@
     },
     "agents": {
       "Shikha Singh": {
-        "revenue": 39269,
-        "count": 4
+        "revenue": 28769,
+        "count": 3
       },
       "Kausturi Roy Chowdhury": {
         "revenue": 44716,
@@ -59072,8 +59072,8 @@
         "count": 0
       },
       "Annual Max": {
-        "revenue": 201997.55,
-        "count": 18.5
+        "revenue": 191497.55,
+        "count": 17.5
       },
       "Quarterly Max": {
         "revenue": 9000,
@@ -59082,8 +59082,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 146716,
-        "count": 14.5
+        "revenue": 136216,
+        "count": 13.5
       },
       "Renewals": {
         "revenue": 45000,
@@ -65184,9 +65184,9 @@
   },
   {
     "date": "2026-08-22",
-    "totalRevenue": 273470,
-    "salesCount": 27.5,
-    "transactions": 28,
+    "totalRevenue": 262470,
+    "salesCount": 26.5,
+    "transactions": 27,
     "highestSale": {
       "amount": 17074,
       "agent": "Sneha Anand",
@@ -65244,16 +65244,12 @@
       "Tashrifa Ruhani Saikia": {
         "revenue": 11000,
         "count": 1
-      },
-      "Neeru Yadav": {
-        "revenue": 11000,
-        "count": 1
       }
     },
     "plans": {
       "Annual Max": {
-        "revenue": 235505,
-        "count": 20.5
+        "revenue": 224505,
+        "count": 19.5
       },
       "Quarterly Max": {
         "revenue": 15425,
@@ -65270,8 +65266,8 @@
         "count": 2
       },
       "Organic": {
-        "revenue": 193537,
-        "count": 18.5
+        "revenue": 182537,
+        "count": 17.5
       },
       "Events": {
         "revenue": 22000,
@@ -65346,8 +65342,7 @@
       "Amol Landge",
       "Shubham Rai",
       "Jivesh Harde",
-      "Tashrifa Ruhani Saikia",
-      "Neeru Yadav"
+      "Tashrifa Ruhani Saikia"
     ],
     "refundsLast7Days": {
       "total": 0,
@@ -66008,9 +66003,9 @@
   },
   {
     "date": "2026-08-27",
-    "totalRevenue": 227191,
-    "salesCount": 23,
-    "transactions": 23,
+    "totalRevenue": 238191,
+    "salesCount": 24,
+    "transactions": 24,
     "highestSale": {
       "amount": 15339,
       "agent": "Vikas Poonia",
@@ -66033,6 +66028,10 @@
         "revenue": 4500,
         "count": 1
       },
+      "Amol Landge": {
+        "revenue": 31752,
+        "count": 3
+      },
       "Kausturi Roy Chowdhury": {
         "revenue": 30311,
         "count": 3
@@ -66049,10 +66048,6 @@
         "revenue": 12000,
         "count": 1
       },
-      "Amol Landge": {
-        "revenue": 20752,
-        "count": 2
-      },
       "Tashrifa Ruhani Saikia": {
         "revenue": 11000,
         "count": 1
@@ -66068,8 +66063,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 156956,
-        "count": 15
+        "revenue": 167956,
+        "count": 16
       },
       "Quarterly Max": {
         "revenue": 20512,
@@ -66082,8 +66077,8 @@
     },
     "sources": {
       "Renewals": {
-        "revenue": 87595,
-        "count": 8
+        "revenue": 98595,
+        "count": 9
       },
       "Organic": {
         "revenue": 93700,
@@ -66210,11 +66205,11 @@
       "Vivek Shah",
       "Neeru Yadav",
       "Honey Talreja",
+      "Amol Landge",
       "Kausturi Roy Chowdhury",
       "Rohit Jain",
       "Yuvraj Singh Dodiya",
       "Shikha Singh",
-      "Amol Landge",
       "Tashrifa Ruhani Saikia",
       "Chhaya Patel",
       "Kunal Sharma"
@@ -87474,7 +87469,7 @@
       "revenue": 11825
     },
     "missedLeads": {
-      "Connected": 311,
+      "Connected": 312,
       "Interested": 142,
       "Paise Dega": 27
     },
