@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"3,709,889",,,337.5,
+,,,,"3,819,962",,,348,
 1,01/12/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,01/12/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,01/12/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -319,18 +319,18 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 317,18/12/2026,9860252627,Shivani Gupta,"12,573",No,Annual Max,1,Organic
 318,18/12/2026,9727288282,Preyashi Roy,"12,000",No,Annual Max,1,Organic
 319,18/12/2026,7008973199,Vikas Poonia,"5,000",No,Quarterly Max,0.5,Renewals
-320,18/12/2026,,,,,,,
-321,17/12/2026,,,,,,,
-322,17/12/2026,,,,,,,
-323,17/12/2026,,,,,,,
-324,17/12/2026,,,,,,,
-325,17/12/2026,,,,,,,
-326,17/12/2026,,,,,,,
-327,17/12/2026,,,,,,,
-328,17/12/2026,,,,,,,
-329,17/12/2026,,,,,,,
-330,17/12/2026,,,,,,,
-331,17/12/2026,,,,,,,
+320,18/12/2026,9724858689,Prerak Bhavsar,"2,000",No,Annual Max,0.5,Organic
+321,18/12/2026,8527613186,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
+322,18/12/2026,7382537975,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
+323,18/12/2026,9712170017,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
+324,18/12/2026,9920224652,Apurva Joshi,"12,000",No,Annual Max,1,Organic
+325,18/12/2026,9404520649,Neeru Yadav,"11,000",No,Annual Max,1,Organic
+326,18/12/2026,9930915787,Neeru Yadav,"12,000",No,Annual Max,1,Organic
+327,18/12/2026,8142620229,Honey Talreja,"2,000",No,Annual Max,0.5,Organic
+328,18/12/2026,8866117114,Honey Talreja,"19,573",No,Annual Max,2,Organic
+329,18/12/2026,9892180805,Vikas Poonia,"4,500",No,Quarterly Max,0.5,Renewals
+330,18/12/2026,9765982331,Amol Landge,"11,000",No,Annual Max,1,Renewals
+331,18/12/2026,,,,,,,
 332,17/12/2026,,,,,,,
 333,17/12/2026,,,,,,,
 334,17/12/2026,,,,,,,
