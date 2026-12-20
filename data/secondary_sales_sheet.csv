@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"4,201,764",,,384,
+,,,,"4,389,764",,,401.5,
 1,01/12/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,01/12/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,01/12/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -367,10 +367,22 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 365,20/12/2026,7028153030,Amol Landge,"11,000",No,Annual Max,1,Events
 366,20/12/2026,7506112256,Amol Landge,"10,376",No,Annual Max,1,Events
 367,20/12/2026,7775953509,Amol Landge,"11,000",No,Annual Max,1,Events
-368,20/12/2026,,,,,,,
-369,20/12/2026,,,,,,,
-370,20/12/2026,,,,,,,
-371,20/12/2026,,,,,,,
-372,20/12/2026,,,,,,,
-373,20/12/2026,,,,,,,
-374,20/12/2026,,,,,,,
+368,20/12/2026,8828498669,Amol Landge,"11,000",No,Annual Max,1,Events
+369,20/12/2026,8669204663,Amol Landge,"11,000",No,Annual Max,1,Events
+370,20/12/2026,8484898541,Amol Landge,"11,000",No,Annual Max,1,Events
+371,20/12/2026,8839870780,Vikas Poonia,"1,000",No,Annual Max,0.5,Events
+372,20/12/2026,7975075801,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
+373,20/12/2026,7817805757,Prerak Bhavsar,"12,000",No,Annual Max,1,Events
+374,20/12/2026,9016111161,Gaurav Kala,"17,000",No,Ultra Annually,1,Organic
+375,20/12/2026,77440007457,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Events
+376,20/12/2026,919426001475,Apurva Joshi,"12,000",No,Annual Max,1,Events
+377,20/12/2026,9979860697,Prerak Bhavsar,"12,000",No,Annual Max,1,Events
+378,20/12/2026,8055488550,Shubham Rai,"11,000",No,Annual Max,1,Events
+379,20/12/2026,9828281135,Shubham Rai,"11,000",No,Annual Max,1,Events
+380,20/12/2026,7020987891,Shubham Rai,"11,000",No,Annual Max,1,Events
+381,20/12/2026,9820719619,Shubham Rai,"11,000",No,Annual Max,1,Events
+382,20/12/2026,7977339746,Apurva Joshi,"12,000",No,Annual Max,1,Events
+383,20/12/2026,9833140561,Prerak Bhavsar,"11,000",No,Annual Max,1,Events
+384,20/12/2026,7208745675,Shivani Gupta,"6,000",Yes,Annual Max,1,Upgrade
+385,20/12/2026,8639943697,Honey Talreja,"5,000",No,Annual Max,1,Upgrade
+386,20/12/2026,,,,,,,
