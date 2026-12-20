@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"3,977,356",,,364,
+,,,,"4,045,356",,,370.5,
 1,01/12/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,01/12/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,01/12/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -346,7 +346,10 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 344,19/12/2026,9722575774,Yuvraj Singh Dodiya,500,No,Ultra Annually,0.5,Organic
 345,19/12/2026,9971791490,Honey Talreja,"17,573",Yes,Annual Max,1,Organic
 346,19/12/2026,9665063745,Amol Landge,"11,000",Yes,Annual Max,1,Events
-347,19/12/2026,,,,,,,
-348,19/12/2026,,,,,,,
-349,19/12/2026,,,,,,,
-350,19/12/2026,,,,,,,
+347,19/12/2026,7827852487,Darshan KS,"6,000",No,Quarterly Max,0.5,Organic
+348,19/12/2026,8237115874,Amol Landge,"11,000",No,Annual Max,1,Events
+349,19/12/2026,9579104688,Amol Landge,"11,000",No,Annual Max,1,Events
+350,19/12/2026,9980452798,Gaurav Kala,"12,000",No,Annual Max,1,Organic
+351,19/12/2026,9670833335,Amol Landge,"11,000",No,Annual Max,1,Organic
+352,19/12/2026,8390840200,Gaurav Kala,"5,000",No,Quarterly Max,1,Organic
+353,19/12/2026,8140616506,Prerak Bhavsar,"12,000",No,Annual Max,1,Events
