@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"4,398,089",,,403.5,
+,,,,"4,496,162",,,412,
 1,01/12/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,01/12/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,01/12/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -380,9 +380,25 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 378,20/12/2026,8055488550,Shubham Rai,"11,000",No,Annual Max,1,Events
 379,20/12/2026,9828281135,Shubham Rai,"11,000",No,Annual Max,1,Events
 380,20/12/2026,7020987891,Shubham Rai,"11,000",No,Annual Max,1,Events
-381,20/12/2026,9820719619,Shubham Rai,"11,000",No,Annual Max,1,Events
+381,20/12/2026,9820719619,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Events
 382,20/12/2026,7977339746,Apurva Joshi,"12,000",No,Annual Max,1,Events
 383,20/12/2026,9833140561,Prerak Bhavsar,"11,000",No,Annual Max,1,Events
 384,20/12/2026,7208745675,Shivani Gupta,"6,000",Yes,Annual Max,1,Upgrade
-385,20/12/2026,8639943697,Honey Talreja,"5,000",No,Annual Max,1,Upgrade
-386,20/12/2026,7802831855,Chhaya Patel,"8,325",No,Annual Plus,1,Organic
+385,20/12/2026,7567956335,Prerak Bhavsar,"6,000",Yes,Annual Max,0.5,Organic
+386,20/12/2026,8639943697,Honey Talreja,"5,000",No,Annual Max,1,Upgrade
+387,20/12/2026,7802831855,Chhaya Patel,"8,325",No,Annual Plus,1,Organic
+388,20/12/2026,8233408006,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Events
+389,20/12/2026,8980301112,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
+390,20/12/2026,9722575774,Yuvraj Singh Dodiya,"18,500",Yes,Annual Max,1.5,Organic
+391,21/12/2026,9100009185,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
+392,21/12/2026,8839870780,Vikas Poonia,"10,000",Yes,Annual Max,0.5,Organic
+393,21/12/2026,9677053691,Honey Talreja,"2,000",No,Annual Max,0.5,Organic
+394,21/12/2026,9724858689,Prerak Bhavsar,"11,000",Yes,Annual Max,0.5,Organic
+395,21/12/2026,7567956335,Prerak Bhavsar,"6,000",Yes,Annual Max,0.5,Organic
+396,21/12/2026,9099518151,Kausturi Roy Chowdhury,"2,000",No,Annual Max,0.5,Organic
+397,21/12/2026,,,,,,,
+398,21/12/2026,,,,,,,
+399,21/12/2026,,,,,,,
+400,21/12/2026,,,,,,,
+401,21/12/2026,,,,,,,
+402,21/12/2026,,,,,,,
