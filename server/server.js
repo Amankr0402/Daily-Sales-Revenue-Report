@@ -1698,8 +1698,9 @@ app.get('/api/inside-sales-details-csv', async (req, res) => {
 
     const buildUrl = (id, sheet) => `https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(sheet)}`;
 
-    let csv1 = ''; let csv2 = ''; let csv3 = ''; let csvNov = ''; let csvDec = '';
+    let csv1 = ''; let csv2 = ''; let csv3 = ''; let csvNov = ''; let csvDec = ''; let csvDecRental = '';
     try { csvDec = await fetchRedirect(buildUrl(INSIDE_SALES_SPREADSHEET_ID_DEC, INSIDE_SALES_SHEET_NAME)); } catch (e) { console.warn('Could not fetch sheetDec:', e.message); }
+    try { csvDecRental = await fetchRedirect(buildUrl(INSIDE_SALES_SPREADSHEET_ID_DEC, 'Rental')); } catch (e) { console.warn('Could not fetch sheetDec Rental:', e.message); }
     try { csvNov = await fetchRedirect(buildUrl(INSIDE_SALES_SPREADSHEET_ID_NOV, INSIDE_SALES_SHEET_NAME)); } catch (e) { console.warn('Could not fetch sheetNov:', e.message); }
     try { csv3 = await fetchRedirect(buildUrl(INSIDE_SALES_SPREADSHEET_ID3, INSIDE_SALES_SHEET_NAME)); } catch (e) { console.warn('Could not fetch sheet3:', e.message); }
     try { csv2 = await fetchRedirect(buildUrl(INSIDE_SALES_SPREADSHEET_ID2, INSIDE_SALES_SHEET_NAME)); } catch (e) { console.warn('Could not fetch sheet2:', e.message); }
@@ -1711,14 +1712,42 @@ app.get('/api/inside-sales-details-csv', async (req, res) => {
       const lines = raw.split('\n').map(l => l.trim()).filter(Boolean);
       return lines.slice(2); // skip header + summary row
     };
+    const parseQuotedCSV = (line) => {
+      const out = [];
+      let cur = '', inQ = false;
+      for (let i = 0; i < line.length; i++) {
+        const c = line[i];
+        if (c === '"') inQ = !inQ;
+        else if (c === ',' && !inQ) { out.push(cur.trim()); cur = ''; }
+        else cur += c;
+      }
+      out.push(cur.trim());
+      return out.map(v => v.replace(/^"|"$/g, '').trim());
+    };
+    const parseRental = (raw) => {
+      if (!raw || raw.length < 10 || raw.includes('<!DOCTYPE html>')) return [];
+      const lines = raw.split('\n').map(l => l.trim()).filter(Boolean);
+      if (lines.length <= 1) return [];
+      // Skip header (row 0); detect if row 1 is a summary row or data row
+      const firstCols = parseQuotedCSV(lines[1]);
+      const start = (firstCols[1] && firstCols[3] && firstCols[4]) ? 1 : 2;
+      return lines.slice(start).map(parseQuotedCSV).filter(cols => cols[1] && cols[3] && cols[4]).map(cols => {
+        const revNum = parseFloat(cols[4].replace(/[₹,\s]/g, '')) || 0;
+        const plan = cols[6] || 'Rental';
+        const cnt = cols[7] || '1';
+        const q = (v) => `"${String(v || '').replace(/"/g, '""')}"`;
+        return [q(cols[0]), q(cols[1]), q(cols[2]), q(cols[3]), q(revNum), q(cols[5] || 'No'), q(plan), q(cnt), q('Rental'), q('December (Rental)')].join(',');
+      });
+    };
 
     let header = '"Sno","Date","Phone number","Agent","Sale (Revenue)","Duplicate","Plan","Count","Organic/Renewal","Sheet"';
     const rowsDec = parse(csvDec).map((l, i) => `${l},"December"`);
+    const rowsDecRental = parseRental(csvDecRental);
     const rowsNov = parse(csvNov).map((l, i) => `${l},"November"`);
     const rows3 = parse(csv3).map((l, i) => `${l},"October"`);
     const rows2 = parse(csv2).map((l, i) => `${l},"September"`);
     const rows1 = parse(csv1).map((l, i) => `${l},"August"`);
-    const merged = [header, ...rowsDec, ...rowsNov, ...rows3, ...rows2, ...rows1].join('\n');
+    const merged = [header, ...rowsDec, ...rowsDecRental, ...rowsNov, ...rows3, ...rows2, ...rows1].join('\n');
 
     if (merged.length > 50) {
       try { fs.writeFileSync(INSIDE_SALES_DETAILS_CACHE_FILE, merged, 'utf8'); } catch (_) {}

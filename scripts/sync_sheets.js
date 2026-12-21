@@ -360,11 +360,11 @@ async function syncSalesData() {
   const allPureDirectDeals = [];
   const allSelfUpgradeDeals = [];
 
-  function processSheetRows(lines, label, expectedMonth = null) {
-    if (!lines || lines.length <= 2) return;
+  function processSheetRows(lines, label, expectedMonth = null, startRow = 2) {
+    if (!lines || lines.length <= startRow) return;
     let addedCount = 0;
     let skippedCount = 0;
-    for (let i = 2; i < lines.length; i++) {
+    for (let i = startRow; i < lines.length; i++) {
       const cols = parseCSVLine(lines[i]).map(c => c.replace(/^"|"$/g, '').trim());
       const rawDate = cols[1];
       const phone = (cols[2] || '').replace(/\D/g, '').slice(-10);
@@ -388,10 +388,10 @@ async function syncSalesData() {
 
       // STRICT LOCK: Each monthly Go Getters sheet only provides deals for its own month!
       // Never allow Master archive or older monthly sheets to inject or pollute Nov/Dec deals.
-      if (isoDate >= '2026-12-01' && label !== 'December Go Getters') {
+      if (isoDate >= '2026-12-01' && !label.startsWith('December Go Getters')) {
         continue;
       }
-      if (label === 'December Go Getters' && !isoDate.startsWith('2026-12')) {
+      if (label.startsWith('December Go Getters') && !isoDate.startsWith('2026-12')) {
         continue;
       }
       if (isoDate >= '2026-11-01' && isoDate < '2026-12-01' && label !== 'November Go Getters') {
@@ -411,9 +411,11 @@ async function syncSalesData() {
       addedCount++;
 
       const cleanPlan = plan || 'Annual Max';
-      const isRentalPlan = cleanPlan.toLowerCase().includes('rental');
+      const isRentalPlan = cleanPlan.toLowerCase().includes('rental') || label.toLowerCase().includes('rental');
       const cleanSource = isRentalPlan ? 'Rental' : (source || 'Organic');
-      const rawCustomer = (cols[5] && cols[5].toLowerCase() !== 'no' && cols[5].toLowerCase() !== 'yes') ? cols[5] : (cols[9] || '');
+      const c5 = (cols[5] && cols[5].toLowerCase() !== 'no' && cols[5].toLowerCase() !== 'yes') ? cols[5] : '';
+      const c9 = (cols[9] && cols[9].toLowerCase() !== 'no' && cols[9].toLowerCase() !== 'yes') ? cols[9] : '';
+      const rawCustomer = c5 || c9;
       const cleanCustomer = rawCustomer || (phone ? `Customer (${phone.slice(-4)})` : 'Customer');
 
       const dealRecord = {
@@ -480,7 +482,7 @@ async function syncSalesData() {
       day.sources[cleanSource].revenue += rev;
       day.sources[cleanSource].count += count;
     }
-    console.log(`📊 [${label}] Processed ${lines.length - 2} rows: ${addedCount} deals added, ${skippedCount} duplicates skipped.`);
+    console.log(`📊 [${label}] Processed ${lines.length - startRow} rows: ${addedCount} deals added, ${skippedCount} duplicates skipped.`);
   }
 
   // 0. Fetch December Go Getters sheet (Active live month)
@@ -499,6 +501,25 @@ async function syncSalesData() {
       }
     } catch (sheetDecErr) {
       console.warn('⚠️ Warning: Could not fetch December Go Getters sheet:', sheetDecErr.message);
+    }
+
+    // 0b. Fetch December Go Getters — Rental subsheet
+    try {
+      console.log(`📡 Fetching December Go Getters Rental subsheet (${SPREADSHEET_ID_DEC})...`);
+      let rentalDecCSV = await fetchURLWithRedirect(`https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID_DEC}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent('Rental')}`);
+      if (!rentalDecCSV || rentalDecCSV.length <= 50 || rentalDecCSV.includes('<!DOCTYPE html>')) {
+        rentalDecCSV = await fetchURLWithRedirect(`https://docs.google.com/spreadsheets/d/${SPREADSHEET_ID_DEC}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent('rental')}`);
+      }
+      if (rentalDecCSV && rentalDecCSV.length > 50 && !rentalDecCSV.includes('<!DOCTYPE html>')) {
+        const rentalDecLines = rentalDecCSV.split('\n').map(l => l.trim()).filter(Boolean);
+        const firstDataCols = rentalDecLines.length > 1 ? parseCSVLine(rentalDecLines[1]).map(c => c.replace(/^"|"$/g, '').trim()) : [];
+        const rentalStartRow = (firstDataCols[1] && firstDataCols[3] && firstDataCols[4]) ? 1 : 2;
+        processSheetRows(rentalDecLines, 'December Go Getters (Rental)', 12, rentalStartRow);
+      } else {
+        console.warn('⚠️ Warning: December Rental subsheet returned empty or unauthorized HTML page.');
+      }
+    } catch (rentalDecErr) {
+      console.warn('⚠️ Warning: Could not fetch December Go Getters Rental subsheet:', rentalDecErr.message);
     }
   }
 
