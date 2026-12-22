@@ -58179,9 +58179,9 @@
   },
   {
     "date": "2026-07-10",
-    "totalRevenue": 123036,
-    "salesCount": 12,
-    "transactions": 13,
+    "totalRevenue": 127036,
+    "salesCount": 13,
+    "transactions": 14,
     "highestSale": {
       "amount": 21000,
       "agent": "Kush Shah",
@@ -58198,6 +58198,10 @@
       },
       "Vikas Poonia": {
         "revenue": 10376,
+        "count": 1
+      },
+      "Amol Landge": {
+        "revenue": 4000,
         "count": 1
       },
       "Honey Talreja": {
@@ -58231,8 +58235,8 @@
         "count": 9
       },
       "Quarterly Max": {
-        "revenue": 4500,
-        "count": 1
+        "revenue": 8500,
+        "count": 2
       },
       "Quarterly Plus": {
         "revenue": 0,
@@ -58241,8 +58245,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 105000,
-        "count": 9
+        "revenue": 109000,
+        "count": 10
       },
       "Renewals": {
         "revenue": 14876,
@@ -58304,6 +58308,7 @@
       "Chhaya Patel",
       "Vivek Shah",
       "Vikas Poonia",
+      "Amol Landge",
       "Honey Talreja",
       "Kush Shah",
       "Jivesh Harde",
@@ -58661,9 +58666,9 @@
   },
   {
     "date": "2026-07-14",
-    "totalRevenue": 283393,
-    "salesCount": 28,
-    "transactions": 28,
+    "totalRevenue": 272393,
+    "salesCount": 27,
+    "transactions": 27,
     "highestSale": {
       "amount": 13573,
       "agent": "Self Serve",
@@ -58698,10 +58703,6 @@
         "revenue": 23216,
         "count": 2
       },
-      "Sneha Anand": {
-        "revenue": 11000,
-        "count": 1
-      },
       "Kausturi Roy Chowdhury": {
         "revenue": 31752,
         "count": 3
@@ -58721,8 +58722,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 274637,
-        "count": 26
+        "revenue": 263637,
+        "count": 25
       },
       "Quarterly Plus": {
         "revenue": 3000,
@@ -58735,8 +58736,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 167592,
-        "count": 16
+        "revenue": 156592,
+        "count": 15
       },
       "Renewals": {
         "revenue": 62256,
@@ -58816,7 +58817,6 @@
       "Yash Sharma",
       "Prerak Bhavsar",
       "Vivek Shah",
-      "Sneha Anand",
       "Kausturi Roy Chowdhury",
       "Shikha Singh",
       "Kush Shah",
@@ -60382,9 +60382,9 @@
   },
   {
     "date": "2026-07-25",
-    "totalRevenue": 269874,
-    "salesCount": 31.5,
-    "transactions": 32,
+    "totalRevenue": 280874,
+    "salesCount": 32.5,
+    "transactions": 33,
     "highestSale": {
       "amount": 17073,
       "agent": "Self Serve",
@@ -60438,12 +60438,16 @@
       "Shivani Gupta": {
         "revenue": 11000,
         "count": 1
+      },
+      "Honey Talreja": {
+        "revenue": 11000,
+        "count": 1
       }
     },
     "plans": {
       "Annual Max": {
-        "revenue": 229354,
-        "count": 21.5
+        "revenue": 240354,
+        "count": 22.5
       },
       "Quarterly Max": {
         "revenue": 26500,
@@ -60464,8 +60468,8 @@
         "count": 2
       },
       "Organic": {
-        "revenue": 156583,
-        "count": 18.5
+        "revenue": 167583,
+        "count": 19.5
       },
       "Events": {
         "revenue": 68504,
@@ -60499,7 +60503,8 @@
       "Kush Shah",
       "Jivesh Harde",
       "Vikas Poonia",
-      "Shivani Gupta"
+      "Shivani Gupta",
+      "Honey Talreja"
     ],
     "refundsLast7Days": {
       "total": 0,
@@ -85729,7 +85734,7 @@
     "date": "2026-12-10",
     "totalRevenue": 223211.72,
     "salesCount": 19,
-    "transactions": 19,
+    "transactions": 20,
     "highestSale": {
       "amount": 12573,
       "agent": "Honey Talreja",
@@ -85769,8 +85774,8 @@
         "count": 1
       },
       "Vikas Poonia": {
-        "revenue": 11000,
-        "count": 1
+        "revenue": 16500,
+        "count": 1.5
       },
       "Vivek Shah": {
         "revenue": 8325,
@@ -85781,8 +85786,8 @@
         "count": 1
       },
       "Shubham Rai": {
-        "revenue": 23000,
-        "count": 2
+        "revenue": 17500,
+        "count": 1.5
       },
       "Shivani Gupta": {
         "revenue": 23000,
@@ -86943,7 +86948,6 @@
       "Prerak Bhavsar",
       "Shivaram Nimmala",
       "Chhaya Patel",
-      "Preyashi Roy",
       "Jivesh Harde",
       "Vidhi Bhargava",
       "Gaurav Kala",
@@ -87089,10 +87093,10 @@
     },
     "userBreakdown": {
       "signups": 509,
-      "otpVerified": 408,
-      "serviceable": 316,
-      "serviceableWithPct": "316 (62.1%)",
-      "serviceablePct": "62.1%"
+      "otpVerified": 409,
+      "serviceable": 317,
+      "serviceableWithPct": "317 (62.3%)",
+      "serviceablePct": "62.3%"
     },
     "directSaleCSV": {
       "count": 8,
@@ -87268,9 +87272,9 @@
         "revenue": 14500,
         "count": 1.5
       },
-      "Neeru Yadav": {
-        "revenue": 28073,
-        "count": 2
+      "Tanveer Ahmed": {
+        "revenue": 12000,
+        "count": 1
       },
       "Amol Landge": {
         "revenue": 27500,
@@ -87278,6 +87282,10 @@
       },
       "Shubham Rai": {
         "revenue": 12000,
+        "count": 1
+      },
+      "Neeru Yadav": {
+        "revenue": 16073,
         "count": 1
       },
       "Apurva Joshi": {
@@ -87508,7 +87516,6 @@
       "Shivaram Nimmala",
       "Chhaya Patel",
       "Preyashi Roy",
-      "Vidhi Bhargava",
       "Gaurav Kala",
       "Vikas Poonia",
       "Rohit Jain",
@@ -87690,11 +87697,9 @@
       "Apurva Joshi",
       "Amol Landge",
       "Prerak Bhavsar",
-      "Shivaram Nimmala",
       "Chhaya Patel",
       "Preyashi Roy",
       "Jivesh Harde",
-      "Vidhi Bhargava",
       "Gaurav Kala",
       "Vikas Poonia",
       "Rohit Jain",
@@ -87881,7 +87886,6 @@
       "Chhaya Patel",
       "Preyashi Roy",
       "Jivesh Harde",
-      "Vidhi Bhargava",
       "Gaurav Kala",
       "Vikas Poonia",
       "Rohit Jain",
@@ -88217,7 +88221,6 @@
       "Chhaya Patel",
       "Preyashi Roy",
       "Jivesh Harde",
-      "Vidhi Bhargava",
       "Gaurav Kala",
       "Vikas Poonia",
       "Rohit Jain",
@@ -88385,9 +88388,9 @@
       "total": 354
     },
     "missedLeads": {
-      "Connected": 201,
-      "Interested": 114,
-      "Paise Dega": 16
+      "Connected": 213,
+      "Interested": 107,
+      "Paise Dega": 14
     },
     "refunds": {
       "count": 6,
@@ -88449,23 +88452,20 @@
       "Chhaya Patel",
       "Preyashi Roy",
       "Jivesh Harde",
-      "Vidhi Bhargava",
-      "Gaurav Kala",
       "Vikas Poonia",
       "Rohit Jain",
       "Shivendra Singh Tomar",
       "Tanveer Ahmed",
       "Vivek Shah",
-      "Kausturi Roy Chowdhury",
-      "Neeru Yadav"
+      "Kausturi Roy Chowdhury"
     ],
     "refundsLast7Days": {
       "total": 194654.41,
       "count": 15
     },
     "newUsers7d": 2945,
-    "newUsersYesterday": 551,
-    "activeSubs": 5496,
+    "newUsersYesterday": 279,
+    "activeSubs": 5505,
     "newSubs7d": 149,
     "teleCrmLeads": 322,
     "subsEnding5d": 75,
@@ -88473,24 +88473,24 @@
     "subsExpiringToday": 11,
     "planExpiringNoOrder": 0,
     "planExpNoOrder": 2435,
-    "activeSubNoOrder": 125,
+    "activeSubNoOrder": 126,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 54,
-      "Orders Placed": 54,
-      "Orders - CONFIRMED": 16,
-      "Orders Confirmed": 16,
-      "Orders - READY_TO_SHIP": 5,
-      "Orders Ready to Ship": 5,
-      "Orders - SHIPPED": 10,
-      "Orders Shipped": 10,
-      "Orders - Not Delivered": 86,
-      "Orders Not Delivered": 85
+      "Orders - PLACED": 40,
+      "Orders Placed": 40,
+      "Orders - CONFIRMED": 18,
+      "Orders Confirmed": 18,
+      "Orders - READY_TO_SHIP": 0,
+      "Orders Ready to Ship": 0,
+      "Orders - SHIPPED": 11,
+      "Orders Shipped": 11,
+      "Orders - Not Delivered": 70,
+      "Orders Not Delivered": 69
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 549,
-      "New Subscribers Orders that have been Delivered": 463,
-      "New Subscribers Orders yet to be Delivered": 86,
-      "New Subscribers Orders yet to be Delivered & Delayed": 11
+      "New Subscribers Orders that have been Delivered": 479,
+      "New Subscribers Orders yet to be Delivered": 70,
+      "New Subscribers Orders yet to be Delivered & Delayed": 7
     },
     "selfUpgrade": {
       "totalCount": 0,

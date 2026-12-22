@@ -162,247 +162,248 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 160,10/12/2026,7988866101,Shubham Rai,"12,000",No,Annual Max,1,Organic
 161,10/12/2026,9669007253,Shivani Gupta,"11,000",No,Annual Max,1,Organic
 162,10/12/2026,9618965976,Honey Talreja,"18,000",No,Ultra Annually,2,Organic
-163,10/12/2026,9619910002,Shubham Rai,"11,000",No,Annual Max,1,Renewals
-164,10/12/2026,9652636013,Kausturi Roy Chowdhury,"12,216",No,Annual Max,1,Organic
-165,10/12/2026,9958000814,Shivani Gupta,"12,000",No,Annual Max,1,Organic
-166,11/12/2026,9867819220,Jivesh Harde,"12,000",No,Annual Max,1,Organic
-167,11/12/2026,9000003233,Kausturi Roy Chowdhury,"11,825",No,Annual Max,1,Organic
-168,11/12/2026,9694080796,Neeru Yadav,"12,000",No,Annual Max,1,Organic
-169,11/12/2026,7749885252,Kausturi Roy Chowdhury,"19,573",No,Annual Max,2,Organic
-170,11/12/2026,9618626246,Vikas Poonia,"11,000",No,Annual Max,1,Renewals
-171,11/12/2026,9769752851,Shubham Rai,"12,000",No,Annual Max,1,Organic
-172,11/12/2026,9619300098,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
-173,11/12/2026,7798736866,Yuvraj Singh Dodiya,"5,500",Yes,Annual Max,0.5,Organic
-174,11/12/2026,7798736866,Vikas Poonia,"5,500",Yes,Annual Max,0.5,Organic
-175,11/12/2026,9819156916,Amol Landge,"5,000",Yes,Annual Max,0.5,Organic
-176,11/12/2026,9819156916,Honey Talreja,"5,000",Yes,Annual Max,0.5,Organic
-177,11/12/2026,8286486719,Kausturi Roy Chowdhury,"12,216",No,Annual Max,1,Organic
-178,11/12/2026,9819630110,Jivesh Harde,"12,000",No,Annual Max,1,Organic
-179,11/12/2026,7383861473,Shivani Gupta,"19,573",No,Annual Max,2,Organic
-180,11/12/2026,8369491369,Shubham Rai,"16,073",No,Annual Max,1,Organic
-181,12/12/2026,8553760540,Preyashi Roy,"9,000",No,Annual Plus,1,Organic
-182,12/12/2026,9811303832,Darshan KS,"6,000",No,Quarterly Max,0.5,Organic
-183,12/12/2026,8698971007,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
-184,12/12/2026,9743490103,Tanveer Ahmed,"6,500",No,Annual Mini,1,Organic
-185,12/12/2026,7698018400,Rohit Jain,"12,000",No,Annual Max,1,Organic
-186,12/12/2026,9558232492,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
-187,12/12/2026,9619959846,Vikas Poonia,"12,000",No,Annual Max,1,Events
-188,12/12/2026,8130980980,Vikas Poonia,"12,000",No,Annual Max,1,Events
-189,12/12/2026,9892252240,Amol Landge,"11,000",No,Annual Max,1,Events
-190,12/12/2026,9989894661,Honey Talreja,"19,573",No,Annual Max,2,Organic
-191,12/12/2026,9765982331,Amol Landge,"11,000",No,Annual Max,1,Events
-192,12/12/2026,9773488791,Prerak Bhavsar,"11,000",Yes,Annual Max,1,Events
-193,12/12/2026,8971218262,Vikas Poonia,"9,786",No,Annual Max,1,Renewals
-194,12/12/2026,9663784382,Prerak Bhavsar,"6,000",No,Quarterly Max,0.5,Organic
-195,12/12/2026,8971218262,Apurva Joshi,"9,786",Yes,Annual Max,1,
-196,12/12/2026,8884366955,Shubham Rai,"12,000",No,Annual Max,1,Events
-197,12/12/2026,9958756555,Shubham Rai,"11,000",No,Annual Max,1,Events
-198,12/12/2026,9873977204,Apurva Joshi,"9,786",Yes,Annual Max,1,Events
-199,12/12/2026,9873977204,Shubham Rai,"9,786",Yes,Annual Max,1,Events
-200,12/12/2026,9824613828,Honey Talreja,"12,000",No,Annual Max,1,Organic
-201,12/12/2026,7619619735,Vikas Poonia,"12,000",No,Annual Max,1,Events
-202,12/12/2026,9868424897,Shubham Rai,"12,000",No,Annual Max,1,Events
-203,12/12/2026,7032224244,Jivesh Harde,"11,000",Yes,Annual Max,1,Organic
-204,12/12/2026,9709951593,Amol Landge,"11,000",No,Annual Max,1,Events
-205,12/12/2026,8555006371,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
-206,12/12/2026,9630016152,Chhaya Patel,"6,000",No,Quarterly Max,0.5,Organic
-207,12/12/2026,8484041364,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
-208,12/12/2026,9757151285,Amol Landge,"11,000",No,Annual Max,1,Events
-209,12/12/2026,8779648338,Amol Landge,"11,000",No,Annual Max,1,Events
-210,12/12/2026,8758841452,Yuvraj Singh Dodiya,"19,573",No,Annual Max,2,Organic
-211,12/12/2026,9870926130,Shivani Gupta,"11,573",No,Annual Max,1,Organic
-212,12/12/2026,9724146662,Darshan KS,"12,000",No,Annual Max,1,Organic
-213,12/12/2026,9831326112,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
-214,12/12/2026,9673665367,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
-215,12/12/2026,9825127833,Gaurav Kala,"4,000",No,Quarterly Max,0.5,Organic
-216,12/12/2026,9266882897,Prerak Bhavsar,"11,000",No,Annual Max,1,Organic
-217,12/12/2026,9820233667,Vikas Poonia,"18,000",No,Annual Max,2,Renewals
-218,13/12/2026,9971284914,Shubham Rai,"9,000",No,Annual Plus,1,Events
-219,13/12/2026,8800813108,Vikas Poonia,"11,000",No,Annual Max,1,Events
-220,13/12/2026,8904012220,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
-221,13/12/2026,9428362693,Darshan KS,"6,000",No,Quarterly Max,0.5,Organic
-222,13/12/2026,9167277122,Amol Landge,"11,000",No,Annual Max,1,Events
-223,13/12/2026,7499125704,Kausturi Roy Chowdhury,"6,000",No,Quarterly Max,0.5,Organic
-224,13/12/2026,9619909308,Prerak Bhavsar,"11,000",No,Annual Max,1,Events
-225,13/12/2026,8758637576,Apurva Joshi,"12,000",No,Annual Max,1,Organic
-226,13/12/2026,9818966023,Amol Landge,"11,000",Yes,Annual Max,1,Events
-227,13/12/2026,9029535706,Amol Landge,"11,000",No,Annual Max,1,Events
-228,13/12/2026,9173994179,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
-229,13/12/2026,8884152999,Amol Landge,"27,500",No,Annual Max,2,B2B
-230,13/12/2026,8884152606,Amol Landge,"27,500",No,Annual Max,2,B2B
-231,13/12/2026,7838434398,Vikas Poonia,"11,000",No,Annual Max,1,Events
-232,13/12/2026,9870355886,Prerak Bhavsar,"11,000",Yes,Annual Max,1,Events
-233,13/12/2026,9176223144,Vikas Poonia,"11,000",No,Annual Max,1,Events
-234,13/12/2026,9736270847,Shubham Rai,"11,000",No,Annual Max,1,Events
-235,13/12/2026,9986984510,Kausturi Roy Chowdhury,"12,216",No,Annual Max,1,Organic
-236,13/12/2026,9860477866,Vivek Shah,"19,573",No,Annual Max,2,Organic
-237,13/12/2026,9711072170,Vikas Poonia,"11,000",No,Annual Max,1,Events
-238,13/12/2026,8983093312,Amol Landge,"11,000",No,Annual Max,1,Events
-239,13/12/2026,‪7878788177‬,Preyashi Roy,"12,000",No,Annual Max,1,Events
-240,13/12/2026,9742315935,Honey Talreja,"12,000",No,Annual Max,1,Organic
-241,13/12/2026,7069234456,Honey Talreja,"12,000",No,Annual Max,1,Organic
-242,13/12/2026,9619253277,Richal Christian,"12,000",No,Annual Max,1,Organic
-243,13/12/2026,9987041304,Richal Christian,"1,000",No,Annual Max,0.5,Organic
-244,13/12/2026,9137196493‬,Prerak Bhavsar,"11,000",No,Annual Max,1,Events
-245,13/12/2026,8287999240,Shubham Rai,"11,000",No,Annual Max,1,Events
-246,13/12/2026,9840553542,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
-247,13/12/2026,8447574907,Kausturi Roy Chowdhury,"10,376",No,Annual Max,1,Organic
-248,13/12/2026,9920607445,Prerak Bhavsar,"5,000",No,Quarterly Max,0.5,Events
-249,13/12/2026,7702275374,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
-250,13/12/2026,8160168656,Shivani Gupta,"12,000",No,Annual Max,1,Events
-251,13/12/2026,9867495922‬,Amol Landge,"11,000",No,Annual Max,1,Events
-252,13/12/2026,7666685544,Amol Landge,"11,000",No,Annual Max,1,Events
-253,13/12/2026,9833365170‬,Amol Landge,"11,000",No,Annual Max,1,Events
-254,13/12/2026,9911968618,Vivek Shah,"12,000",No,Annual Max,1,Organic
-255,13/12/2026,9920222243,Kausturi Roy Chowdhury,"11,000",No,Annual Max,1,Organic
-256,13/12/2026,9920139804,Shivendra Singh Tomar,"8,325",No,Annual Plus,1,Organic
-257,14/12/2026,9611616570,Rohit Jain,"12,000",No,Annual Max,1,Organic
-258,14/12/2026,9743172714,Prerak Bhavsar,"13,500",No,Annual Max,1,Organic
-259,14/12/2026,9818700167,Vivek Shah,"12,000",No,Annual Max,1,Organic
-260,14/12/2026,9167586125,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
-261,14/12/2026,9876095365,Vikas Poonia,"12,216",No,Annual Max,1,Renewals
-262,14/12/2026,9324725807,Honey Talreja,"19,573",No,Annual Max,2,Organic
-263,14/12/2026,9967435555,Amol Landge,"11,376",No,Annual Max,1,Renewals
-264,14/12/2026,9825060321,Prerak Bhavsar,"19,573",No,Annual Max,2,Renewals
-265,14/12/2026,7990182878,Honey Talreja,"12,000",No,Annual Max,1,Organic
-266,14/12/2026,9833366988,Amol Landge,"11,376",No,Annual Max,1,Organic
-267,14/12/2026,9158143124,Rohit Jain,"12,000",No,Annual Max,1,Organic
-268,15/12/2026,9820888395,Tanveer Ahmed,"18,000",No,Ultra Annually,2,Organic
-269,15/12/2026,9320903432,Honey Talreja,"12,000",No,Annual Max,1,Organic
-270,15/12/2026,8238060721,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
-271,15/12/2026,8511555505,Tanveer Ahmed,"19,600",No,Annual Max,2,Organic
-272,15/12/2026,9987041304,Richal Christian,"12,000",Yes,Annual Max,0.5,Organic
-273,15/12/2026,9711785965,Shivaram Nimmala,"5,000",No,Quarterly Max,0.5,Organic
-274,15/12/2026,8347177133,Chhaya Patel,"6,165",No,Annual Max,0.5,Organic
-275,15/12/2026,8347177133,Shivendra Singh Tomar,"6,165",No,Annual Max,0.5,Organic
-276,15/12/2026,9939823849,Honey Talreja,"12,000",No,Annual Max,1,Organic
-277,15/12/2026,8200131592,Jivesh Harde,"12,000",No,Annual Max,1,Organic
-278,15/12/2026,9962087170,Darshan KS,"11,000",No,Annual Max,1,Organic
-279,15/12/2026,766500607,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
-280,15/12/2026,7383428881,Shubham Rai,"11,000",No,Annual Max,1,Organic
-281,15/12/2026,9587101069,Apurva Joshi,"12,000",No,Annual Max,1,Organic
-282,15/12/2026,9619165651,Darshan KS,"2,000",No,Annual Max,0.5,Organic
-283,15/12/2026,8898179479,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
-284,15/12/2026,9762211781,Honey Talreja,"12,000",No,Annual Max,1,Organic
-285,16/12/2026,9096382822,Jivesh Harde,"13,700",No,Annual Max,1,Organic
-286,16/12/2026,9130182296,Vikas Poonia,"11,000",No,Annual Max,1,Organic
-287,16/12/2026,7506304704,Vikas Poonia,"10,764",No,Annual Max,1,Renewals
-288,16/12/2026,9502236746,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
-289,16/12/2026,7725818602,Neeru Yadav,"12,000",No,Annual Max,1,Organic
-290,16/12/2026,8871466997,Amol Landge,"12,000",No,Annual Max,1,Organic
-291,16/12/2026,8866027724,Shubham Rai,"12,000",No,Annual Max,1,Organic
-292,16/12/2026,9975264000,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
-293,16/12/2026,9998384508,Neeru Yadav,"16,073",No,Annual Max,1,Organic
-294,16/12/2026,9004743957,Apurva Joshi,"12,000",No,Annual Max,1,Organic
-295,16/12/2026,9108004214,Chhaya Patel,"12,215",No,Annual Max,1,Organic
-296,16/12/2026,7984904457,Richal Christian,"1,000",No,Quarterly Max,0.5,Organic
-297,16/12/2026,8904479150,Preyashi Roy,"11,000",No,Annual Max,1,Organic
-298,16/12/2026,8077351142,Amol Landge,"10,000",No,Annual Max,1,Renewals
-299,16/12/2026,8087222872,Amol Landge,"5,500",No,Annual Max,0.5,Renewals
-300,16/12/2026,8087222872,Honey Talreja,"5,500",No,Annual Max,0.5,Renewals
-301,16/12/2026,7747990612,Chhaya Patel,"12,215",No,Annual Max,1,Organic
-302,17/12/2026,9990811388,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
-303,17/12/2026,9560650478,Honey Talreja,"12,000",No,Annual Max,1,Organic
-304,17/12/2026,6353051911,Rohit Jain,"9,000",No,Annual Plus,1,Organic
-305,17/12/2026,9653621229,Honey Talreja,"12,000",No,Annual Max,1,Organic
-306,17/12/2026,9021613303,Amol Landge,"12,000",No,Annual Max,1,Organic
-307,17/12/2026,7021623476,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
-308,17/12/2026,9173975763,Jivesh Harde,"6,000",No,Quarterly Max,0.5,Organic
-309,17/12/2026,8866390527,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
-310,17/12/2026,7817936120,Yuvraj Singh Dodiya,"19,576",No,Annual Max,2,Organic
-311,17/12/2026,9167431273,Shubham Rai,"12,000",No,Annual Max,1,Organic
-312,17/12/2026,9427645735,Shubham Rai,"9,000",No,Annual Plus,1,Organic
-313,17/12/2026,7045040431,Apurva Joshi,"12,000",No,Annual Max,1,Organic
-314,17/12/2026,9958110813,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
-315,17/12/2026,9974691797,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
-316,18/12/2026,9898990166,Shivani Gupta,"19,573",No,Annual Max,2,Organic
-317,18/12/2026,9702295822,Honey Talreja,"12,000",No,Annual Max,1,Organic
-318,18/12/2026,9860252627,Shivani Gupta,"12,573",No,Annual Max,1,Organic
-319,18/12/2026,9727288282,Preyashi Roy,"12,000",No,Annual Max,1,Organic
-320,18/12/2026,7008973199,Vikas Poonia,"5,000",No,Quarterly Max,0.5,Renewals
-321,18/12/2026,9724858689,Prerak Bhavsar,"2,000",No,Annual Max,0.5,Organic
-322,18/12/2026,8527613186,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
-323,18/12/2026,7382537975,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
-324,18/12/2026,9712170017,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
-325,18/12/2026,9920224652,Apurva Joshi,"12,000",No,Annual Max,1,Organic
-326,18/12/2026,9404520649,Neeru Yadav,"11,000",No,Annual Max,1,Organic
-327,18/12/2026,9930915787,Neeru Yadav,"12,000",No,Annual Max,1,Organic
-328,18/12/2026,8142620229,Honey Talreja,"2,000",No,Annual Max,0.5,Organic
-329,18/12/2026,8866117114,Honey Talreja,"19,573",No,Annual Max,2,Organic
-330,18/12/2026,9892180805,Vikas Poonia,"4,500",No,Quarterly Max,0.5,Renewals
-331,18/12/2026,9765982331,Amol Landge,"11,000",No,Annual Max,1,Renewals
-332,19/12/2026,7621861626,Chhaya Patel,"12,000",No,Annual Max,1,Organic
-333,19/12/2026,9979879060,Honey Talreja,"12,000",No,Annual Max,1,Organic
-334,19/12/2026,7509294028,Kausturi Roy Chowdhury,"2,175",No,Annual Max,0.5,Organic
-335,19/12/2026,9975094444,Honey Talreja,"12,000",No,Annual Max,1,Organic
-336,19/12/2026,8130288195,Apurva Joshi,"11,000",No,Annual Max,1,Organic
-337,19/12/2026,8971556528,Darshan KS,"12,000",No,Annual Max,1,Organic
-338,19/12/2026,9920396340,Shivani Gupta,"12,000",No,Annual Max,1,Organic
-339,19/12/2026,8105722666,Honey Talreja,"19,573",No,Annual Max,2,Organic
-340,19/12/2026,9699474627,Neeru Yadav,"12,000",No,Annual Max,1,Organic
-341,19/12/2026,9742502288,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
-342,19/12/2026,8889522204,Preyashi Roy,"2,000",No,Annual Max,1,Organic
-343,19/12/2026,9021464400,Tanveer Ahmed,"19,573",No,Annual Max,2,Organic
-344,19/12/2026,9722575774,Yuvraj Singh Dodiya,500,No,Ultra Annually,0.5,Organic
-345,19/12/2026,9971791490,Honey Talreja,"17,573",Yes,Annual Max,1,Organic
-346,19/12/2026,9665063745,Amol Landge,"11,000",Yes,Annual Max,1,Events
-347,19/12/2026,7827852487,Darshan KS,"6,000",No,Quarterly Max,0.5,Organic
-348,19/12/2026,8237115874,Amol Landge,"11,000",No,Annual Max,1,Events
-349,19/12/2026,9579104688,Amol Landge,"11,000",No,Annual Max,1,Events
-350,19/12/2026,9980452798,Gaurav Kala,"12,000",No,Annual Max,1,Organic
-351,19/12/2026,9670833335,Amol Landge,"11,000",No,Annual Max,1,Organic
-352,19/12/2026,8390840200,Gaurav Kala,"5,000",No,Quarterly Max,1,Organic
-353,19/12/2026,8140616506,Prerak Bhavsar,"12,000",No,Annual Max,1,Events
-354,20/12/2026,8197654455,Vivek Shah,"11,000",No,Annual Max,1,Organic
-355,20/12/2026,9820299646,Honey Talreja,"11,000",No,Annual Max,1,Organic
-356,20/12/2026,9953982600,Neeru Yadav,"11,000",No,Annual Max,1,Organic
-357,20/12/2026,8866250964,Kausturi Roy Chowdhury,"11,000",No,Annual Max,1,Organic
-358,20/12/2026,8160603739,Tanveer Ahmed,"19,600",No,Annual Max,2,Organic
-359,20/12/2026,9321064645,Vivek Shah,"12,216",No,Annual Max,1,Organic
-360,20/12/2026,8459698358,Shivani Gupta,"12,216",No,Annual Max,1,Organic
-361,20/12/2026,9820501412,Honey Talreja,"2,000",No,Annual Max,0.5,Organic
-362,20/12/2026,9099174759,Apurva Joshi,"12,000",No,Annual Max,1,Organic
-363,20/12/2026,9818589023,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
-364,20/12/2026,9167755037,Neeru Yadav,"11,000",No,Annual Max,1,Organic
-365,20/12/2026,7028153030,Amol Landge,"11,000",No,Annual Max,1,Events
-366,20/12/2026,7506112256,Amol Landge,"10,376",No,Annual Max,1,Events
-367,20/12/2026,7775953509,Amol Landge,"11,000",No,Annual Max,1,Events
-368,20/12/2026,8828498669,Amol Landge,"11,000",No,Annual Max,1,Events
-369,20/12/2026,8669204663,Amol Landge,"11,000",No,Annual Max,1,Events
-370,20/12/2026,8484898541,Amol Landge,"11,000",No,Annual Max,1,Events
-371,20/12/2026,8839870780,Vikas Poonia,"1,000",No,Annual Max,0.5,Events
-372,20/12/2026,7975075801,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
-373,20/12/2026,7817805757,Prerak Bhavsar,"12,000",No,Annual Max,1,Events
-374,20/12/2026,9016111161,Gaurav Kala,"17,000",No,Ultra Annually,1,Organic
-375,20/12/2026,77440007457,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Events
-376,20/12/2026,919426001475,Apurva Joshi,"12,000",No,Annual Max,1,Events
-377,20/12/2026,9979860697,Prerak Bhavsar,"12,000",No,Annual Max,1,Events
-378,20/12/2026,8055488550,Shubham Rai,"11,000",No,Annual Max,1,Events
-379,20/12/2026,9828281135,Shubham Rai,"11,000",No,Annual Max,1,Events
-380,20/12/2026,7020987891,Shubham Rai,"11,000",No,Annual Max,1,Events
-381,20/12/2026,9820719619,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Events
-382,20/12/2026,7977339746,Apurva Joshi,"12,000",No,Annual Max,1,Events
-383,20/12/2026,9833140561,Prerak Bhavsar,"11,000",No,Annual Max,1,Events
-384,20/12/2026,7208745675,Shivani Gupta,"6,000",Yes,Annual Max,1,Upgrade
-385,20/12/2026,7567956335,Prerak Bhavsar,"6,000",Yes,Annual Max,0.5,Organic
-386,20/12/2026,8639943697,Honey Talreja,"5,000",No,Annual Max,1,Upgrade
-387,20/12/2026,7802831855,Chhaya Patel,"8,325",No,Annual Plus,1,Organic
-388,20/12/2026,8233408006,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Events
-389,20/12/2026,8980301112,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
-390,20/12/2026,9722575774,Yuvraj Singh Dodiya,"18,500",Yes,Annual Max,1.5,Organic
-391,21/12/2026,9100009185,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
-392,21/12/2026,8839870780,Vikas Poonia,"10,000",Yes,Annual Max,0.5,Organic
-393,21/12/2026,9677053691,Honey Talreja,"2,000",No,Annual Max,0.5,Organic
-394,21/12/2026,9724858689,Prerak Bhavsar,"11,000",Yes,Annual Max,0.5,Organic
-395,21/12/2026,7567956335,Prerak Bhavsar,"6,000",Yes,Annual Max,0.5,Organic
-396,21/12/2026,9099518151,Kausturi Roy Chowdhury,"2,000",No,Annual Max,0.5,Organic
-397,21/12/2026,8879132130,Prerak Bhavsar,"5,750",Yes,Annual Max,0.5,Organic
-398,21/12/2026,8469612500,Prerak Bhavsar,"5,500",Yes,Annual Max,0.5,Organic
-399,21/12/2026,8469612500,Vikas Poonia,"5,500",Yes,Annual Max,0.5,Organic
-400,21/12/2026,8879132130,Shruti Gandhi,"5,750",Yes,Annual Max,0.5,Organic
-401,21/12/2026,9890771168,Vivek Shah,"12,000",No,Annual Max,1,Organic
-402,21/12/2026,9167374158,Tanveer Ahmed,"5,000",No,Annual Max,0.5,Organic
-403,21/12/2026,7415215842,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
-404,21/12/2026,8828498669,Amol Landge,"11,000",Yes,Annual Max,1,Renewals
-405,21/12/2026,8087003038,Shivani Gupta,"12,216",No,Annual Max,1,Organic
-406,21/12/2026,9886419711,Jivesh Harde,"11,000",No,Annual Max,1,Organic
+163,10/12/2026,9619910002,Shubham Rai,"5,500",Yes,Annual Max,0.5,Renewals
+164,10/12/2026,9619910002,Vikas Poonia,"5,500",Yes,Annual Max,0.5,Renewals
+165,10/12/2026,9652636013,Kausturi Roy Chowdhury,"12,216",No,Annual Max,1,Organic
+166,10/12/2026,9958000814,Shivani Gupta,"12,000",No,Annual Max,1,Organic
+167,11/12/2026,9867819220,Jivesh Harde,"12,000",No,Annual Max,1,Organic
+168,11/12/2026,9000003233,Kausturi Roy Chowdhury,"11,825",No,Annual Max,1,Organic
+169,11/12/2026,9694080796,Neeru Yadav,"12,000",No,Annual Max,1,Organic
+170,11/12/2026,7749885252,Kausturi Roy Chowdhury,"19,573",No,Annual Max,2,Organic
+171,11/12/2026,9618626246,Vikas Poonia,"11,000",No,Annual Max,1,Renewals
+172,11/12/2026,9769752851,Shubham Rai,"12,000",No,Annual Max,1,Organic
+173,11/12/2026,9619300098,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
+174,11/12/2026,7798736866,Yuvraj Singh Dodiya,"5,500",Yes,Annual Max,0.5,Organic
+175,11/12/2026,7798736866,Vikas Poonia,"5,500",Yes,Annual Max,0.5,Organic
+176,11/12/2026,9819156916,Amol Landge,"5,000",Yes,Annual Max,0.5,Organic
+177,11/12/2026,9819156916,Honey Talreja,"5,000",Yes,Annual Max,0.5,Organic
+178,11/12/2026,8286486719,Kausturi Roy Chowdhury,"12,216",No,Annual Max,1,Organic
+179,11/12/2026,9819630110,Jivesh Harde,"12,000",No,Annual Max,1,Organic
+180,11/12/2026,7383861473,Shivani Gupta,"19,573",No,Annual Max,2,Organic
+181,11/12/2026,8369491369,Shubham Rai,"16,073",No,Annual Max,1,Organic
+182,12/12/2026,8553760540,Preyashi Roy,"9,000",No,Annual Plus,1,Organic
+183,12/12/2026,9811303832,Darshan KS,"6,000",No,Quarterly Max,0.5,Organic
+184,12/12/2026,8698971007,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
+185,12/12/2026,9743490103,Tanveer Ahmed,"6,500",No,Annual Mini,1,Organic
+186,12/12/2026,7698018400,Rohit Jain,"12,000",No,Annual Max,1,Organic
+187,12/12/2026,9558232492,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
+188,12/12/2026,9619959846,Vikas Poonia,"12,000",No,Annual Max,1,Events
+189,12/12/2026,8130980980,Vikas Poonia,"12,000",No,Annual Max,1,Events
+190,12/12/2026,9892252240,Amol Landge,"11,000",No,Annual Max,1,Events
+191,12/12/2026,9989894661,Honey Talreja,"19,573",No,Annual Max,2,Organic
+192,12/12/2026,9765982331,Amol Landge,"11,000",No,Annual Max,1,Events
+193,12/12/2026,9773488791,Prerak Bhavsar,"11,000",Yes,Annual Max,1,Events
+194,12/12/2026,8971218262,Vikas Poonia,"9,786",No,Annual Max,1,Renewals
+195,12/12/2026,9663784382,Prerak Bhavsar,"6,000",No,Quarterly Max,0.5,Organic
+196,12/12/2026,8971218262,Apurva Joshi,"9,786",Yes,Annual Max,1,
+197,12/12/2026,8884366955,Shubham Rai,"12,000",No,Annual Max,1,Events
+198,12/12/2026,9958756555,Shubham Rai,"11,000",No,Annual Max,1,Events
+199,12/12/2026,9873977204,Apurva Joshi,"9,786",Yes,Annual Max,1,Events
+200,12/12/2026,9873977204,Shubham Rai,"9,786",Yes,Annual Max,1,Events
+201,12/12/2026,9824613828,Honey Talreja,"12,000",No,Annual Max,1,Organic
+202,12/12/2026,7619619735,Vikas Poonia,"12,000",No,Annual Max,1,Events
+203,12/12/2026,9868424897,Shubham Rai,"12,000",No,Annual Max,1,Events
+204,12/12/2026,7032224244,Jivesh Harde,"11,000",Yes,Annual Max,1,Organic
+205,12/12/2026,9709951593,Amol Landge,"11,000",No,Annual Max,1,Events
+206,12/12/2026,8555006371,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
+207,12/12/2026,9630016152,Chhaya Patel,"6,000",No,Quarterly Max,0.5,Organic
+208,12/12/2026,8484041364,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
+209,12/12/2026,9757151285,Amol Landge,"11,000",No,Annual Max,1,Events
+210,12/12/2026,8779648338,Amol Landge,"11,000",No,Annual Max,1,Events
+211,12/12/2026,8758841452,Yuvraj Singh Dodiya,"19,573",No,Annual Max,2,Organic
+212,12/12/2026,9870926130,Shivani Gupta,"11,573",No,Annual Max,1,Organic
+213,12/12/2026,9724146662,Darshan KS,"12,000",No,Annual Max,1,Organic
+214,12/12/2026,9831326112,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
+215,12/12/2026,9673665367,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
+216,12/12/2026,9825127833,Gaurav Kala,"4,000",No,Quarterly Max,0.5,Organic
+217,12/12/2026,9266882897,Prerak Bhavsar,"11,000",No,Annual Max,1,Organic
+218,12/12/2026,9820233667,Vikas Poonia,"18,000",No,Annual Max,2,Renewals
+219,13/12/2026,9971284914,Shubham Rai,"9,000",No,Annual Plus,1,Events
+220,13/12/2026,8800813108,Vikas Poonia,"11,000",No,Annual Max,1,Events
+221,13/12/2026,8904012220,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
+222,13/12/2026,9428362693,Darshan KS,"6,000",No,Quarterly Max,0.5,Organic
+223,13/12/2026,9167277122,Amol Landge,"11,000",No,Annual Max,1,Events
+224,13/12/2026,7499125704,Kausturi Roy Chowdhury,"6,000",No,Quarterly Max,0.5,Organic
+225,13/12/2026,9619909308,Prerak Bhavsar,"11,000",No,Annual Max,1,Events
+226,13/12/2026,8758637576,Apurva Joshi,"12,000",No,Annual Max,1,Organic
+227,13/12/2026,9818966023,Amol Landge,"11,000",Yes,Annual Max,1,Events
+228,13/12/2026,9029535706,Amol Landge,"11,000",No,Annual Max,1,Events
+229,13/12/2026,9173994179,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
+230,13/12/2026,8884152999,Amol Landge,"27,500",No,Annual Max,2,B2B
+231,13/12/2026,8884152606,Amol Landge,"27,500",No,Annual Max,2,B2B
+232,13/12/2026,7838434398,Vikas Poonia,"11,000",No,Annual Max,1,Events
+233,13/12/2026,9870355886,Prerak Bhavsar,"11,000",Yes,Annual Max,1,Events
+234,13/12/2026,9176223144,Vikas Poonia,"11,000",No,Annual Max,1,Events
+235,13/12/2026,9736270847,Shubham Rai,"11,000",No,Annual Max,1,Events
+236,13/12/2026,9986984510,Kausturi Roy Chowdhury,"12,216",No,Annual Max,1,Organic
+237,13/12/2026,9860477866,Vivek Shah,"19,573",No,Annual Max,2,Organic
+238,13/12/2026,9711072170,Vikas Poonia,"11,000",No,Annual Max,1,Events
+239,13/12/2026,8983093312,Amol Landge,"11,000",No,Annual Max,1,Events
+240,13/12/2026,‪7878788177‬,Preyashi Roy,"12,000",No,Annual Max,1,Events
+241,13/12/2026,9742315935,Honey Talreja,"12,000",No,Annual Max,1,Organic
+242,13/12/2026,7069234456,Honey Talreja,"12,000",No,Annual Max,1,Organic
+243,13/12/2026,9619253277,Richal Christian,"12,000",No,Annual Max,1,Organic
+244,13/12/2026,9987041304,Richal Christian,"1,000",No,Annual Max,0.5,Organic
+245,13/12/2026,9137196493‬,Prerak Bhavsar,"11,000",No,Annual Max,1,Events
+246,13/12/2026,8287999240,Shubham Rai,"11,000",No,Annual Max,1,Events
+247,13/12/2026,9840553542,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
+248,13/12/2026,8447574907,Kausturi Roy Chowdhury,"10,376",No,Annual Max,1,Organic
+249,13/12/2026,9920607445,Prerak Bhavsar,"5,000",No,Quarterly Max,0.5,Events
+250,13/12/2026,7702275374,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
+251,13/12/2026,8160168656,Shivani Gupta,"12,000",No,Annual Max,1,Events
+252,13/12/2026,9867495922‬,Amol Landge,"11,000",No,Annual Max,1,Events
+253,13/12/2026,7666685544,Amol Landge,"11,000",No,Annual Max,1,Events
+254,13/12/2026,9833365170‬,Amol Landge,"11,000",No,Annual Max,1,Events
+255,13/12/2026,9911968618,Vivek Shah,"12,000",No,Annual Max,1,Organic
+256,13/12/2026,9920222243,Kausturi Roy Chowdhury,"11,000",No,Annual Max,1,Organic
+257,13/12/2026,9920139804,Shivendra Singh Tomar,"8,325",No,Annual Plus,1,Organic
+258,14/12/2026,9611616570,Rohit Jain,"12,000",No,Annual Max,1,Organic
+259,14/12/2026,9743172714,Prerak Bhavsar,"13,500",No,Annual Max,1,Organic
+260,14/12/2026,9818700167,Vivek Shah,"12,000",No,Annual Max,1,Organic
+261,14/12/2026,9167586125,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
+262,14/12/2026,9876095365,Vikas Poonia,"12,216",No,Annual Max,1,Renewals
+263,14/12/2026,9324725807,Honey Talreja,"19,573",No,Annual Max,2,Organic
+264,14/12/2026,9967435555,Amol Landge,"11,376",No,Annual Max,1,Renewals
+265,14/12/2026,9825060321,Prerak Bhavsar,"19,573",No,Annual Max,2,Renewals
+266,14/12/2026,7990182878,Honey Talreja,"12,000",No,Annual Max,1,Organic
+267,14/12/2026,9833366988,Amol Landge,"11,376",No,Annual Max,1,Organic
+268,14/12/2026,9158143124,Rohit Jain,"12,000",No,Annual Max,1,Organic
+269,15/12/2026,9820888395,Tanveer Ahmed,"18,000",No,Ultra Annually,2,Organic
+270,15/12/2026,9320903432,Honey Talreja,"12,000",No,Annual Max,1,Organic
+271,15/12/2026,8238060721,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
+272,15/12/2026,8511555505,Tanveer Ahmed,"19,600",No,Annual Max,2,Organic
+273,15/12/2026,9987041304,Richal Christian,"12,000",Yes,Annual Max,0.5,Organic
+274,15/12/2026,9711785965,Shivaram Nimmala,"5,000",No,Quarterly Max,0.5,Organic
+275,15/12/2026,8347177133,Chhaya Patel,"6,165",No,Annual Max,0.5,Organic
+276,15/12/2026,8347177133,Shivendra Singh Tomar,"6,165",No,Annual Max,0.5,Organic
+277,15/12/2026,9939823849,Honey Talreja,"12,000",No,Annual Max,1,Organic
+278,15/12/2026,8200131592,Jivesh Harde,"12,000",No,Annual Max,1,Organic
+279,15/12/2026,9962087170,Darshan KS,"11,000",No,Annual Max,1,Organic
+280,15/12/2026,766500607,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
+281,15/12/2026,7383428881,Shubham Rai,"11,000",No,Annual Max,1,Organic
+282,15/12/2026,9587101069,Apurva Joshi,"12,000",No,Annual Max,1,Organic
+283,15/12/2026,9619165651,Darshan KS,"2,000",No,Annual Max,0.5,Organic
+284,15/12/2026,8898179479,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
+285,15/12/2026,9762211781,Honey Talreja,"12,000",No,Annual Max,1,Organic
+286,16/12/2026,9096382822,Jivesh Harde,"13,700",No,Annual Max,1,Organic
+287,16/12/2026,9130182296,Vikas Poonia,"11,000",No,Annual Max,1,Organic
+288,16/12/2026,7506304704,Vikas Poonia,"10,764",No,Annual Max,1,Renewals
+289,16/12/2026,9502236746,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
+290,16/12/2026,7725818602,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
+291,16/12/2026,8871466997,Amol Landge,"12,000",No,Annual Max,1,Organic
+292,16/12/2026,8866027724,Shubham Rai,"12,000",No,Annual Max,1,Organic
+293,16/12/2026,9975264000,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
+294,16/12/2026,9998384508,Neeru Yadav,"16,073",No,Annual Max,1,Organic
+295,16/12/2026,9004743957,Apurva Joshi,"12,000",No,Annual Max,1,Organic
+296,16/12/2026,9108004214,Chhaya Patel,"12,215",No,Annual Max,1,Organic
+297,16/12/2026,7984904457,Richal Christian,"1,000",No,Quarterly Max,0.5,Organic
+298,16/12/2026,8904479150,Preyashi Roy,"11,000",No,Annual Max,1,Organic
+299,16/12/2026,8077351142,Amol Landge,"10,000",No,Annual Max,1,Renewals
+300,16/12/2026,8087222872,Amol Landge,"5,500",No,Annual Max,0.5,Renewals
+301,16/12/2026,8087222872,Honey Talreja,"5,500",No,Annual Max,0.5,Renewals
+302,16/12/2026,7747990612,Chhaya Patel,"12,215",No,Annual Max,1,Organic
+303,17/12/2026,9990811388,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
+304,17/12/2026,9560650478,Honey Talreja,"12,000",No,Annual Max,1,Organic
+305,17/12/2026,6353051911,Rohit Jain,"9,000",No,Annual Plus,1,Organic
+306,17/12/2026,9653621229,Honey Talreja,"12,000",No,Annual Max,1,Organic
+307,17/12/2026,9021613303,Amol Landge,"12,000",No,Annual Max,1,Organic
+308,17/12/2026,7021623476,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
+309,17/12/2026,9173975763,Jivesh Harde,"6,000",No,Quarterly Max,0.5,Organic
+310,17/12/2026,8866390527,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
+311,17/12/2026,7817936120,Yuvraj Singh Dodiya,"19,576",No,Annual Max,2,Organic
+312,17/12/2026,9167431273,Shubham Rai,"12,000",No,Annual Max,1,Organic
+313,17/12/2026,9427645735,Shubham Rai,"9,000",No,Annual Plus,1,Organic
+314,17/12/2026,7045040431,Apurva Joshi,"12,000",No,Annual Max,1,Organic
+315,17/12/2026,9958110813,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
+316,17/12/2026,9974691797,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
+317,18/12/2026,9898990166,Shivani Gupta,"19,573",No,Annual Max,2,Organic
+318,18/12/2026,9702295822,Honey Talreja,"12,000",No,Annual Max,1,Organic
+319,18/12/2026,9860252627,Shivani Gupta,"12,573",No,Annual Max,1,Organic
+320,18/12/2026,9727288282,Preyashi Roy,"12,000",No,Annual Max,1,Organic
+321,18/12/2026,7008973199,Vikas Poonia,"5,000",No,Quarterly Max,0.5,Renewals
+322,18/12/2026,9724858689,Prerak Bhavsar,"2,000",No,Annual Max,0.5,Organic
+323,18/12/2026,8527613186,Prerak Bhavsar,"12,000",No,Annual Max,1,Organic
+324,18/12/2026,7382537975,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
+325,18/12/2026,9712170017,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
+326,18/12/2026,9920224652,Apurva Joshi,"12,000",No,Annual Max,1,Organic
+327,18/12/2026,9404520649,Neeru Yadav,"11,000",No,Annual Max,1,Organic
+328,18/12/2026,9930915787,Neeru Yadav,"12,000",No,Annual Max,1,Organic
+329,18/12/2026,8142620229,Honey Talreja,"2,000",No,Annual Max,0.5,Organic
+330,18/12/2026,8866117114,Honey Talreja,"19,573",No,Annual Max,2,Organic
+331,18/12/2026,9892180805,Vikas Poonia,"4,500",No,Quarterly Max,0.5,Renewals
+332,18/12/2026,9765982331,Amol Landge,"11,000",No,Annual Max,1,Renewals
+333,19/12/2026,7621861626,Chhaya Patel,"12,000",No,Annual Max,1,Organic
+334,19/12/2026,9979879060,Honey Talreja,"12,000",No,Annual Max,1,Organic
+335,19/12/2026,7509294028,Kausturi Roy Chowdhury,"2,175",No,Annual Max,0.5,Organic
+336,19/12/2026,9975094444,Honey Talreja,"12,000",No,Annual Max,1,Organic
+337,19/12/2026,8130288195,Apurva Joshi,"11,000",No,Annual Max,1,Organic
+338,19/12/2026,8971556528,Darshan KS,"12,000",No,Annual Max,1,Organic
+339,19/12/2026,9920396340,Shivani Gupta,"12,000",No,Annual Max,1,Organic
+340,19/12/2026,8105722666,Honey Talreja,"19,573",No,Annual Max,2,Organic
+341,19/12/2026,9699474627,Neeru Yadav,"12,000",No,Annual Max,1,Organic
+342,19/12/2026,9742502288,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
+343,19/12/2026,8889522204,Preyashi Roy,"2,000",No,Annual Max,1,Organic
+344,19/12/2026,9021464400,Tanveer Ahmed,"19,573",No,Annual Max,2,Organic
+345,19/12/2026,9722575774,Yuvraj Singh Dodiya,500,No,Ultra Annually,0.5,Organic
+346,19/12/2026,9971791490,Honey Talreja,"17,573",Yes,Annual Max,1,Organic
+347,19/12/2026,9665063745,Amol Landge,"11,000",Yes,Annual Max,1,Events
+348,19/12/2026,7827852487,Darshan KS,"6,000",No,Quarterly Max,0.5,Organic
+349,19/12/2026,8237115874,Amol Landge,"11,000",No,Annual Max,1,Events
+350,19/12/2026,9579104688,Amol Landge,"11,000",No,Annual Max,1,Events
+351,19/12/2026,9980452798,Gaurav Kala,"12,000",No,Annual Max,1,Organic
+352,19/12/2026,9670833335,Amol Landge,"11,000",No,Annual Max,1,Organic
+353,19/12/2026,8390840200,Gaurav Kala,"5,000",No,Quarterly Max,1,Organic
+354,19/12/2026,8140616506,Prerak Bhavsar,"12,000",No,Annual Max,1,Events
+355,20/12/2026,8197654455,Vivek Shah,"11,000",No,Annual Max,1,Organic
+356,20/12/2026,9820299646,Honey Talreja,"11,000",No,Annual Max,1,Organic
+357,20/12/2026,9953982600,Neeru Yadav,"11,000",No,Annual Max,1,Organic
+358,20/12/2026,8866250964,Kausturi Roy Chowdhury,"11,000",No,Annual Max,1,Organic
+359,20/12/2026,8160603739,Tanveer Ahmed,"19,600",No,Annual Max,2,Organic
+360,20/12/2026,9321064645,Vivek Shah,"12,216",No,Annual Max,1,Organic
+361,20/12/2026,8459698358,Shivani Gupta,"12,216",No,Annual Max,1,Organic
+362,20/12/2026,9820501412,Honey Talreja,"2,000",No,Annual Max,0.5,Organic
+363,20/12/2026,9099174759,Apurva Joshi,"12,000",No,Annual Max,1,Organic
+364,20/12/2026,9818589023,Tanveer Ahmed,"11,000",No,Annual Max,1,Organic
+365,20/12/2026,9167755037,Neeru Yadav,"11,000",No,Annual Max,1,Organic
+366,20/12/2026,7028153030,Amol Landge,"11,000",No,Annual Max,1,Events
+367,20/12/2026,7506112256,Amol Landge,"10,376",No,Annual Max,1,Events
+368,20/12/2026,7775953509,Amol Landge,"11,000",No,Annual Max,1,Events
+369,20/12/2026,8828498669,Amol Landge,"11,000",No,Annual Max,1,Events
+370,20/12/2026,8669204663,Amol Landge,"11,000",No,Annual Max,1,Events
+371,20/12/2026,8484898541,Amol Landge,"11,000",No,Annual Max,1,Events
+372,20/12/2026,8839870780,Vikas Poonia,"1,000",No,Annual Max,0.5,Events
+373,20/12/2026,7975075801,Tanveer Ahmed,"12,000",No,Annual Max,1,Organic
+374,20/12/2026,7817805757,Prerak Bhavsar,"12,000",No,Annual Max,1,Events
+375,20/12/2026,9016111161,Gaurav Kala,"17,000",No,Ultra Annually,1,Organic
+376,20/12/2026,77440007457,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Events
+377,20/12/2026,919426001475,Apurva Joshi,"12,000",No,Annual Max,1,Events
+378,20/12/2026,9979860697,Prerak Bhavsar,"12,000",No,Annual Max,1,Events
+379,20/12/2026,8055488550,Shubham Rai,"11,000",No,Annual Max,1,Events
+380,20/12/2026,9828281135,Shubham Rai,"11,000",No,Annual Max,1,Events
+381,20/12/2026,7020987891,Shubham Rai,"11,000",No,Annual Max,1,Events
+382,20/12/2026,9820719619,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Events
+383,20/12/2026,7977339746,Apurva Joshi,"12,000",No,Annual Max,1,Events
+384,20/12/2026,9833140561,Prerak Bhavsar,"11,000",No,Annual Max,1,Events
+385,20/12/2026,7208745675,Shivani Gupta,"6,000",Yes,Annual Max,1,Upgrade
+386,20/12/2026,7567956335,Prerak Bhavsar,"6,000",Yes,Annual Max,0.5,Organic
+387,20/12/2026,8639943697,Honey Talreja,"5,000",No,Annual Max,1,Upgrade
+388,20/12/2026,7802831855,Chhaya Patel,"8,325",No,Annual Plus,1,Organic
+389,20/12/2026,8233408006,Yuvraj Singh Dodiya,"11,000",No,Annual Max,1,Events
+390,20/12/2026,8980301112,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
+391,20/12/2026,9722575774,Yuvraj Singh Dodiya,"18,500",Yes,Annual Max,1.5,Organic
+392,21/12/2026,9100009185,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
+393,21/12/2026,8839870780,Vikas Poonia,"10,000",Yes,Annual Max,0.5,Organic
+394,21/12/2026,9677053691,Honey Talreja,"2,000",No,Annual Max,0.5,Organic
+395,21/12/2026,9724858689,Prerak Bhavsar,"11,000",Yes,Annual Max,0.5,Organic
+396,21/12/2026,7567956335,Prerak Bhavsar,"6,000",Yes,Annual Max,0.5,Organic
+397,21/12/2026,9099518151,Kausturi Roy Chowdhury,"2,000",No,Annual Max,0.5,Organic
+398,21/12/2026,8879132130,Prerak Bhavsar,"5,750",Yes,Annual Max,0.5,Organic
+399,21/12/2026,8469612500,Prerak Bhavsar,"5,500",Yes,Annual Max,0.5,Organic
+400,21/12/2026,8469612500,Vikas Poonia,"5,500",Yes,Annual Max,0.5,Organic
+401,21/12/2026,8879132130,Shruti Gandhi,"5,750",Yes,Annual Max,0.5,Organic
+402,21/12/2026,9890771168,Vivek Shah,"12,000",No,Annual Max,1,Organic
+403,21/12/2026,9167374158,Tanveer Ahmed,"5,000",No,Annual Max,0.5,Organic
+404,21/12/2026,7415215842,Shivaram Nimmala,"12,000",No,Annual Max,1,Organic
+405,21/12/2026,8828498669,Amol Landge,"11,000",Yes,Annual Max,1,Renewals
+406,21/12/2026,8087003038,Shivani Gupta,"12,216",No,Annual Max,1,Organic
+407,21/12/2026,9886419711,Jivesh Harde,"11,000",No,Annual Max,1,Organic
