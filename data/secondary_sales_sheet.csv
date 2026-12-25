@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"5,427,329",,,499.5,
+,,,,"5,517,402",,,508,
 1,01/12/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,01/12/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,01/12/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -430,7 +430,7 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 428,22/12/2026,9604684589,Shivendra Singh Tomar,"12,000",No,Annual Max,1,Organic
 429,22/12/2026,9409248976,Vivek Shah,"11,000",No,Annual Max,1,Organic
 430,22/12/2026,9773134205,Kausturi Roy Chowdhury,"6,000",No,Quarterly Max,0.5,Organic
-431,23/12/2026,9898672909,Jivesh Harde,"5,500",No,Annual Max,1,Organic
+431,23/12/2026,9898672909,Jivesh Harde,"5,500",No,Annual Max,0.5,Upgrade
 432,23/12/2026,9724837818,Prerak Bhavsar,"5,500",Yes,Annual Max,0.5,Renewals
 433,23/12/2026,9724837818,Yuvraj Singh Dodiya,"5,500",Yes,Annual Max,0.5,Renewals
 434,23/12/2026,9702176766,Honey Talreja,"12,000",No,Annual Max,1,Organic
@@ -483,5 +483,11 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 481,25/12/2026,9160197157,Shivaram Nimmala,"11,000",No,Annual Max,1,Organic
 482,25/12/2026,9654536232,Vikas Poonia,"11,000",No,Annual Max,1,Events
 483,25/12/2026,8882639956,Vikas Poonia,"11,000",No,Annual Max,1,Events
-484,25/12/2026,,,,,,,
-485,25/12/2026,,,,,,,
+484,25/12/2026,9663092303,Vikas Poonia,"11,000",No,Annual Max,1,Renewals
+485,25/12/2026,9999300608,Vikas Poonia,"4,500",No,Annual Max,1,Events
+486,25/12/2026,8375873552,Vikas Poonia,"11,000",No,Annual Max,1,Events
+487,25/12/2026,8758409681,Vikas Poonia,"10,000",No,Annual Max,1,Renewals
+488,25/12/2026,8097711239,Kausturi Roy Chowdhury,"11,000",No,Annual Max,1,Organic
+489,25/12/2026,7666117843,Chhaya Patel,"19,573",No,Annual Max,2,Organic
+490,25/12/2026,7575038570,Honey Talreja,"12,000",No,Annual Max,1,Organic
+491,25/12/2026,9718271184,Shubham Rai,"11,000",No,Annual Max,1,Events
