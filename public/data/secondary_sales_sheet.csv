@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"5,306,006",,,487.5,
+,,,,"5,317,006",,,488.5,
 1,01/12/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,01/12/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,01/12/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -472,3 +472,5 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 470,24/12/2026,9664221529,Gaurav Kala,"11,000",No,Annual Max,1,Organic
 471,24/12/2026,9987949855,Rohit Jain,"12,000",No,Annual Max,1,Organic
 472,24/12/2026,9560659111,Jivesh Harde,"11,000",No,Annual Max,1,Organic
+473,24/12/2026,9987760637,Shivendra Singh Tomar,"11,000",No,Annual Max,1,Organic
+474,25/12/2026,,,,,,,
