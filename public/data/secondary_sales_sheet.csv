@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"5,517,402",,,508,
+,,,,"5,753,210",,,530.5,
 1,01/12/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,01/12/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,01/12/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -491,3 +491,34 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 489,25/12/2026,7666117843,Chhaya Patel,"19,573",No,Annual Max,2,Organic
 490,25/12/2026,7575038570,Honey Talreja,"12,000",No,Annual Max,1,Organic
 491,25/12/2026,9718271184,Shubham Rai,"11,000",No,Annual Max,1,Events
+492,26/12/2026,7795075473,Vivek Shah,"11,000",No,Annual Max,1,Organic
+493,26/12/2026,7506091845,Tanveer Ahmed,"19,573",No,Annual Max,2,Organic
+494,26/12/2026,9428354956,Vikas Poonia,"19,573",No,Annual Max,2,Renewals
+495,26/12/2026,8447296532,Jivesh Harde,"11,000",No,Annual Max,1,Organic
+496,26/12/2026,9224619131,Vikas Poonia,"11,000",No,Annual Max,1,Renewals
+497,26/12/2026,9823861224,Vikas Poonia,"11,000",No,Annual Max,1,Renewals
+498,26/12/2026,9717166863,Vikas Poonia,"10,000",No,Annual Max,1,Events
+499,26/12/2026,9910286962,Shubham Rai,"11,000",Yes,Annual Max,1,Events
+500,26/12/2026,9011107592,Vivek Shah,"10,764",No,Annual Max,1,Renewals
+501,26/12/2026,9899117262,Preyashi Roy,"11,000",No,Annual Max,1,Organic
+502,26/12/2026,8849293629,Honey Talreja,"19,573",No,Annual Max,2,Organic
+503,26/12/2026,7338393963,Vivek Shah,"8,325",No,Annual Plus,1,Organic
+504,26/12/2026,9404233470,Apurva Joshi,"11,000",No,Annual Max,1,Organic
+505,26/12/2026,8275385386,Neeru Yadav,"11,000",No,Annual Max,1,Organic
+506,26/12/2026,9811434335,Shubham Rai,"11,000",No,Annual Max,1,Organic
+507,26/12/2026,9654052212,Shubham Rai,"11,000",No,Annual Max,1,Organic
+508,26/12/2026,8080624410,Honey Talreja,"5,000",No,Quarterly Max,0.5,Organic
+509,26/12/2026,9772848067,Vikas Poonia,"11,000",No,Annual Max,1,Organic
+510,26/12/2026,8826501210,Vikas Poonia,"11,000",No,Annual Max,1,Organic
+511,26/12/2026,8299038405,Vikas Poonia,"11,000",No,Annual Max,1,Organic
+512,26/12/2026,,,,,,,
+513,26/12/2026,,,,,,,
+514,26/12/2026,,,,,,,
+515,26/12/2026,,,,,,,
+516,26/12/2026,,,,,,,
+517,26/12/2026,,,,,,,
+518,26/12/2026,,,,,,,
+519,26/12/2026,,,,,,,
+520,26/12/2026,,,,,,,
+521,26/12/2026,,,,,,,
+522,26/12/2026,,,,,,,
