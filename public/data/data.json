@@ -60878,9 +60878,9 @@
   },
   {
     "date": "2026-07-28",
-    "totalRevenue": 265134,
-    "salesCount": 30,
-    "transactions": 30,
+    "totalRevenue": 276134,
+    "salesCount": 31,
+    "transactions": 31,
     "highestSale": {
       "amount": 12000,
       "agent": "Shivani Gupta",
@@ -60904,8 +60904,8 @@
         "count": 2
       },
       "Amol Landge": {
-        "revenue": 41128,
-        "count": 4
+        "revenue": 52128,
+        "count": 5
       },
       "Kush Shah": {
         "revenue": 11000,
@@ -60938,8 +60938,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 208756,
-        "count": 20
+        "revenue": 219756,
+        "count": 21
       },
       "Annual Mini": {
         "revenue": 19822,
@@ -60960,8 +60960,8 @@
         "count": 10
       },
       "Organic": {
-        "revenue": 141800,
-        "count": 17
+        "revenue": 152800,
+        "count": 18
       },
       "Direct Sale": {
         "revenue": 20078,
@@ -64772,9 +64772,9 @@
   },
   {
     "date": "2026-08-20",
-    "totalRevenue": 269106.4,
-    "salesCount": 29.5,
-    "transactions": 30,
+    "totalRevenue": 259106.4,
+    "salesCount": 28.5,
+    "transactions": 29,
     "highestSale": {
       "amount": 13000,
       "agent": "Shubham Rai",
@@ -64805,10 +64805,6 @@
         "revenue": 4500,
         "count": 1
       },
-      "Honey Talreja": {
-        "revenue": 31188,
-        "count": 3.5
-      },
       "Preyashi Roy": {
         "revenue": 23000,
         "count": 2
@@ -64828,12 +64824,16 @@
       "Sneha Anand": {
         "revenue": 11000,
         "count": 1
+      },
+      "Honey Talreja": {
+        "revenue": 21188,
+        "count": 2.5
       }
     },
     "plans": {
       "Annual Max": {
-        "revenue": 207788.4,
-        "count": 19.5
+        "revenue": 197788.4,
+        "count": 18.5
       },
       "Quarterly Max": {
         "revenue": 24756,
@@ -64854,8 +64854,8 @@
         "count": 18.5
       },
       "Renewals": {
-        "revenue": 61880,
-        "count": 6
+        "revenue": 51880,
+        "count": 5
       },
       "Direct Sale": {
         "revenue": 32961.4,
@@ -64926,12 +64926,12 @@
       "Shubham Rai",
       "Vikas Poonia",
       "Kunal Sharma",
-      "Honey Talreja",
       "Preyashi Roy",
       "Vivek Shah",
       "Shashank Tiwari",
       "Abhijeet Mathur",
-      "Sneha Anand"
+      "Sneha Anand",
+      "Honey Talreja"
     ],
     "refundsLast7Days": {
       "total": 0,
@@ -87609,13 +87609,7 @@
         "count": 1
       }
     },
-    "userBreakdown": {
-      "signups": 382,
-      "otpVerified": 310,
-      "serviceable": 256,
-      "serviceableWithPct": "256 (67.0%)",
-      "serviceablePct": "67.0%"
-    },
+    "userBreakdown": null,
     "directSaleCSV": {
       "count": 3,
       "revenue": 30929.96
@@ -89227,9 +89221,9 @@
       "revenue": 22396
     },
     "missedLeads": {
-      "Connected": 176,
-      "Interested": 85,
-      "Paise Dega": 25
+      "Connected": 152,
+      "Interested": 89,
+      "Paise Dega": 31
     },
     "workingAgents": [
       "Honey Talreja",
@@ -89263,28 +89257,28 @@
       "total": 0,
       "items": []
     },
-    "newUsers7d": 2134,
+    "newUsers7d": 1882,
     "newUsersYesterday": 108,
     "activeSubs": 5526,
-    "newSubs7d": 165,
-    "teleCrmLeads": 162,
-    "subsEnding5d": 87,
-    "subsExpired7d": 131,
-    "subsExpiringToday": 8,
+    "newSubs7d": 168,
+    "teleCrmLeads": 181,
+    "subsEnding5d": 86,
+    "subsExpired7d": 132,
+    "subsExpiringToday": 11,
     "planExpiringNoOrder": 2,
     "planExpNoOrder": 2435,
-    "activeSubNoOrder": 115,
+    "activeSubNoOrder": 116,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 48,
-      "Orders Placed": 48,
-      "Orders - CONFIRMED": 22,
-      "Orders Confirmed": 22,
-      "Orders - READY_TO_SHIP": 0,
-      "Orders Ready to Ship": 0,
-      "Orders - SHIPPED": 7,
-      "Orders Shipped": 7,
+      "Orders - PLACED": 47,
+      "Orders Placed": 47,
+      "Orders - CONFIRMED": 13,
+      "Orders Confirmed": 13,
+      "Orders - READY_TO_SHIP": 3,
+      "Orders Ready to Ship": 3,
+      "Orders - SHIPPED": 15,
+      "Orders Shipped": 15,
       "Orders - Not Delivered": 79,
-      "Orders Not Delivered": 77
+      "Orders Not Delivered": 78
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 626,
