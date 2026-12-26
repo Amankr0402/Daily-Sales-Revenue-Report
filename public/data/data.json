@@ -60878,9 +60878,9 @@
   },
   {
     "date": "2026-07-28",
-    "totalRevenue": 276134,
-    "salesCount": 31,
-    "transactions": 31,
+    "totalRevenue": 265134,
+    "salesCount": 30,
+    "transactions": 30,
     "highestSale": {
       "amount": 12000,
       "agent": "Shivani Gupta",
@@ -60904,8 +60904,8 @@
         "count": 2
       },
       "Amol Landge": {
-        "revenue": 52128,
-        "count": 5
+        "revenue": 41128,
+        "count": 4
       },
       "Kush Shah": {
         "revenue": 11000,
@@ -60938,8 +60938,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 219756,
-        "count": 21
+        "revenue": 208756,
+        "count": 20
       },
       "Annual Mini": {
         "revenue": 19822,
@@ -60960,8 +60960,8 @@
         "count": 10
       },
       "Organic": {
-        "revenue": 152800,
-        "count": 18
+        "revenue": 141800,
+        "count": 17
       },
       "Direct Sale": {
         "revenue": 20078,
@@ -63547,13 +63547,13 @@
     "transactions": 25,
     "highestSale": {
       "amount": 17073,
-      "agent": "Self Serve",
-      "source": "Direct Sale"
+      "agent": "Honey Talreja",
+      "source": "Inside Sales"
     },
     "agents": {
       "Honey Talreja": {
-        "revenue": 48000,
-        "count": 4
+        "revenue": 65073,
+        "count": 5
       },
       "Jivesh Harde": {
         "revenue": 12000,
@@ -63598,8 +63598,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 286146,
-        "count": 23
+        "revenue": 269073,
+        "count": 22
       },
       "Quarterly Max": {
         "revenue": 4246,
@@ -63612,12 +63612,12 @@
         "count": 21
       },
       "Direct Sale": {
-        "revenue": 38392,
-        "count": 3
+        "revenue": 21319,
+        "count": 2
       },
       "Overlap Deals": {
-        "revenue": 12216,
-        "count": 1
+        "revenue": 29289,
+        "count": 2
       }
     },
     "userBreakdown": null,
@@ -63626,6 +63626,21 @@
       "revenue": 50608
     },
     "collidingDeals": [
+      {
+        "date": "2026-08-13",
+        "rawDate": "13/08/2026 20:07",
+        "customerName": "pradnya ramesh gangarde",
+        "phone": "9527833985",
+        "agent": "Honey Talreja",
+        "insideRevenue": 17073,
+        "revenue": 17073,
+        "directRevenue": 17073,
+        "plan": "Annual Max",
+        "source": "Organic",
+        "directOrderId": "01cdfc9a-5ae7-4ba3-91fc-958e9329352f",
+        "directUserId": "UR265394",
+        "disputeNote": "Logged by Inside Sales agent (Honey Talreja) for ₹17073 and also completed on Direct Portal for ₹17073"
+      },
       {
         "date": "2026-08-13",
         "rawDate": "13/08/2026 11:28",
@@ -63645,6 +63660,21 @@
     "disputedDeals": [
       {
         "date": "2026-08-13",
+        "rawDate": "13/08/2026 20:07",
+        "customerName": "pradnya ramesh gangarde",
+        "phone": "9527833985",
+        "agent": "Honey Talreja",
+        "insideRevenue": 17073,
+        "revenue": 17073,
+        "directRevenue": 17073,
+        "plan": "Annual Max",
+        "source": "Organic",
+        "directOrderId": "01cdfc9a-5ae7-4ba3-91fc-958e9329352f",
+        "directUserId": "UR265394",
+        "disputeNote": "Logged by Inside Sales agent (Honey Talreja) for ₹17073 and also completed on Direct Portal for ₹17073"
+      },
+      {
+        "date": "2026-08-13",
         "rawDate": "13/08/2026 11:28",
         "customerName": "Dharti Shah",
         "phone": "6357149837",
@@ -63660,12 +63690,12 @@
       }
     ],
     "collidingTotal": {
-      "count": 1,
-      "revenue": 12216
+      "count": 2,
+      "revenue": 29289
     },
     "disputedTotal": {
-      "count": 1,
-      "revenue": 12216
+      "count": 2,
+      "revenue": 29289
     },
     "deliveryFee": {
       "transactions": 3,
@@ -64924,9 +64954,9 @@
   },
   {
     "date": "2026-08-21",
-    "totalRevenue": 300582,
-    "salesCount": 29,
-    "transactions": 30,
+    "totalRevenue": 314082,
+    "salesCount": 30,
+    "transactions": 31,
     "highestSale": {
       "amount": 25500,
       "agent": "Kausturi Roy Chowdhury",
@@ -64959,6 +64989,10 @@
       },
       "Shikha Singh": {
         "revenue": 11000,
+        "count": 1
+      },
+      "Vivek Shah": {
+        "revenue": 13500,
         "count": 1
       },
       "Prerak Bhavsar": {
@@ -64996,8 +65030,8 @@
         "count": 5
       },
       "Annual Max": {
-        "revenue": 203303,
-        "count": 19
+        "revenue": 216803,
+        "count": 20
       },
       "Annual Plus": {
         "revenue": 7000,
@@ -65010,8 +65044,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 236727,
-        "count": 22
+        "revenue": 250227,
+        "count": 23
       },
       "Renewals": {
         "revenue": 17376,
@@ -65121,6 +65155,7 @@
       "Vikas Poonia",
       "Amol Landge",
       "Shikha Singh",
+      "Vivek Shah",
       "Prerak Bhavsar",
       "Shashank Tiwari",
       "Shubham Rai",
@@ -65547,9 +65582,9 @@
   },
   {
     "date": "2026-08-24",
-    "totalRevenue": 250191.17,
-    "salesCount": 25,
-    "transactions": 25,
+    "totalRevenue": 261191.17,
+    "salesCount": 26,
+    "transactions": 26,
     "highestSale": {
       "amount": 18171,
       "agent": "Self Serve",
@@ -65560,12 +65595,12 @@
         "revenue": 12500,
         "count": 1
       },
+      "Kush Shah": {
+        "revenue": 37500,
+        "count": 4
+      },
       "Honey Talreja": {
         "revenue": 22000,
-        "count": 3
-      },
-      "Kush Shah": {
-        "revenue": 26500,
         "count": 3
       },
       "Vivek Shah": {
@@ -65611,8 +65646,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 195360.17,
-        "count": 17
+        "revenue": 206360.17,
+        "count": 18
       },
       "Quarterly Max": {
         "revenue": 19500,
@@ -65637,8 +65672,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 178932,
-        "count": 19
+        "revenue": 189932,
+        "count": 20
       },
       "Renewals": {
         "revenue": 17376,
@@ -65662,8 +65697,8 @@
     },
     "workingAgents": [
       "Prerak Bhavsar",
-      "Honey Talreja",
       "Kush Shah",
+      "Honey Talreja",
       "Vivek Shah",
       "Sneha Anand",
       "Vikas Poonia",
@@ -89194,7 +89229,7 @@
     "missedLeads": {
       "Connected": 176,
       "Interested": 85,
-      "Paise Dega": 24
+      "Paise Dega": 25
     },
     "workingAgents": [
       "Honey Talreja",
