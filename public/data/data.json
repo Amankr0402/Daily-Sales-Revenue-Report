@@ -59343,9 +59343,9 @@
   },
   {
     "date": "2026-07-18",
-    "totalRevenue": 225424.4,
-    "salesCount": 27,
-    "transactions": 27,
+    "totalRevenue": 221424.4,
+    "salesCount": 26,
+    "transactions": 26,
     "highestSale": {
       "amount": 12000,
       "agent": "Prerak Bhavsar",
@@ -59353,8 +59353,8 @@
     },
     "agents": {
       "Amol Landge": {
-        "revenue": 14376,
-        "count": 2
+        "revenue": 10376,
+        "count": 1
       },
       "Kush Shah": {
         "revenue": 15000,
@@ -59403,8 +59403,8 @@
         "count": 18
       },
       "Quarterly Max": {
-        "revenue": 28756,
-        "count": 6
+        "revenue": 24756,
+        "count": 5
       },
       "Annual Mini": {
         "revenue": 5500,
@@ -59417,8 +59417,8 @@
     },
     "sources": {
       "Renewals": {
-        "revenue": 39252,
-        "count": 5
+        "revenue": 35252,
+        "count": 4
       },
       "Organic": {
         "revenue": 159876,
@@ -64088,9 +64088,9 @@
   },
   {
     "date": "2026-08-16",
-    "totalRevenue": 456135.4,
-    "salesCount": 44,
-    "transactions": 44,
+    "totalRevenue": 467135.4,
+    "salesCount": 45,
+    "transactions": 45,
     "highestSale": {
       "amount": 17073,
       "agent": "Shikha Singh",
@@ -64114,8 +64114,8 @@
         "count": 6
       },
       "Prerak Bhavsar": {
-        "revenue": 5000,
-        "count": 1
+        "revenue": 16000,
+        "count": 2
       },
       "Vikas Poonia": {
         "revenue": 12000,
@@ -64168,8 +64168,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 406538.4,
-        "count": 35
+        "revenue": 417538.4,
+        "count": 36
       },
       "Quarterly Max": {
         "revenue": 30012,
@@ -64190,8 +64190,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 285969,
-        "count": 27
+        "revenue": 296969,
+        "count": 28
       },
       "Renewals": {
         "revenue": 22376,
@@ -88476,9 +88476,9 @@
   },
   {
     "date": "2026-12-22",
-    "totalRevenue": 291758,
-    "salesCount": 26.5,
-    "transactions": 24,
+    "totalRevenue": 309331,
+    "salesCount": 27.5,
+    "transactions": 25,
     "highestSale": {
       "amount": 25499,
       "agent": "Self Serve",
@@ -88486,8 +88486,8 @@
     },
     "agents": {
       "Preyashi Roy": {
-        "revenue": 12216,
-        "count": 1
+        "revenue": 29789,
+        "count": 2
       },
       "Gaurav Kala": {
         "revenue": 11000,
@@ -88540,8 +88540,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 206935,
-        "count": 18.5
+        "revenue": 224508,
+        "count": 19.5
       },
       "Quarterly Max": {
         "revenue": 11000,
@@ -88558,8 +88558,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 144789,
-        "count": 13
+        "revenue": 162362,
+        "count": 14
       },
       "Renewals": {
         "revenue": 81072,
@@ -89424,9 +89424,9 @@
       "revenue": 8325
     },
     "missedLeads": {
-      "Connected": 120,
-      "Interested": 67,
-      "Paise Dega": 7
+      "Connected": 125,
+      "Interested": 56,
+      "Paise Dega": 6
     },
     "refunds": {
       "count": 1,
@@ -89468,7 +89468,7 @@
     },
     "newUsers7d": 1526,
     "newUsersYesterday": 125,
-    "activeSubs": 5548,
+    "activeSubs": 5554,
     "newSubs7d": 166,
     "teleCrmLeads": 198,
     "subsEnding5d": 88,
@@ -89476,24 +89476,24 @@
     "subsExpiringToday": 11,
     "planExpiringNoOrder": 2,
     "planExpNoOrder": 2435,
-    "activeSubNoOrder": 131,
+    "activeSubNoOrder": 127,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 28,
-      "Orders Placed": 28,
-      "Orders - CONFIRMED": 14,
-      "Orders Confirmed": 14,
-      "Orders - READY_TO_SHIP": 0,
-      "Orders Ready to Ship": 0,
-      "Orders - SHIPPED": 7,
-      "Orders Shipped": 7,
-      "Orders - Not Delivered": 50,
-      "Orders Not Delivered": 49
+      "Orders - PLACED": 27,
+      "Orders Placed": 27,
+      "Orders - CONFIRMED": 12,
+      "Orders Confirmed": 12,
+      "Orders - READY_TO_SHIP": 3,
+      "Orders Ready to Ship": 3,
+      "Orders - SHIPPED": 3,
+      "Orders Shipped": 3,
+      "Orders - Not Delivered": 47,
+      "Orders Not Delivered": 45
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 638,
-      "New Subscribers Orders that have been Delivered": 588,
-      "New Subscribers Orders yet to be Delivered": 50,
-      "New Subscribers Orders yet to be Delivered & Delayed": 6
+      "New Subscribers Orders that have been Delivered": 591,
+      "New Subscribers Orders yet to be Delivered": 47,
+      "New Subscribers Orders yet to be Delivered & Delayed": 7
     },
     "selfUpgrade": {
       "totalCount": 0,
