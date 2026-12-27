@@ -64605,9 +64605,9 @@
   },
   {
     "date": "2026-08-19",
-    "totalRevenue": 231700.4,
-    "salesCount": 23,
-    "transactions": 23,
+    "totalRevenue": 219700.4,
+    "salesCount": 22,
+    "transactions": 22,
     "highestSale": {
       "amount": 15000,
       "agent": "Tanveer Ahmed",
@@ -64622,13 +64622,13 @@
         "revenue": 10376,
         "count": 1
       },
-      "Honey Talreja": {
-        "revenue": 38500,
-        "count": 4
-      },
       "Rohit Jain": {
         "revenue": 11000,
         "count": 1
+      },
+      "Honey Talreja": {
+        "revenue": 26500,
+        "count": 3
       },
       "Kunal Sharma": {
         "revenue": 15500,
@@ -64661,8 +64661,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 208688.4,
-        "count": 19
+        "revenue": 196688.4,
+        "count": 18
       },
       "Quarterly Max": {
         "revenue": 10256,
@@ -64675,8 +64675,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 176000,
-        "count": 17
+        "revenue": 164000,
+        "count": 16
       },
       "Renewals": {
         "revenue": 20752,
@@ -64741,8 +64741,8 @@
     "workingAgents": [
       "Kush Shah",
       "Amol Landge",
-      "Honey Talreja",
       "Rohit Jain",
+      "Honey Talreja",
       "Kunal Sharma",
       "Vivek Shah",
       "Jivesh Harde",
