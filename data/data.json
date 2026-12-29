@@ -57557,9 +57557,9 @@
   },
   {
     "date": "2026-07-06",
-    "totalRevenue": 102005.86,
-    "salesCount": 12,
-    "transactions": 12,
+    "totalRevenue": 113005.86,
+    "salesCount": 13,
+    "transactions": 13,
     "highestSale": {
       "amount": 12216,
       "agent": "Self Serve",
@@ -57571,8 +57571,8 @@
         "count": 1
       },
       "Kausturi Roy Chowdhury": {
-        "revenue": 11000,
-        "count": 1
+        "revenue": 22000,
+        "count": 2
       },
       "Honey Talreja": {
         "revenue": 21000,
@@ -57593,8 +57593,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 75592,
-        "count": 7
+        "revenue": 86592,
+        "count": 8
       },
       "Quarterly Max": {
         "revenue": 20431.86,
@@ -57611,8 +57611,8 @@
         "count": 2
       },
       "Organic": {
-        "revenue": 47500,
-        "count": 5
+        "revenue": 58500,
+        "count": 6
       },
       "Direct Sale": {
         "revenue": 34129.86,
@@ -59478,9 +59478,9 @@
   },
   {
     "date": "2026-07-19",
-    "totalRevenue": 327435,
-    "salesCount": 34,
-    "transactions": 34,
+    "totalRevenue": 337435,
+    "salesCount": 35,
+    "transactions": 35,
     "highestSale": {
       "amount": 17073,
       "agent": "Self Serve",
@@ -59492,8 +59492,8 @@
         "count": 1
       },
       "Vikas Poonia": {
-        "revenue": 31743,
-        "count": 4
+        "revenue": 41743,
+        "count": 5
       },
       "Shivani Gupta": {
         "revenue": 10320,
@@ -59546,8 +59546,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 276160,
-        "count": 26
+        "revenue": 286160,
+        "count": 27
       },
       "Annual Plus": {
         "revenue": 7000,
@@ -59568,8 +59568,8 @@
         "count": 21
       },
       "Renewals": {
-        "revenue": 47500,
-        "count": 5
+        "revenue": 57500,
+        "count": 6
       },
       "Upgrade": {
         "revenue": 1367,
@@ -65582,9 +65582,9 @@
   },
   {
     "date": "2026-08-24",
-    "totalRevenue": 261191.17,
-    "salesCount": 26,
-    "transactions": 26,
+    "totalRevenue": 250191.17,
+    "salesCount": 25,
+    "transactions": 25,
     "highestSale": {
       "amount": 18171,
       "agent": "Self Serve",
@@ -65596,8 +65596,8 @@
         "count": 1
       },
       "Kush Shah": {
-        "revenue": 37500,
-        "count": 4
+        "revenue": 26500,
+        "count": 3
       },
       "Honey Talreja": {
         "revenue": 22000,
@@ -65646,8 +65646,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 206360.17,
-        "count": 18
+        "revenue": 195360.17,
+        "count": 17
       },
       "Quarterly Max": {
         "revenue": 19500,
@@ -65672,8 +65672,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 189932,
-        "count": 20
+        "revenue": 178932,
+        "count": 19
       },
       "Renewals": {
         "revenue": 17376,
@@ -89175,9 +89175,9 @@
     "userBreakdown": {
       "signups": 135,
       "otpVerified": 99,
-      "serviceable": 76,
-      "serviceableWithPct": "76 (56.3%)",
-      "serviceablePct": "56.3%"
+      "serviceable": 77,
+      "serviceableWithPct": "77 (57.0%)",
+      "serviceablePct": "57.0%"
     },
     "directSaleCSV": {
       "count": 2,
@@ -89712,11 +89712,6 @@
       "count": 1,
       "revenue": 12573
     },
-    "missedLeads": {
-      "Connected": 82,
-      "Interested": 26,
-      "Paise Dega": 5
-    },
     "refunds": {
       "count": 1,
       "total": 5426.82,
@@ -89755,35 +89750,6 @@
     "refundsLast7Days": {
       "total": 118308.68,
       "count": 12
-    },
-    "newUsers7d": 849,
-    "newUsersYesterday": 97,
-    "activeSubs": 5587,
-    "newSubs7d": 170,
-    "teleCrmLeads": 159,
-    "subsEnding5d": 82,
-    "subsExpired7d": 121,
-    "subsExpiringToday": 9,
-    "planExpiringNoOrder": 1,
-    "planExpNoOrder": 2434,
-    "activeSubNoOrder": 129,
-    "newUsersDeliveryStatus": {
-      "Orders - PLACED": 23,
-      "Orders Placed": 23,
-      "Orders - CONFIRMED": 20,
-      "Orders Confirmed": 20,
-      "Orders - READY_TO_SHIP": 3,
-      "Orders Ready to Ship": 3,
-      "Orders - SHIPPED": 5,
-      "Orders Shipped": 5,
-      "Orders - Not Delivered": 54,
-      "Orders Not Delivered": 51
-    },
-    "allNewUsersOrderStatus": {
-      "New Subscribers who have Ordered": 682,
-      "New Subscribers Orders that have been Delivered": 628,
-      "New Subscribers Orders yet to be Delivered": 54,
-      "New Subscribers Orders yet to be Delivered & Delayed": 9
     },
     "selfUpgrade": {
       "totalCount": 0,
@@ -89831,6 +89797,241 @@
           "paid": 19573,
           "isCoupon40": false,
           "inSecondarySheet": true
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "totalRevenue": 246825,
+    "salesCount": 23.5,
+    "transactions": 24,
+    "highestSale": {
+      "amount": 22000,
+      "agent": "Yuvraj Singh Dodiya",
+      "source": "Inside Sales"
+    },
+    "agents": {
+      "Richal Christian": {
+        "revenue": 11000,
+        "count": 1
+      },
+      "Gaurav Kala": {
+        "revenue": 22000,
+        "count": 2
+      },
+      "Honey Talreja": {
+        "revenue": 22000,
+        "count": 2
+      },
+      "Apurva Joshi": {
+        "revenue": 13573,
+        "count": 1
+      },
+      "Yuvraj Singh Dodiya": {
+        "revenue": 11000,
+        "count": 0.5
+      },
+      "Chhaya Patel": {
+        "revenue": 22000,
+        "count": 2
+      },
+      "Vikas Poonia": {
+        "revenue": 37252,
+        "count": 4
+      },
+      "Vivek Shah": {
+        "revenue": 8000,
+        "count": 1
+      },
+      "Shivaram Nimmala": {
+        "revenue": 11000,
+        "count": 1
+      },
+      "Amol Landge": {
+        "revenue": 33000,
+        "count": 3
+      },
+      "Prerak Bhavsar": {
+        "revenue": 11000,
+        "count": 1
+      },
+      "Shivani Gupta": {
+        "revenue": 11000,
+        "count": 1
+      },
+      "Preyashi Roy": {
+        "revenue": 12000,
+        "count": 1
+      },
+      "Shruti Gandhi": {
+        "revenue": 11000,
+        "count": 1
+      }
+    },
+    "plans": {
+      "Annual Max": {
+        "revenue": 233325,
+        "count": 20.5
+      },
+      "Annual Plus": {
+        "revenue": 8000,
+        "count": 1
+      },
+      "Quarterly Max": {
+        "revenue": 5500,
+        "count": 1
+      },
+      "play-max-annually": {
+        "revenue": 0,
+        "count": 1
+      }
+    },
+    "sources": {
+      "Organic": {
+        "revenue": 165573,
+        "count": 14.5
+      },
+      "Renewals": {
+        "revenue": 70252,
+        "count": 7
+      },
+      "Direct Sale": {
+        "revenue": 11000,
+        "count": 1
+      },
+      "Self Upgrade": {
+        "revenue": 0,
+        "count": 1
+      }
+    },
+    "userBreakdown": {
+      "signups": 99,
+      "otpVerified": 63,
+      "serviceable": 50,
+      "serviceableWithPct": "50 (50.5%)",
+      "serviceablePct": "50.5%"
+    },
+    "directSaleCSV": {
+      "count": 1,
+      "revenue": 11000
+    },
+    "missedLeads": {},
+    "refunds": {
+      "count": 3,
+      "total": 38571.240000000005,
+      "items": [
+        {
+          "refundId": "rfnd_UHZQkrA0uv5MW8",
+          "paymentId": "pay_TxeGZbN6nrZnX7",
+          "amount": 17571.24,
+          "status": "processed",
+          "date": "29/12/2026 00:15:54"
+        },
+        {
+          "refundId": "rfnd_UHiETpFhmdxB62",
+          "paymentId": "pay_UB7QZqkx49G9aO",
+          "amount": 11000,
+          "status": "processed",
+          "date": "29/12/2026 08:52:31"
+        },
+        {
+          "refundId": "rfnd_UHiOC3ljPe16z0",
+          "paymentId": "pay_U8oH99hKDqW1ai",
+          "amount": 10000,
+          "status": "processed",
+          "date": "29/12/2026 09:01:43"
+        }
+      ]
+    },
+    "workingAgents": [
+      "Honey Talreja",
+      "Yuvraj Singh Dodiya",
+      "Shubham Rai",
+      "Shivani Gupta",
+      "Darshan KS",
+      "Richal",
+      "Apurva Joshi",
+      "Amol Landge",
+      "Prerak Bhavsar",
+      "Shivaram Nimmala",
+      "Chhaya Patel",
+      "Preyashi Roy",
+      "Jivesh Harde",
+      "Gaurav Kala",
+      "Vikas Poonia",
+      "Rohit Jain",
+      "Shivendra Singh Tomar",
+      "Tanveer Ahmed",
+      "Vivek Shah",
+      "Kausturi Roy Chowdhury",
+      "Neeru Yadav"
+    ],
+    "refundsLast7Days": {
+      "total": 77411.06,
+      "count": 6
+    },
+    "newUsers7d": 849,
+    "newUsersYesterday": 97,
+    "activeSubs": 5585,
+    "newSubs7d": 170,
+    "subsEnding5d": 82,
+    "subsExpired7d": 121,
+    "subsExpiringToday": 9,
+    "planExpiringNoOrder": 1,
+    "planExpNoOrder": 2434,
+    "activeSubNoOrder": 127,
+    "newUsersDeliveryStatus": {
+      "Orders - PLACED": 47,
+      "Orders Placed": 47,
+      "Orders - CONFIRMED": 22,
+      "Orders Confirmed": 22,
+      "Orders - READY_TO_SHIP": 3,
+      "Orders Ready to Ship": 3,
+      "Orders - SHIPPED": 5,
+      "Orders Shipped": 5,
+      "Orders - Not Delivered": 80,
+      "Orders Not Delivered": 77
+    },
+    "allNewUsersOrderStatus": {
+      "New Subscribers who have Ordered": 710,
+      "New Subscribers Orders that have been Delivered": 630,
+      "New Subscribers Orders yet to be Delivered": 80,
+      "New Subscribers Orders yet to be Delivered & Delayed": 9
+    },
+    "selfUpgrade": {
+      "totalCount": 1,
+      "totalRevenue": 0,
+      "coupon40Count": 0,
+      "coupon40Revenue": 0,
+      "otherCount": 1,
+      "otherRevenue": 0,
+      "deals": [
+        {
+          "userId": "UR1066",
+          "parent": "Diwakar",
+          "phone": "9611833855",
+          "oldPlan": "play-max-annually",
+          "oldPaid": 13000,
+          "newPlan": "play-max-annually",
+          "newPaid": 11000,
+          "coupon": "",
+          "paid": 11000,
+          "isCoupon40": false,
+          "inSecondarySheet": true
+        },
+        {
+          "userId": "UR504617",
+          "parent": "govind",
+          "phone": "6351699420",
+          "oldPlan": "play-max-quarterly",
+          "oldPaid": 0,
+          "newPlan": "play-max-annually",
+          "newPaid": 0,
+          "coupon": "",
+          "paid": 0,
+          "isCoupon40": false,
+          "inSecondarySheet": false
         }
       ]
     }
