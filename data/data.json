@@ -65582,9 +65582,9 @@
   },
   {
     "date": "2026-08-24",
-    "totalRevenue": 250191.17,
-    "salesCount": 25,
-    "transactions": 25,
+    "totalRevenue": 261191.17,
+    "salesCount": 26,
+    "transactions": 26,
     "highestSale": {
       "amount": 18171,
       "agent": "Self Serve",
@@ -65596,8 +65596,8 @@
         "count": 1
       },
       "Kush Shah": {
-        "revenue": 26500,
-        "count": 3
+        "revenue": 37500,
+        "count": 4
       },
       "Honey Talreja": {
         "revenue": 22000,
@@ -65646,8 +65646,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 195360.17,
-        "count": 17
+        "revenue": 206360.17,
+        "count": 18
       },
       "Quarterly Max": {
         "revenue": 19500,
@@ -65672,8 +65672,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 178932,
-        "count": 19
+        "revenue": 189932,
+        "count": 20
       },
       "Renewals": {
         "revenue": 17376,
@@ -88548,13 +88548,7 @@
         "count": 2
       }
     },
-    "userBreakdown": {
-      "signups": 123,
-      "otpVerified": 91,
-      "serviceable": 71,
-      "serviceableWithPct": "71 (57.7%)",
-      "serviceablePct": "57.7%"
-    },
+    "userBreakdown": null,
     "directSaleCSV": {
       "count": 4,
       "revenue": 61897
@@ -89803,9 +89797,9 @@
   },
   {
     "date": "2026-12-29",
-    "totalRevenue": 246825,
-    "salesCount": 23.5,
-    "transactions": 24,
+    "totalRevenue": 301398,
+    "salesCount": 29,
+    "transactions": 29,
     "highestSale": {
       "amount": 22000,
       "agent": "Yuvraj Singh Dodiya",
@@ -89817,12 +89811,12 @@
         "count": 1
       },
       "Gaurav Kala": {
-        "revenue": 22000,
-        "count": 2
+        "revenue": 24000,
+        "count": 2.5
       },
       "Honey Talreja": {
-        "revenue": 22000,
-        "count": 2
+        "revenue": 41573,
+        "count": 4
       },
       "Apurva Joshi": {
         "revenue": 13573,
@@ -89853,8 +89847,8 @@
         "count": 3
       },
       "Prerak Bhavsar": {
-        "revenue": 11000,
-        "count": 1
+        "revenue": 22000,
+        "count": 2
       },
       "Shivani Gupta": {
         "revenue": 11000,
@@ -89867,12 +89861,24 @@
       "Shruti Gandhi": {
         "revenue": 11000,
         "count": 1
+      },
+      "Shivendra Singh Tomar": {
+        "revenue": 11000,
+        "count": 1
+      },
+      "Shubham Rai": {
+        "revenue": 11000,
+        "count": 1
+      },
+      "Tanveer Ahmed": {
+        "revenue": 11000,
+        "count": 1
       }
     },
     "plans": {
       "Annual Max": {
-        "revenue": 233325,
-        "count": 20.5
+        "revenue": 276898,
+        "count": 25
       },
       "Annual Plus": {
         "revenue": 8000,
@@ -89889,14 +89895,14 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 165573,
-        "count": 14.5
+        "revenue": 220146,
+        "count": 20
       },
       "Renewals": {
         "revenue": 70252,
         "count": 7
       },
-      "Direct Sale": {
+      "Overlap Deals": {
         "revenue": 11000,
         "count": 1
       },
@@ -89916,7 +89922,53 @@
       "count": 1,
       "revenue": 11000
     },
-    "missedLeads": {},
+    "collidingDeals": [
+      {
+        "date": "2026-12-29",
+        "rawDate": "29/12/2026 21:12",
+        "customerName": "chintan Dave",
+        "phone": "9426625393",
+        "agent": "Prerak Bhavsar",
+        "insideRevenue": 11000,
+        "revenue": 11000,
+        "directRevenue": 11000,
+        "plan": "Annual Max",
+        "source": "Organic",
+        "directOrderId": "e9b10696-ce67-48a6-b042-b97017a88ddf",
+        "directUserId": "UR574216",
+        "disputeNote": "Logged by Inside Sales agent (Prerak Bhavsar) for ₹11000 and also completed on Direct Portal for ₹11000"
+      }
+    ],
+    "disputedDeals": [
+      {
+        "date": "2026-12-29",
+        "rawDate": "29/12/2026 21:12",
+        "customerName": "chintan Dave",
+        "phone": "9426625393",
+        "agent": "Prerak Bhavsar",
+        "insideRevenue": 11000,
+        "revenue": 11000,
+        "directRevenue": 11000,
+        "plan": "Annual Max",
+        "source": "Organic",
+        "directOrderId": "e9b10696-ce67-48a6-b042-b97017a88ddf",
+        "directUserId": "UR574216",
+        "disputeNote": "Logged by Inside Sales agent (Prerak Bhavsar) for ₹11000 and also completed on Direct Portal for ₹11000"
+      }
+    ],
+    "collidingTotal": {
+      "count": 1,
+      "revenue": 11000
+    },
+    "disputedTotal": {
+      "count": 1,
+      "revenue": 11000
+    },
+    "missedLeads": {
+      "Connected": 100,
+      "Interested": 38,
+      "Paise Dega": 10
+    },
     "refunds": {
       "count": 3,
       "total": 38571.240000000005,
@@ -89971,23 +90023,24 @@
       "total": 77411.06,
       "count": 6
     },
-    "newUsers7d": 849,
+    "newUsers7d": 823,
     "newUsersYesterday": 97,
     "activeSubs": 5585,
-    "newSubs7d": 170,
-    "subsEnding5d": 82,
-    "subsExpired7d": 121,
-    "subsExpiringToday": 9,
+    "newSubs7d": 176,
+    "teleCrmLeads": 137,
+    "subsEnding5d": 75,
+    "subsExpired7d": 102,
+    "subsExpiringToday": 20,
     "planExpiringNoOrder": 1,
     "planExpNoOrder": 2434,
     "activeSubNoOrder": 127,
     "newUsersDeliveryStatus": {
       "Orders - PLACED": 47,
       "Orders Placed": 47,
-      "Orders - CONFIRMED": 22,
-      "Orders Confirmed": 22,
-      "Orders - READY_TO_SHIP": 3,
-      "Orders Ready to Ship": 3,
+      "Orders - CONFIRMED": 21,
+      "Orders Confirmed": 21,
+      "Orders - READY_TO_SHIP": 4,
+      "Orders Ready to Ship": 4,
       "Orders - SHIPPED": 5,
       "Orders Shipped": 5,
       "Orders - Not Delivered": 80,
