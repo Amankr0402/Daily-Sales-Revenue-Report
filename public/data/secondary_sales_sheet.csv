@@ -1,5 +1,5 @@
 Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
-,,,,"6,842,236",,,636,
+,,,,"6,957,471",,,647.5,
 1,01/12/2026,7574805772,Vivek Shah,"19,573",No,Annual Max,2,Organic
 2,01/12/2026,8073530257,Yuvraj Singh Dodiya,"12,000",No,Annual Max,1,Organic
 3,01/12/2026,9624095652,Rohit Jain,"11,000",No,Annual Max,1,Organic
@@ -614,3 +614,14 @@ Sno,Date,Phone number,Agent,Sale (Revenue),Duplicate,Plan,Count,Organic/Renewal
 612,30/12/2026,9637237309,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
 613,30/12/2026,9407467964,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
 614,30/12/2026,9730136688,Vikas Poonia,"10,376",No,Annual Max,1,Renewals
+615,30/12/2026,9307465656,Vivek Shah,"11,000",No,Annual Max,1,Organic
+616,30/12/2026,9825138443,Prerak Bhavsar,"8,500",No,Quarterly Max,1,Organic
+617,30/12/2026,9665439781,Amol Landge,"11,000",No,Annual Max,1,Renewals
+618,30/12/2026,9594988422,Amol Landge,"11,000",No,Annual Max,1,Renewals
+619,30/12/2026,9703218334,Apurva Joshi,"7,000",No,Ultra Quarterly,1,Organic
+620,30/12/2026,9637429878,Amol Landge,"10,376",No,Annual Max,1,Renewals
+621,30/12/2026,9503229334,Shubham Rai,"18,573",No,Annual Max,1.5,Organic
+622,30/12/2026,9503229334,Honey Talreja,"10,786",No,Annual Max,1.5,Organic
+623,30/12/2026,7738638667,Amol Landge,"11,000",Yes,Annual Max,1,Renewals
+624,30/12/2026,9550359496,Honey Talreja,"11,000",No,Annual Max,1,Organic
+625,30/12/2026,8750239670,Gaurav Kala,"5,000",No,Quarterly Max,0.5,Organic
