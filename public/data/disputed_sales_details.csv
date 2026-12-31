@@ -1,4 +1,6 @@
 date,customer_name,phone,agent,inside_revenue,direct_revenue,plan,source,direct_order_id,direct_user_id,dispute_note
+"2026-12-31","Raj Das","9834890553","Honey Talreja",19573,9786,"Annual Max","Organic","Play Max","UR511207","Logged by Inside Sales agent (Honey Talreja) for ₹19573 and also completed on Direct Portal for ₹9786"
+"2026-12-31","Shrusti jain","9860605860","Shubham Rai",9786,9786,"Annual Max","Organic","Play Max","UR578561","Logged by Inside Sales agent (Shubham Rai) for ₹9786 and also completed on Direct Portal for ₹9786"
 "2026-12-26","Sonal","7338393963","Vivek Shah",8325,8325,"Annual Plus","Organic","Play Plus","UR576672","Logged by Inside Sales agent (Vivek Shah) for ₹8325 and also completed on Direct Portal for ₹8325"
 "2026-12-22","AKSHAY JITENDRA KAMBLI","9664650956","Shivendra Singh Tomar",8325,8325,"Annual Plus","Organic","Play Plus","UR576374","Logged by Inside Sales agent (Shivendra Singh Tomar) for ₹8325 and also completed on Direct Portal for ₹8325"
 "2026-12-22","Dimpal Patel","9157078221","Shubham Rai",11000,10500,"Annual Max","Organic","Play Max","UR562675","Logged by Inside Sales agent (Shubham Rai) for ₹11000 and also completed on Direct Portal for ₹10500"

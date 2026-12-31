@@ -1,230 +1,208 @@
 leadid,status,assignee,lead_created_on,last_called_on,last_call_age
 6b3383eea9c7bef703863e75,Connected,amol.landge@theelefant.ai,2026-12-29T09:57:02Z,,Never called
-6b335e20eff8f413bc59f0d6,Connected,amol.landge@theelefant.ai,2026-12-29T07:15:44Z,2026-12-29T07:37:04Z,47 hrs ago
-6b34923465c1348289208f65,Connected,amol.landge@theelefant.ai,2026-12-30T05:10:12Z,2026-12-30T05:10:27Z,25 hrs ago
-6b34f76ac4c9c3c3f2e55f71,Connected,amol.landge@theelefant.ai,2026-12-30T12:22:02Z,2026-12-30T12:58:43Z,17 hrs ago
-6b34cf3cfc8c2b256680ed6b,Connected,Chhaya.patel@theelefant.ai,2026-12-30T09:30:36Z,2026-12-30T11:48:53Z,18 hrs ago
-6b34c7888d3d265303ce0024,Connected,Chhaya.patel@theelefant.ai,2026-12-30T08:57:44Z,2026-12-30T12:04:16Z,18 hrs ago
-6b34907ea9005f1d0b7568f4,Connected,Chhaya.patel@theelefant.ai,2026-12-30T05:02:54Z,2026-12-30T12:34:03Z,18 hrs ago
-6b34d41355a8664f604e943e,Connected,darshan.k@theelefant.ai,2026-12-30T09:51:15Z,2026-12-30T10:23:51Z,20 hrs ago
-6b2e67162f9aa54214ca8852,Connected,gaurav.kala@theelefant.ai,2026-12-25T12:52:38Z,2026-12-25T14:53:47Z,135 hrs ago
-6b346100f8782e74e7dbc26f,Connected,gaurav.kala@theelefant.ai,2026-12-30T01:40:16Z,2026-12-30T14:13:49Z,16 hrs ago
-6b2e6d040f4e386b98879775,Connected,honey.talreja@theelefant.ai,2026-12-25T13:17:56Z,,Never called
-6b2e66ae2f3f283a6d3559cd,Connected,honey.talreja@theelefant.ai,2026-12-25T12:50:54Z,,Never called
-6b2e738518427045f76bccb0,Connected,honey.talreja@theelefant.ai,2026-12-25T13:45:41Z,,Never called
+6b335e20eff8f413bc59f0d6,Connected,amol.landge@theelefant.ai,2026-12-29T07:15:44Z,2026-12-29T07:37:04Z,54 hrs ago
+6b34923465c1348289208f65,Connected,amol.landge@theelefant.ai,2026-12-30T05:10:12Z,2026-12-30T05:10:27Z,32 hrs ago
+6b34c7888d3d265303ce0024,Connected,Chhaya.patel@theelefant.ai,2026-12-30T08:57:44Z,2026-12-30T12:04:16Z,25 hrs ago
+6b34907ea9005f1d0b7568f4,Connected,Chhaya.patel@theelefant.ai,2026-12-30T05:02:54Z,2026-12-30T12:34:03Z,25 hrs ago
+6b34d41355a8664f604e943e,Connected,darshan.k@theelefant.ai,2026-12-30T09:51:15Z,2026-12-30T10:23:51Z,27 hrs ago
+6b2e67162f9aa54214ca8852,Connected,gaurav.kala@theelefant.ai,2026-12-25T12:52:38Z,2026-12-25T14:53:47Z,143 hrs ago
 6b2e7d0dd4fece95ef31e83a,Connected,honey.talreja@theelefant.ai,2026-12-25T14:26:21Z,,Never called
+6b2e738518427045f76bccb0,Connected,honey.talreja@theelefant.ai,2026-12-25T13:45:41Z,,Never called
+6b2e6d040f4e386b98879775,Connected,honey.talreja@theelefant.ai,2026-12-25T13:17:56Z,,Never called
 6b33dd6fd70ad96d24d1cdf1,Connected,honey.talreja@theelefant.ai,2026-12-29T16:18:55Z,,Never called
-6b2e62ed19ac913ef483fbae,Connected,honey.talreja@theelefant.ai,2026-12-25T12:34:53Z,2026-12-25T12:36:49Z,138 hrs ago
-6b2e98bbe82b10569484ded9,Connected,honey.talreja@theelefant.ai,2026-12-25T16:24:27Z,2026-12-28T09:25:33Z,69 hrs ago
-6b323ec16ce0fed4cfcbe4fb,Connected,honey.talreja@theelefant.ai,2026-12-28T10:49:37Z,2026-12-28T10:56:19Z,67 hrs ago
-6b337c83ea4668363e6d2b4a,Connected,honey.talreja@theelefant.ai,2026-12-29T09:25:23Z,2026-12-29T09:54:28Z,44 hrs ago
-6b2e7e4c686eeeb8564b7f5d,Connected,honey.talreja@theelefant.ai,2026-12-25T14:31:40Z,2026-12-30T06:06:42Z,24 hrs ago
-6b34c6f1f1c701fe0d382165,Connected,honey.talreja@theelefant.ai,2026-12-30T08:55:13Z,2026-12-30T12:08:41Z,18 hrs ago
-6b2eb7406f650000da7a0c4c,Connected,jivesh.harde@theelefant.ai,2026-12-25T18:34:40Z,2026-12-29T07:17:42Z,47 hrs ago
-6b2cf727749a1d9c58d1dcea,Connected,kasturi.chowdhury@theelefant.ai,2026-12-24T10:42:47Z,2026-12-27T09:57:46Z,92 hrs ago
-6b328f45bc47797dde96ed0d,Connected,kasturi.chowdhury@theelefant.ai,2026-12-28T16:33:09Z,2026-12-29T05:25:53Z,49 hrs ago
-6b313b8960161523c44ef227,Connected,kasturi.chowdhury@theelefant.ai,2026-12-27T16:23:37Z,2026-12-29T07:19:00Z,47 hrs ago
-6b3476ed5bd028c76feda3bc,Connected,kasturi.chowdhury@theelefant.ai,2026-12-30T03:13:49Z,2026-12-30T08:03:35Z,22 hrs ago
-6b34d4fd507f43c7a4462418,Connected,kasturi.chowdhury@theelefant.ai,2026-12-30T09:55:09Z,2026-12-30T11:02:26Z,19 hrs ago
-6b34eedba61aa3db37fb4540,Connected,kasturi.chowdhury@theelefant.ai,2026-12-30T11:45:31Z,2026-12-30T13:33:26Z,17 hrs ago
-6b2f61e1718cae0500bd43ba,Connected,neeru.yadav@theelefant.ai,2026-12-26T06:42:41Z,2026-12-29T06:33:04Z,48 hrs ago
-6b2e83ef58d3c3c9add4515d,Connected,neeru.yadav@theelefant.ai,2026-12-25T14:55:43Z,2026-12-29T08:02:37Z,46 hrs ago
-6b2e43f39847a1b1df5db570,Connected,neeru.yadav@theelefant.ai,2026-12-25T10:22:43Z,2026-12-29T08:03:01Z,46 hrs ago
-6b32a0976eb99f35e74ab637,Connected,neeru.yadav@theelefant.ai,2026-12-28T17:47:03Z,2026-12-30T05:59:07Z,24 hrs ago
-6b3487e21e22dfe9d06f041a,Connected,neeru.yadav@theelefant.ai,2026-12-30T04:26:10Z,2026-12-30T06:27:58Z,24 hrs ago
-6b34a49f28be80a05fb2cf59,Connected,neeru.yadav@theelefant.ai,2026-12-30T06:28:47Z,2026-12-30T06:37:21Z,24 hrs ago
-6b34c1b203b79d986e6e7503,Connected,neeru.yadav@theelefant.ai,2026-12-30T08:32:50Z,2026-12-30T11:02:31Z,19 hrs ago
-6b340e886f0e4bf5a4b4b9de,Connected,neeru.yadav@theelefant.ai,2026-12-29T19:48:24Z,2026-12-30T13:35:04Z,17 hrs ago
-6b2dded163bba961c7a19d9c,Connected,prerak.bhavsar@theelefant.ai,2026-12-25T03:11:13Z,2026-12-25T06:20:05Z,144 hrs ago
-6b2e112b3e9d20e670e7e7aa,Connected,prerak.bhavsar@theelefant.ai,2026-12-25T06:46:03Z,2026-12-25T06:58:15Z,143 hrs ago
-6b2e2f8a459b454a40242f28,Connected,prerak.bhavsar@theelefant.ai,2026-12-25T08:55:38Z,2026-12-26T06:43:52Z,119 hrs ago
-6b2fd5baea2697dc225503fd,Connected,prerak.bhavsar@theelefant.ai,2026-12-26T14:56:58Z,2026-12-27T06:15:21Z,96 hrs ago
-6b309e1cea2421b032022e7d,Connected,prerak.bhavsar@theelefant.ai,2026-12-27T05:11:56Z,2026-12-27T08:45:14Z,93 hrs ago
-6b323418033fbef3670aacde,Connected,prerak.bhavsar@theelefant.ai,2026-12-28T10:04:08Z,2026-12-28T10:17:44Z,68 hrs ago
-6b2cd4be4358b4c65d2e5d1a,Connected,prerak.bhavsar@theelefant.ai,2026-12-24T08:15:58Z,2026-12-28T10:45:06Z,67 hrs ago
-6b2d3bd85b0f982576740f4a,Connected,prerak.bhavsar@theelefant.ai,2026-12-24T15:35:52Z,2026-12-28T14:11:11Z,64 hrs ago
-6b3493ece12afd1b5feea08e,Connected,prerak.bhavsar@theelefant.ai,2026-12-30T05:17:32Z,2026-12-30T08:38:27Z,22 hrs ago
-6b348569ce784b591aa393be,Connected,prerak.bhavsar@theelefant.ai,2026-12-30T04:15:37Z,2026-12-30T09:07:27Z,21 hrs ago
-6b347a1e5b59b8e0c1e8803d,Connected,preyashi.roy@theelefant.ai,2026-12-30T03:27:26Z,2026-12-30T14:01:39Z,16 hrs ago
-6b2fa6f840155891e252d7f4,Connected,preyashi.roy@theelefant.ai,2026-12-26T11:37:28Z,2026-12-30T14:10:22Z,16 hrs ago
-6b2e904dd82f028a859e3f3d,Connected,preyashi.roy@theelefant.ai,2026-12-25T15:48:29Z,2026-12-30T14:15:22Z,16 hrs ago
-6b2e69db1230311751881a28,Connected,preyashi.roy@theelefant.ai,2026-12-25T13:04:27Z,2026-12-30T14:15:32Z,16 hrs ago
-6b2f6a2ee78caf362256b3e9,Connected,rohit.jain@theelefant.ai,2026-12-26T07:18:06Z,2026-12-27T06:42:47Z,95 hrs ago
-6b2df008eaf50f2bde63c15e,Connected,rohit.jain@theelefant.ai,2026-12-25T04:24:40Z,2026-12-29T06:45:12Z,47 hrs ago
-6b34a272254de2a716cba314,Connected,rohit.jain@theelefant.ai,2026-12-30T06:19:30Z,2026-12-30T08:30:43Z,22 hrs ago
-6b347b0ff2d7d5e861b449ce,Connected,rohit.jain@theelefant.ai,2026-12-30T03:31:27Z,2026-12-30T08:56:12Z,21 hrs ago
-6b3471abf3cdc9c705d3505a,Connected,rohit.jain@theelefant.ai,2026-12-30T02:51:23Z,2026-12-30T10:26:33Z,20 hrs ago
-6b34857cfa0e8d50efebb00f,Connected,rohit.jain@theelefant.ai,2026-12-30T04:15:56Z,2026-12-30T11:38:31Z,19 hrs ago
-6b34d9ea0f954973851ac88c,Connected,rohit.jain@theelefant.ai,2026-12-30T10:16:10Z,2026-12-30T12:44:31Z,17 hrs ago
-6b2fc64a7226ecd3dc217254,Connected,shivani.gupta@theelefant.ai,2026-12-26T13:51:06Z,,Never called
+6b2e66ae2f3f283a6d3559cd,Connected,honey.talreja@theelefant.ai,2026-12-25T12:50:54Z,,Never called
+6b2e62ed19ac913ef483fbae,Connected,honey.talreja@theelefant.ai,2026-12-25T12:34:53Z,2026-12-25T12:36:49Z,145 hrs ago
+6b2e98bbe82b10569484ded9,Connected,honey.talreja@theelefant.ai,2026-12-25T16:24:27Z,2026-12-28T09:25:33Z,76 hrs ago
+6b323ec16ce0fed4cfcbe4fb,Connected,honey.talreja@theelefant.ai,2026-12-28T10:49:37Z,2026-12-28T10:56:19Z,75 hrs ago
+6b337c83ea4668363e6d2b4a,Connected,honey.talreja@theelefant.ai,2026-12-29T09:25:23Z,2026-12-29T09:54:28Z,52 hrs ago
+6b2e7e4c686eeeb8564b7f5d,Connected,honey.talreja@theelefant.ai,2026-12-25T14:31:40Z,2026-12-30T06:06:42Z,31 hrs ago
+6b34c6f1f1c701fe0d382165,Connected,honey.talreja@theelefant.ai,2026-12-30T08:55:13Z,2026-12-30T12:08:41Z,25 hrs ago
+6b2eb7406f650000da7a0c4c,Connected,jivesh.harde@theelefant.ai,2026-12-25T18:34:40Z,2026-12-29T07:17:42Z,54 hrs ago
+6b2cf727749a1d9c58d1dcea,Connected,kasturi.chowdhury@theelefant.ai,2026-12-24T10:42:47Z,2026-12-27T09:57:46Z,100 hrs ago
+6b328f45bc47797dde96ed0d,Connected,kasturi.chowdhury@theelefant.ai,2026-12-28T16:33:09Z,2026-12-29T05:25:53Z,56 hrs ago
+6b313b8960161523c44ef227,Connected,kasturi.chowdhury@theelefant.ai,2026-12-27T16:23:37Z,2026-12-29T07:19:00Z,54 hrs ago
+6b3476ed5bd028c76feda3bc,Connected,kasturi.chowdhury@theelefant.ai,2026-12-30T03:13:49Z,2026-12-30T08:03:35Z,29 hrs ago
+6b34d4fd507f43c7a4462418,Connected,kasturi.chowdhury@theelefant.ai,2026-12-30T09:55:09Z,2026-12-30T11:02:26Z,26 hrs ago
+6b34eedba61aa3db37fb4540,Connected,kasturi.chowdhury@theelefant.ai,2026-12-30T11:45:31Z,2026-12-30T13:33:26Z,24 hrs ago
+6b2f61e1718cae0500bd43ba,Connected,neeru.yadav@theelefant.ai,2026-12-26T06:42:41Z,2026-12-29T06:33:04Z,55 hrs ago
+6b2e83ef58d3c3c9add4515d,Connected,neeru.yadav@theelefant.ai,2026-12-25T14:55:43Z,2026-12-29T08:02:37Z,53 hrs ago
+6b2e43f39847a1b1df5db570,Connected,neeru.yadav@theelefant.ai,2026-12-25T10:22:43Z,2026-12-29T08:03:01Z,53 hrs ago
+6b32a0976eb99f35e74ab637,Connected,neeru.yadav@theelefant.ai,2026-12-28T17:47:03Z,2026-12-30T05:59:07Z,32 hrs ago
+6b3487e21e22dfe9d06f041a,Connected,neeru.yadav@theelefant.ai,2026-12-30T04:26:10Z,2026-12-30T06:27:58Z,31 hrs ago
+6b34a49f28be80a05fb2cf59,Connected,neeru.yadav@theelefant.ai,2026-12-30T06:28:47Z,2026-12-30T06:37:21Z,31 hrs ago
+6b34c1b203b79d986e6e7503,Connected,neeru.yadav@theelefant.ai,2026-12-30T08:32:50Z,2026-12-30T11:02:31Z,26 hrs ago
+6b340e886f0e4bf5a4b4b9de,Connected,neeru.yadav@theelefant.ai,2026-12-29T19:48:24Z,2026-12-30T13:35:04Z,24 hrs ago
+6b2dded163bba961c7a19d9c,Connected,prerak.bhavsar@theelefant.ai,2026-12-25T03:11:13Z,2026-12-25T06:20:05Z,151 hrs ago
+6b2e112b3e9d20e670e7e7aa,Connected,prerak.bhavsar@theelefant.ai,2026-12-25T06:46:03Z,2026-12-25T06:58:15Z,151 hrs ago
+6b2e2f8a459b454a40242f28,Connected,prerak.bhavsar@theelefant.ai,2026-12-25T08:55:38Z,2026-12-26T06:43:52Z,127 hrs ago
+6b2fd5baea2697dc225503fd,Connected,prerak.bhavsar@theelefant.ai,2026-12-26T14:56:58Z,2026-12-27T06:15:21Z,103 hrs ago
+6b309e1cea2421b032022e7d,Connected,prerak.bhavsar@theelefant.ai,2026-12-27T05:11:56Z,2026-12-27T08:45:14Z,101 hrs ago
+6b323418033fbef3670aacde,Connected,prerak.bhavsar@theelefant.ai,2026-12-28T10:04:08Z,2026-12-28T10:17:44Z,75 hrs ago
+6b2cd4be4358b4c65d2e5d1a,Connected,prerak.bhavsar@theelefant.ai,2026-12-24T08:15:58Z,2026-12-28T10:45:06Z,75 hrs ago
+6b2d3bd85b0f982576740f4a,Connected,prerak.bhavsar@theelefant.ai,2026-12-24T15:35:52Z,2026-12-28T14:11:11Z,71 hrs ago
+6b348569ce784b591aa393be,Connected,prerak.bhavsar@theelefant.ai,2026-12-30T04:15:37Z,2026-12-30T09:07:27Z,28 hrs ago
+6b2fa6f840155891e252d7f4,Connected,preyashi.roy@theelefant.ai,2026-12-26T11:37:28Z,2026-12-30T14:10:22Z,23 hrs ago
+6b2e69db1230311751881a28,Connected,preyashi.roy@theelefant.ai,2026-12-25T13:04:27Z,2026-12-30T14:15:32Z,23 hrs ago
+6b2f6a2ee78caf362256b3e9,Connected,rohit.jain@theelefant.ai,2026-12-26T07:18:06Z,2026-12-27T06:42:47Z,103 hrs ago
+6b2df008eaf50f2bde63c15e,Connected,rohit.jain@theelefant.ai,2026-12-25T04:24:40Z,2026-12-29T06:45:12Z,55 hrs ago
+6b347b0ff2d7d5e861b449ce,Connected,rohit.jain@theelefant.ai,2026-12-30T03:31:27Z,2026-12-30T08:56:12Z,29 hrs ago
+6b34857cfa0e8d50efebb00f,Connected,rohit.jain@theelefant.ai,2026-12-30T04:15:56Z,2026-12-30T11:38:31Z,26 hrs ago
+6b34d9ea0f954973851ac88c,Connected,rohit.jain@theelefant.ai,2026-12-30T10:16:10Z,2026-12-30T12:44:31Z,25 hrs ago
 6b2fccfd41dad612baef3a7d,Connected,shivani.gupta@theelefant.ai,2026-12-26T14:19:41Z,,Never called
-6b2fd86aa310674e2e1fc2ee,Connected,shivani.gupta@theelefant.ai,2026-12-26T15:08:26Z,2026-12-27T09:32:10Z,93 hrs ago
-6b2e61f33e030bd585f62227,Connected,shivani.gupta@theelefant.ai,2026-12-25T12:30:43Z,2026-12-28T10:21:02Z,68 hrs ago
-6b3108915e481efdc2001877,Connected,shivani.gupta@theelefant.ai,2026-12-27T12:46:09Z,2026-12-28T10:33:24Z,68 hrs ago
-6b3106efc7ab716150d1301e,Connected,shivani.gupta@theelefant.ai,2026-12-27T12:39:11Z,2026-12-28T10:41:03Z,67 hrs ago
-6b3105ea9d18b947a22f56f0,Connected,shivani.gupta@theelefant.ai,2026-12-27T12:34:50Z,2026-12-28T10:44:46Z,67 hrs ago
-6b2fea388fd0a802fab6e62a,Connected,shivani.gupta@theelefant.ai,2026-12-26T16:24:24Z,2026-12-28T12:28:37Z,66 hrs ago
-6b2fe9ec33a1060c1d9ee030,Connected,shivani.gupta@theelefant.ai,2026-12-26T16:23:08Z,2026-12-28T12:31:11Z,66 hrs ago
-6b3130fb9df1dc0c94dff440,Connected,shivani.gupta@theelefant.ai,2026-12-27T15:38:35Z,2026-12-29T10:49:06Z,43 hrs ago
-6b30c14331206fcfb218ee99,Connected,shivani.gupta@theelefant.ai,2026-12-27T07:41:55Z,2026-12-29T11:32:28Z,43 hrs ago
-6b2fe8742c6518073e56d447,Connected,shivani.gupta@theelefant.ai,2026-12-26T16:16:52Z,2026-12-29T11:34:10Z,43 hrs ago
-6b310e0dadd6697eee5ecbd4,Connected,shivani.gupta@theelefant.ai,2026-12-27T13:09:33Z,2026-12-29T12:49:25Z,41 hrs ago
-6b349d48ddad68e42a899512,Connected,shivani.gupta@theelefant.ai,2026-12-30T05:57:28Z,2026-12-30T06:52:48Z,23 hrs ago
-6b34ac575d0003419853f5c0,Connected,shivani.gupta@theelefant.ai,2026-12-30T07:01:43Z,2026-12-30T08:45:53Z,21 hrs ago
-6b312146a46dbdf17903c929,Connected,shivani.gupta@theelefant.ai,2026-12-27T14:31:34Z,2026-12-30T09:35:55Z,21 hrs ago
-6b347c005e4bfcccddbc0069,Connected,shivaram.nimmala@theelefant.ai,2026-12-30T03:35:28Z,2026-12-30T09:00:03Z,21 hrs ago
-6b34728b5ecda0fb67f58c1a,Connected,shivaram.nimmala@theelefant.ai,2026-12-30T02:55:07Z,2026-12-30T09:51:59Z,20 hrs ago
-6b3476596a3dffa888ef008b,Connected,shivaram.nimmala@theelefant.ai,2026-12-30T03:11:21Z,2026-12-30T10:01:28Z,20 hrs ago
-6b33c4b35332e289c96bffbc,Connected,shivaram.nimmala@theelefant.ai,2026-12-29T14:33:23Z,2026-12-30T11:51:46Z,18 hrs ago
-6b2d4569141cf1b54aa6e2e0,Connected,shivendra.singh@theelefant.ai,2026-12-24T16:16:41Z,2026-12-27T09:15:49Z,93 hrs ago
-6b3202874a873bc97f0829db,Connected,shivendra.singh@theelefant.ai,2026-12-28T06:32:39Z,2026-12-29T06:12:33Z,48 hrs ago
-6b331d7a64197035bc090ab7,Connected,shivendra.singh@theelefant.ai,2026-12-29T02:39:54Z,2026-12-29T06:38:37Z,48 hrs ago
-6b327fa680bfeb9945c29d32,Connected,shivendra.singh@theelefant.ai,2026-12-28T15:26:30Z,2026-12-29T06:41:41Z,47 hrs ago
-6b2f67a81e61ea1b013556f6,Connected,shivendra.singh@theelefant.ai,2026-12-26T07:07:20Z,2026-12-29T06:52:14Z,47 hrs ago
-6b2cd5fbc53e324a37d79177,Connected,shivendra.singh@theelefant.ai,2026-12-24T08:21:15Z,2026-12-29T07:08:17Z,47 hrs ago
-6b2cb49f3cb3e91890551225,Connected,shivendra.singh@theelefant.ai,2026-12-24T05:58:55Z,2026-12-29T07:10:50Z,47 hrs ago
-6b2ca01e1e3d26efce5bd8bd,Connected,shivendra.singh@theelefant.ai,2026-12-24T04:31:26Z,2026-12-29T07:11:42Z,47 hrs ago
-6b2e30ee6990816a3d986b64,Connected,shivendra.singh@theelefant.ai,2026-12-25T09:01:34Z,2026-12-29T08:19:32Z,46 hrs ago
-6b34b47fe50c17de7d4de4b0,Connected,shivendra.singh@theelefant.ai,2026-12-30T07:36:31Z,2026-12-30T08:13:42Z,22 hrs ago
-6b3494a6254de2a716cb9620,Connected,shivendra.singh@theelefant.ai,2026-12-30T05:20:38Z,2026-12-30T08:39:31Z,22 hrs ago
-6b34be1dc6b40ad4ffbdd578,Connected,shivendra.singh@theelefant.ai,2026-12-30T08:17:33Z,2026-12-30T08:48:28Z,21 hrs ago
-6b34c61bef7f2558d37623b5,Connected,shivendra.singh@theelefant.ai,2026-12-30T08:51:39Z,2026-12-30T09:16:46Z,21 hrs ago
-6b34d3a3c5da426bcbc10bd0,Connected,shivendra.singh@theelefant.ai,2026-12-30T09:49:23Z,2026-12-30T09:52:08Z,20 hrs ago
-6b34ccac3e712cee6bff0e10,Connected,shivendra.singh@theelefant.ai,2026-12-30T09:19:40Z,2026-12-30T10:03:40Z,20 hrs ago
-6b347aca64374e758d7b1ed5,Connected,shivendra.singh@theelefant.ai,2026-12-30T03:30:18Z,2026-12-30T10:10:20Z,20 hrs ago
-6b33ffac24e5c87a2a1d8ae6,Connected,shivendra.singh@theelefant.ai,2026-12-29T18:45:00Z,2026-12-30T10:27:29Z,20 hrs ago
-6b339d438bcfcdc3c71de77a,Connected,shivendra.singh@theelefant.ai,2026-12-29T11:45:07Z,2026-12-30T10:44:24Z,19 hrs ago
-6b34e75fe8397925cd7bbe9f,Connected,shivendra.singh@theelefant.ai,2026-12-30T11:13:35Z,2026-12-30T11:51:38Z,18 hrs ago
-6b2e33aa3c2440942871edec,Connected,tanveer.ahmed@theelefant.ai,2026-12-25T09:13:14Z,2026-12-27T06:53:24Z,95 hrs ago
-6b2f78de492c985e131ff3a0,Connected,tanveer.ahmed@theelefant.ai,2026-12-26T08:20:46Z,2026-12-27T06:58:48Z,95 hrs ago
-6b2f63a0ab8590618e71dfa9,Connected,tanveer.ahmed@theelefant.ai,2026-12-26T06:50:08Z,2026-12-27T07:02:00Z,95 hrs ago
-6b2e43d3cc798f7c03580a07,Connected,tanveer.ahmed@theelefant.ai,2026-12-25T10:22:11Z,2026-12-27T08:37:51Z,94 hrs ago
-6b2e07f26ab708ab9d69f6c3,Connected,tanveer.ahmed@theelefant.ai,2026-12-25T06:06:42Z,2026-12-27T08:46:33Z,93 hrs ago
-6b2d268a32e627bc12c94707,Connected,tanveer.ahmed@theelefant.ai,2026-12-24T14:04:58Z,2026-12-27T11:33:26Z,91 hrs ago
-6b31ef882181b11b48f918a4,Connected,tanveer.ahmed@theelefant.ai,2026-12-28T05:11:36Z,2026-12-28T05:20:43Z,73 hrs ago
-6b2fecd658a80678b459c6e8,Connected,tanveer.ahmed@theelefant.ai,2026-12-26T16:35:34Z,2026-12-28T07:00:56Z,71 hrs ago
-6b2d62f8ed06cca9544e9221,Connected,tanveer.ahmed@theelefant.ai,2026-12-24T18:22:48Z,2026-12-29T06:31:00Z,48 hrs ago
-6b2caa0f30f8d351bef61e2d,Connected,tanveer.ahmed@theelefant.ai,2026-12-24T05:13:51Z,2026-12-29T06:32:21Z,48 hrs ago
-6b2f9f55904b4ab2d7f4f1da,Connected,tanveer.ahmed@theelefant.ai,2026-12-26T11:04:53Z,2026-12-29T09:30:23Z,45 hrs ago
-6b347d5f64374e758d7b212d,Connected,tanveer.ahmed@theelefant.ai,2026-12-30T03:41:19Z,2026-12-30T04:45:15Z,25 hrs ago
-6b347927f2d7d5e861b44778,Connected,tanveer.ahmed@theelefant.ai,2026-12-30T03:23:19Z,2026-12-30T05:43:16Z,24 hrs ago
-6b33a920ab2eea105f11323d,Connected,tanveer.ahmed@theelefant.ai,2026-12-29T12:35:44Z,2026-12-30T06:36:17Z,24 hrs ago
-6b31ef2ceaba0fe51aa10a2e,Connected,tanveer.ahmed@theelefant.ai,2026-12-28T05:10:04Z,2026-12-30T10:33:30Z,20 hrs ago
-6b34bb4c97626044f3648890,Connected,tanveer.ahmed@theelefant.ai,2026-12-30T08:05:32Z,2026-12-30T12:41:51Z,17 hrs ago
+6b363e90b57f413eb8f7f70d,Connected,shivani.gupta@theelefant.ai,2026-12-31T11:37:52Z,,Never called
+6b2fc64a7226ecd3dc217254,Connected,shivani.gupta@theelefant.ai,2026-12-26T13:51:06Z,,Never called
+6b2fd86aa310674e2e1fc2ee,Connected,shivani.gupta@theelefant.ai,2026-12-26T15:08:26Z,2026-12-27T09:32:10Z,100 hrs ago
+6b2e61f33e030bd585f62227,Connected,shivani.gupta@theelefant.ai,2026-12-25T12:30:43Z,2026-12-28T10:21:02Z,75 hrs ago
+6b3108915e481efdc2001877,Connected,shivani.gupta@theelefant.ai,2026-12-27T12:46:09Z,2026-12-28T10:33:24Z,75 hrs ago
+6b3106efc7ab716150d1301e,Connected,shivani.gupta@theelefant.ai,2026-12-27T12:39:11Z,2026-12-28T10:41:03Z,75 hrs ago
+6b3105ea9d18b947a22f56f0,Connected,shivani.gupta@theelefant.ai,2026-12-27T12:34:50Z,2026-12-28T10:44:46Z,75 hrs ago
+6b2fea388fd0a802fab6e62a,Connected,shivani.gupta@theelefant.ai,2026-12-26T16:24:24Z,2026-12-28T12:28:37Z,73 hrs ago
+6b2fe9ec33a1060c1d9ee030,Connected,shivani.gupta@theelefant.ai,2026-12-26T16:23:08Z,2026-12-28T12:31:11Z,73 hrs ago
+6b3130fb9df1dc0c94dff440,Connected,shivani.gupta@theelefant.ai,2026-12-27T15:38:35Z,2026-12-29T10:49:06Z,51 hrs ago
+6b30c14331206fcfb218ee99,Connected,shivani.gupta@theelefant.ai,2026-12-27T07:41:55Z,2026-12-29T11:32:28Z,50 hrs ago
+6b2fe8742c6518073e56d447,Connected,shivani.gupta@theelefant.ai,2026-12-26T16:16:52Z,2026-12-29T11:34:10Z,50 hrs ago
+6b310e0dadd6697eee5ecbd4,Connected,shivani.gupta@theelefant.ai,2026-12-27T13:09:33Z,2026-12-29T12:49:25Z,49 hrs ago
+6b349d48ddad68e42a899512,Connected,shivani.gupta@theelefant.ai,2026-12-30T05:57:28Z,2026-12-30T06:52:48Z,31 hrs ago
+6b34ac575d0003419853f5c0,Connected,shivani.gupta@theelefant.ai,2026-12-30T07:01:43Z,2026-12-30T08:45:53Z,29 hrs ago
+6b312146a46dbdf17903c929,Connected,shivani.gupta@theelefant.ai,2026-12-27T14:31:34Z,2026-12-30T09:35:55Z,28 hrs ago
+6b347c005e4bfcccddbc0069,Connected,shivaram.nimmala@theelefant.ai,2026-12-30T03:35:28Z,2026-12-30T09:00:03Z,29 hrs ago
+6b34728b5ecda0fb67f58c1a,Connected,shivaram.nimmala@theelefant.ai,2026-12-30T02:55:07Z,2026-12-30T09:51:59Z,28 hrs ago
+6b3476596a3dffa888ef008b,Connected,shivaram.nimmala@theelefant.ai,2026-12-30T03:11:21Z,2026-12-30T10:01:28Z,27 hrs ago
+6b33c4b35332e289c96bffbc,Connected,shivaram.nimmala@theelefant.ai,2026-12-29T14:33:23Z,2026-12-30T11:51:46Z,26 hrs ago
+6b2d4569141cf1b54aa6e2e0,Connected,shivendra.singh@theelefant.ai,2026-12-24T16:16:41Z,2026-12-27T09:15:49Z,100 hrs ago
+6b3202874a873bc97f0829db,Connected,shivendra.singh@theelefant.ai,2026-12-28T06:32:39Z,2026-12-29T06:12:33Z,55 hrs ago
+6b331d7a64197035bc090ab7,Connected,shivendra.singh@theelefant.ai,2026-12-29T02:39:54Z,2026-12-29T06:38:37Z,55 hrs ago
+6b327fa680bfeb9945c29d32,Connected,shivendra.singh@theelefant.ai,2026-12-28T15:26:30Z,2026-12-29T06:41:41Z,55 hrs ago
+6b2f67a81e61ea1b013556f6,Connected,shivendra.singh@theelefant.ai,2026-12-26T07:07:20Z,2026-12-29T06:52:14Z,55 hrs ago
+6b2cd5fbc53e324a37d79177,Connected,shivendra.singh@theelefant.ai,2026-12-24T08:21:15Z,2026-12-29T07:08:17Z,54 hrs ago
+6b2cb49f3cb3e91890551225,Connected,shivendra.singh@theelefant.ai,2026-12-24T05:58:55Z,2026-12-29T07:10:50Z,54 hrs ago
+6b2ca01e1e3d26efce5bd8bd,Connected,shivendra.singh@theelefant.ai,2026-12-24T04:31:26Z,2026-12-29T07:11:42Z,54 hrs ago
+6b2e30ee6990816a3d986b64,Connected,shivendra.singh@theelefant.ai,2026-12-25T09:01:34Z,2026-12-29T08:19:32Z,53 hrs ago
+6b34b47fe50c17de7d4de4b0,Connected,shivendra.singh@theelefant.ai,2026-12-30T07:36:31Z,2026-12-30T08:13:42Z,29 hrs ago
+6b3494a6254de2a716cb9620,Connected,shivendra.singh@theelefant.ai,2026-12-30T05:20:38Z,2026-12-30T08:39:31Z,29 hrs ago
+6b34be1dc6b40ad4ffbdd578,Connected,shivendra.singh@theelefant.ai,2026-12-30T08:17:33Z,2026-12-30T08:48:28Z,29 hrs ago
+6b34c61bef7f2558d37623b5,Connected,shivendra.singh@theelefant.ai,2026-12-30T08:51:39Z,2026-12-30T09:16:46Z,28 hrs ago
+6b34d3a3c5da426bcbc10bd0,Connected,shivendra.singh@theelefant.ai,2026-12-30T09:49:23Z,2026-12-30T09:52:08Z,28 hrs ago
+6b34ccac3e712cee6bff0e10,Connected,shivendra.singh@theelefant.ai,2026-12-30T09:19:40Z,2026-12-30T10:03:40Z,27 hrs ago
+6b347aca64374e758d7b1ed5,Connected,shivendra.singh@theelefant.ai,2026-12-30T03:30:18Z,2026-12-30T10:10:20Z,27 hrs ago
+6b33ffac24e5c87a2a1d8ae6,Connected,shivendra.singh@theelefant.ai,2026-12-29T18:45:00Z,2026-12-30T10:27:29Z,27 hrs ago
+6b339d438bcfcdc3c71de77a,Connected,shivendra.singh@theelefant.ai,2026-12-29T11:45:07Z,2026-12-30T10:44:24Z,27 hrs ago
+6b34e75fe8397925cd7bbe9f,Connected,shivendra.singh@theelefant.ai,2026-12-30T11:13:35Z,2026-12-30T11:51:38Z,26 hrs ago
+6b366f2a64fba101db0813b7,Connected,tanveer.ahmed@theelefant.ai,2026-12-31T15:05:14Z,,Never called
+6b2e33aa3c2440942871edec,Connected,tanveer.ahmed@theelefant.ai,2026-12-25T09:13:14Z,2026-12-27T06:53:24Z,103 hrs ago
+6b2f78de492c985e131ff3a0,Connected,tanveer.ahmed@theelefant.ai,2026-12-26T08:20:46Z,2026-12-27T06:58:48Z,103 hrs ago
+6b2f63a0ab8590618e71dfa9,Connected,tanveer.ahmed@theelefant.ai,2026-12-26T06:50:08Z,2026-12-27T07:02:00Z,102 hrs ago
+6b2e43d3cc798f7c03580a07,Connected,tanveer.ahmed@theelefant.ai,2026-12-25T10:22:11Z,2026-12-27T08:37:51Z,101 hrs ago
+6b2e07f26ab708ab9d69f6c3,Connected,tanveer.ahmed@theelefant.ai,2026-12-25T06:06:42Z,2026-12-27T08:46:33Z,101 hrs ago
+6b2d268a32e627bc12c94707,Connected,tanveer.ahmed@theelefant.ai,2026-12-24T14:04:58Z,2026-12-27T11:33:26Z,98 hrs ago
+6b31ef882181b11b48f918a4,Connected,tanveer.ahmed@theelefant.ai,2026-12-28T05:11:36Z,2026-12-28T05:20:43Z,80 hrs ago
+6b2fecd658a80678b459c6e8,Connected,tanveer.ahmed@theelefant.ai,2026-12-26T16:35:34Z,2026-12-28T07:00:56Z,79 hrs ago
+6b2d62f8ed06cca9544e9221,Connected,tanveer.ahmed@theelefant.ai,2026-12-24T18:22:48Z,2026-12-29T06:31:00Z,55 hrs ago
+6b2caa0f30f8d351bef61e2d,Connected,tanveer.ahmed@theelefant.ai,2026-12-24T05:13:51Z,2026-12-29T06:32:21Z,55 hrs ago
+6b2f9f55904b4ab2d7f4f1da,Connected,tanveer.ahmed@theelefant.ai,2026-12-26T11:04:53Z,2026-12-29T09:30:23Z,52 hrs ago
+6b347d5f64374e758d7b212d,Connected,tanveer.ahmed@theelefant.ai,2026-12-30T03:41:19Z,2026-12-30T04:45:15Z,33 hrs ago
+6b347927f2d7d5e861b44778,Connected,tanveer.ahmed@theelefant.ai,2026-12-30T03:23:19Z,2026-12-30T05:43:16Z,32 hrs ago
+6b33a920ab2eea105f11323d,Connected,tanveer.ahmed@theelefant.ai,2026-12-29T12:35:44Z,2026-12-30T06:36:17Z,31 hrs ago
+6b31ef2ceaba0fe51aa10a2e,Connected,tanveer.ahmed@theelefant.ai,2026-12-28T05:10:04Z,2026-12-30T10:33:30Z,27 hrs ago
+6b34bb4c97626044f3648890,Connected,tanveer.ahmed@theelefant.ai,2026-12-30T08:05:32Z,2026-12-30T12:41:51Z,25 hrs ago
 6b2e2841d0150791ea84286b,Connected,vikas.poonia@theelefant.ai,2026-12-25T08:24:33Z,,Never called
-6b2ff78163061c94299d29a7,Connected,vivek.sah@theelefant.ai,2026-12-26T17:21:05Z,2026-12-27T07:50:49Z,94 hrs ago
-6b2fd3f6bb789d3d9d6a6103,Connected,vivek.sah@theelefant.ai,2026-12-26T14:49:26Z,2026-12-27T13:47:53Z,88 hrs ago
-6b31f45b66cdda4f72f6e619,Connected,vivek.sah@theelefant.ai,2026-12-28T05:32:11Z,2026-12-28T12:13:32Z,66 hrs ago
-6b3230f362b8e3ca2e666011,Connected,vivek.sah@theelefant.ai,2026-12-28T09:50:43Z,2026-12-28T14:09:29Z,64 hrs ago
-6b34c561e8334dccacb4f3a1,Connected,vivek.sah@theelefant.ai,2026-12-30T08:48:33Z,2026-12-30T12:39:27Z,18 hrs ago
-6b2f78f0eb2ae4859cea76c8,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:21:04Z,,Never called
+6b2ff78163061c94299d29a7,Connected,vivek.sah@theelefant.ai,2026-12-26T17:21:05Z,2026-12-27T07:50:49Z,102 hrs ago
+6b2fd3f6bb789d3d9d6a6103,Connected,vivek.sah@theelefant.ai,2026-12-26T14:49:26Z,2026-12-27T13:47:53Z,96 hrs ago
+6b31f45b66cdda4f72f6e619,Connected,vivek.sah@theelefant.ai,2026-12-28T05:32:11Z,2026-12-28T12:13:32Z,73 hrs ago
+6b3230f362b8e3ca2e666011,Connected,vivek.sah@theelefant.ai,2026-12-28T09:50:43Z,2026-12-28T14:09:29Z,71 hrs ago
+6b34c561e8334dccacb4f3a1,Connected,vivek.sah@theelefant.ai,2026-12-30T08:48:33Z,2026-12-30T12:39:27Z,25 hrs ago
 6b2f78d59709d1fb6eb7ec1d,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:20:37Z,,Never called
+6b2f791f6c38312016ff3a70,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:21:51Z,,Never called
+6b2f78f0eb2ae4859cea76c8,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:21:04Z,,Never called
 6b2f79061ef315eb03cb4d9a,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:21:26Z,,Never called
 6b2f78b9dad1b8f88eb97151,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:20:09Z,,Never called
-6b2f791f6c38312016ff3a70,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:21:51Z,,Never called
-6b2d1354b3e93d17bb2e5463,Connected,yuvraj.singh@theelefant.ai,2026-12-24T12:43:00Z,2026-12-25T06:56:05Z,143 hrs ago
-6b2f78201ca0d34f2c28a9cc,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:17:36Z,2026-12-26T08:49:00Z,117 hrs ago
-6b2f783bfa4e9bc839d05c79,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:18:03Z,2026-12-26T08:50:00Z,117 hrs ago
-6b2f785cb10f600690c3cffb,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:18:36Z,2026-12-26T08:51:52Z,117 hrs ago
-6b2f78753530f58f12f9c3a6,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:19:01Z,2026-12-26T08:56:18Z,117 hrs ago
-6b2f788d006c0b449b4b4924,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:19:25Z,2026-12-26T09:09:51Z,117 hrs ago
-6b30a9f2b660dd19def9c740,Connected,yuvraj.singh@theelefant.ai,2026-12-27T06:02:26Z,2026-12-27T07:06:26Z,95 hrs ago
-6b32066d960460030deb4085,Connected,yuvraj.singh@theelefant.ai,2026-12-28T06:49:17Z,2026-12-28T07:27:57Z,71 hrs ago
-6b32313294ee7c53d51b0ce5,Connected,yuvraj.singh@theelefant.ai,2026-12-28T09:51:46Z,2026-12-28T09:51:59Z,68 hrs ago
-6b3237a49e97b6f11d22df3c,Connected,yuvraj.singh@theelefant.ai,2026-12-28T10:19:16Z,2026-12-28T12:06:18Z,66 hrs ago
-6b346cfd48386c0865e4a9ea,Connected,yuvraj.singh@theelefant.ai,2026-12-30T02:31:25Z,2026-12-30T06:56:28Z,23 hrs ago
-6b34d9d766799198ea945a85,Connected,yuvraj.singh@theelefant.ai,2026-12-30T10:15:51Z,2026-12-30T10:31:20Z,20 hrs ago
-6b341f087e59c8f937b80ca5,Connected,yuvraj.singh@theelefant.ai,2026-12-29T20:58:48Z,2026-12-30T13:17:30Z,17 hrs ago
-6b2f7146a5fc9a494072afde,Interested,apurva.joshi@theelefant.ai,2026-12-26T07:48:22Z,2026-12-29T06:34:17Z,48 hrs ago
-6b34829a65bc79424200f937,Interested,apurva.joshi@theelefant.ai,2026-12-30T04:03:38Z,2026-12-30T06:03:33Z,24 hrs ago
-6b3477e5d2731c33b32fbc15,Interested,apurva.joshi@theelefant.ai,2026-12-30T03:17:57Z,2026-12-30T06:09:29Z,24 hrs ago
-6b34821ff7349eeb7783409c,Interested,Chhaya.patel@theelefant.ai,2026-12-30T04:01:35Z,2026-12-30T13:30:01Z,17 hrs ago
-6b346d878215628c3df9bfef,Interested,Chhaya.patel@theelefant.ai,2026-12-30T02:33:43Z,2026-12-30T13:37:59Z,17 hrs ago
-6b34bf353d52d1a0e3c2c75e,Interested,darshan.k@theelefant.ai,2026-12-30T08:22:13Z,2026-12-30T08:59:33Z,21 hrs ago
-6b2fa4a9917170e2d75dccd3,Interested,honey.talreja@theelefant.ai,2026-12-26T11:27:37Z,2026-12-27T05:23:34Z,97 hrs ago
-6b2faee7c859ed33c3759303,Interested,honey.talreja@theelefant.ai,2026-12-26T12:11:19Z,2026-12-28T08:37:10Z,70 hrs ago
-6b2f881740f184bb9fbf1cbb,Interested,jivesh.harde@theelefant.ai,2026-12-26T09:25:43Z,2026-12-29T11:57:45Z,42 hrs ago
+6b2d1354b3e93d17bb2e5463,Connected,yuvraj.singh@theelefant.ai,2026-12-24T12:43:00Z,2026-12-25T06:56:05Z,151 hrs ago
+6b2f78201ca0d34f2c28a9cc,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:17:36Z,2026-12-26T08:49:00Z,125 hrs ago
+6b2f783bfa4e9bc839d05c79,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:18:03Z,2026-12-26T08:50:00Z,125 hrs ago
+6b2f785cb10f600690c3cffb,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:18:36Z,2026-12-26T08:51:52Z,125 hrs ago
+6b2f78753530f58f12f9c3a6,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:19:01Z,2026-12-26T08:56:18Z,125 hrs ago
+6b2f788d006c0b449b4b4924,Connected,yuvraj.singh@theelefant.ai,2026-12-26T08:19:25Z,2026-12-26T09:09:51Z,124 hrs ago
+6b30a9f2b660dd19def9c740,Connected,yuvraj.singh@theelefant.ai,2026-12-27T06:02:26Z,2026-12-27T07:06:26Z,102 hrs ago
+6b32066d960460030deb4085,Connected,yuvraj.singh@theelefant.ai,2026-12-28T06:49:17Z,2026-12-28T07:27:57Z,78 hrs ago
+6b32313294ee7c53d51b0ce5,Connected,yuvraj.singh@theelefant.ai,2026-12-28T09:51:46Z,2026-12-28T09:51:59Z,76 hrs ago
+6b3237a49e97b6f11d22df3c,Connected,yuvraj.singh@theelefant.ai,2026-12-28T10:19:16Z,2026-12-28T12:06:18Z,73 hrs ago
+6b346cfd48386c0865e4a9ea,Connected,yuvraj.singh@theelefant.ai,2026-12-30T02:31:25Z,2026-12-30T06:56:28Z,31 hrs ago
+6b34d9d766799198ea945a85,Connected,yuvraj.singh@theelefant.ai,2026-12-30T10:15:51Z,2026-12-30T10:31:20Z,27 hrs ago
+6b341f087e59c8f937b80ca5,Connected,yuvraj.singh@theelefant.ai,2026-12-29T20:58:48Z,2026-12-30T13:17:30Z,24 hrs ago
+6b2f7146a5fc9a494072afde,Interested,apurva.joshi@theelefant.ai,2026-12-26T07:48:22Z,2026-12-29T06:34:17Z,55 hrs ago
+6b34829a65bc79424200f937,Interested,apurva.joshi@theelefant.ai,2026-12-30T04:03:38Z,2026-12-30T06:03:33Z,31 hrs ago
+6b3477e5d2731c33b32fbc15,Interested,apurva.joshi@theelefant.ai,2026-12-30T03:17:57Z,2026-12-30T06:09:29Z,31 hrs ago
+6b34821ff7349eeb7783409c,Interested,Chhaya.patel@theelefant.ai,2026-12-30T04:01:35Z,2026-12-30T13:30:01Z,24 hrs ago
+6b34bf353d52d1a0e3c2c75e,Interested,darshan.k@theelefant.ai,2026-12-30T08:22:13Z,2026-12-30T08:59:33Z,29 hrs ago
+6b2fa4a9917170e2d75dccd3,Interested,honey.talreja@theelefant.ai,2026-12-26T11:27:37Z,2026-12-27T05:23:34Z,104 hrs ago
+6b2faee7c859ed33c3759303,Interested,honey.talreja@theelefant.ai,2026-12-26T12:11:19Z,2026-12-28T08:37:10Z,77 hrs ago
+6b3677ba2c2244ab46592800,Interested,jivesh.harde@theelefant.ai,2026-12-31T15:41:46Z,,Never called
+6b2f881740f184bb9fbf1cbb,Interested,jivesh.harde@theelefant.ai,2026-12-26T09:25:43Z,2026-12-29T11:57:45Z,50 hrs ago
 6b34e6d7ee9a669856b96712,Interested,kasturi.chowdhury@theelefant.ai,2026-12-30T11:11:19Z,,Never called
-6b31c8e3d4d887c7110dec01,Interested,kasturi.chowdhury@theelefant.ai,2026-12-28T02:26:43Z,2026-12-28T07:08:42Z,71 hrs ago
-6b3211126a758922715438d2,Interested,kasturi.chowdhury@theelefant.ai,2026-12-28T07:34:42Z,2026-12-28T07:40:19Z,70 hrs ago
-6b2f966e28af3635033126ea,Interested,kasturi.chowdhury@theelefant.ai,2026-12-26T10:26:54Z,2026-12-28T08:02:23Z,70 hrs ago
-6b2d1d1377a4076ef6155e0a,Interested,kasturi.chowdhury@theelefant.ai,2026-12-24T13:24:35Z,2026-12-28T08:06:42Z,70 hrs ago
-6b2f72a5fcd01f9f7a49f288,Interested,kasturi.chowdhury@theelefant.ai,2026-12-26T07:54:13Z,2026-12-28T10:14:22Z,68 hrs ago
-6b30f08072f26546b688a38d,Interested,kasturi.chowdhury@theelefant.ai,2026-12-27T11:03:28Z,2026-12-28T11:30:13Z,67 hrs ago
-6b310656c9b8e1a5be808e16,Interested,kasturi.chowdhury@theelefant.ai,2026-12-27T12:36:38Z,2026-12-29T08:04:04Z,46 hrs ago
-6b3340a9a8b763bd6d7802d0,Interested,kasturi.chowdhury@theelefant.ai,2026-12-29T05:10:01Z,2026-12-29T12:40:48Z,41 hrs ago
-6b32686d8bc30db197684a31,Interested,kasturi.chowdhury@theelefant.ai,2026-12-28T13:47:25Z,2026-12-29T13:07:46Z,41 hrs ago
-6b338474d6e3b229ec0efe46,Interested,kasturi.chowdhury@theelefant.ai,2026-12-29T09:59:16Z,2026-12-29T14:31:29Z,40 hrs ago
-6b33befb54067094e18d6b86,Interested,kasturi.chowdhury@theelefant.ai,2026-12-29T14:08:59Z,2026-12-29T16:59:34Z,37 hrs ago
-6b347e09d2844303a45ddbd6,Interested,kasturi.chowdhury@theelefant.ai,2026-12-30T03:44:09Z,2026-12-30T08:56:52Z,21 hrs ago
-6b2fc447bac52e0abd39d25b,Interested,kasturi.chowdhury@theelefant.ai,2026-12-26T13:42:31Z,2026-12-30T09:15:41Z,21 hrs ago
-6b3486758476154ca23c6b62,Interested,kasturi.chowdhury@theelefant.ai,2026-12-30T04:20:05Z,2026-12-30T12:54:22Z,17 hrs ago
-6b3502708c050ef5f98db9cd,Interested,kasturi.chowdhury@theelefant.ai,2026-12-30T13:09:04Z,2026-12-30T14:20:43Z,16 hrs ago
-6b34917b3fe07e77a5d7a4a2,Interested,neeru.yadav@theelefant.ai,2026-12-30T05:07:07Z,2026-12-30T05:41:14Z,24 hrs ago
-6b335272aac5a0a0deaafb76,Interested,neeru.yadav@theelefant.ai,2026-12-29T06:25:54Z,2026-12-30T12:45:31Z,17 hrs ago
-6b2f77b1247ba87824866698,Interested,neeru.yadav@theelefant.ai,2026-12-26T08:15:45Z,2026-12-30T12:46:03Z,17 hrs ago
-6b2e63ba71d6f68c30690b61,Interested,neeru.yadav@theelefant.ai,2026-12-25T12:38:18Z,2026-12-30T12:49:50Z,17 hrs ago
-6b2f5922032470cb51bb53d2,Interested,neeru.yadav@theelefant.ai,2026-12-26T06:05:22Z,2026-12-30T14:03:05Z,16 hrs ago
-6b30fa8bde037815e2917fb9,Interested,prerak.bhavsar@theelefant.ai,2026-12-27T11:46:19Z,2026-12-28T06:49:58Z,71 hrs ago
-6b32158c22a0a985e6ed202a,Interested,prerak.bhavsar@theelefant.ai,2026-12-28T07:53:48Z,2026-12-29T13:06:45Z,41 hrs ago
-6b2f702662e09ae0eca19f87,Interested,prerak.bhavsar@theelefant.ai,2026-12-26T07:43:34Z,2026-12-29T13:23:55Z,41 hrs ago
-6b3271ad71935d813e08461a,Interested,prerak.bhavsar@theelefant.ai,2026-12-28T14:26:53Z,2026-12-29T14:19:23Z,40 hrs ago
-6b2f836d6adb9e608639c493,Interested,prerak.bhavsar@theelefant.ai,2026-12-26T09:05:49Z,2026-12-30T06:01:51Z,24 hrs ago
-6b34a9994a6531bf4384798f,Interested,prerak.bhavsar@theelefant.ai,2026-12-30T06:50:01Z,2026-12-30T08:05:14Z,22 hrs ago
-6b32ddfe8548e4554e506ffb,Interested,prerak.bhavsar@theelefant.ai,2026-12-28T22:09:02Z,2026-12-30T12:40:22Z,17 hrs ago
-6b34711a639a35795d4d03f8,Interested,preyashi.roy@theelefant.ai,2026-12-30T02:48:58Z,2026-12-30T14:02:22Z,16 hrs ago
-6b2ce3a6d0951e573bef9254,Interested,preyashi.roy@theelefant.ai,2026-12-24T09:19:34Z,2026-12-30T14:18:19Z,16 hrs ago
-6b316e39eb34282ee06707b7,Interested,shivani.gupta@theelefant.ai,2026-12-27T19:59:53Z,2026-12-30T13:16:02Z,17 hrs ago
-6b313c39378341bfa013d7c9,Interested,shivani.gupta@theelefant.ai,2026-12-27T16:26:33Z,2026-12-30T13:17:25Z,17 hrs ago
-6b2fdd4034fc64a85586548b,Interested,shivani.gupta@theelefant.ai,2026-12-26T15:29:04Z,2026-12-30T13:19:30Z,17 hrs ago
-6b346f06ee84f25f828673a7,Interested,shivani.gupta@theelefant.ai,2026-12-30T02:40:06Z,2026-12-30T14:31:32Z,16 hrs ago
-6b2ca3a9ea60d42bc7041ec9,Interested,shivaram.nimmala@theelefant.ai,2026-12-24T04:46:33Z,2026-12-27T08:56:46Z,93 hrs ago
-6b2e1815ad99223245f7a831,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T07:15:33Z,2026-12-29T10:11:37Z,44 hrs ago
-6b2e2b1834a0aa1f6faa742b,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T08:36:40Z,2026-12-29T10:12:59Z,44 hrs ago
-6b2e3beb2433d8e240be7bd9,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T09:48:27Z,2026-12-29T10:16:49Z,44 hrs ago
-6b2e518e6b933bff60044c1a,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T11:20:46Z,2026-12-29T10:22:25Z,44 hrs ago
-6b2e53e979eb968a9b8cad15,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T11:30:49Z,2026-12-29T10:23:32Z,44 hrs ago
-6b2e58e5f54bd2df75f2ca69,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T11:52:05Z,2026-12-29T10:25:24Z,44 hrs ago
-6b2e5a8dcfdb4e476c986008,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T11:59:09Z,2026-12-29T10:26:57Z,44 hrs ago
-6b2e768b076931e1d5f13748,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T13:58:35Z,2026-12-29T10:30:32Z,44 hrs ago
-6b2e7ec4c69ed487554242ba,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T14:33:40Z,2026-12-29T10:31:10Z,44 hrs ago
-6b2e801bb1d346925bac2f65,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T14:39:23Z,2026-12-29T10:35:33Z,44 hrs ago
-6b2e2d02d335a186e33ddd37,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T08:44:50Z,2026-12-29T12:33:47Z,42 hrs ago
-6b2e8341050e4ef70ee34e8d,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T14:52:49Z,2026-12-30T12:21:18Z,18 hrs ago
-6b2df9efa1d59a567ad74158,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T05:06:55Z,2026-12-30T12:24:32Z,18 hrs ago
+6b3635c11ed0dd4ada2bc2cb,Interested,kasturi.chowdhury@theelefant.ai,2026-12-31T11:00:17Z,,Never called
+6b31c8e3d4d887c7110dec01,Interested,kasturi.chowdhury@theelefant.ai,2026-12-28T02:26:43Z,2026-12-28T07:08:42Z,78 hrs ago
+6b3211126a758922715438d2,Interested,kasturi.chowdhury@theelefant.ai,2026-12-28T07:34:42Z,2026-12-28T07:40:19Z,78 hrs ago
+6b2f966e28af3635033126ea,Interested,kasturi.chowdhury@theelefant.ai,2026-12-26T10:26:54Z,2026-12-28T08:02:23Z,77 hrs ago
+6b2d1d1377a4076ef6155e0a,Interested,kasturi.chowdhury@theelefant.ai,2026-12-24T13:24:35Z,2026-12-28T08:06:42Z,77 hrs ago
+6b2f72a5fcd01f9f7a49f288,Interested,kasturi.chowdhury@theelefant.ai,2026-12-26T07:54:13Z,2026-12-28T10:14:22Z,75 hrs ago
+6b310656c9b8e1a5be808e16,Interested,kasturi.chowdhury@theelefant.ai,2026-12-27T12:36:38Z,2026-12-29T08:04:04Z,53 hrs ago
+6b3340a9a8b763bd6d7802d0,Interested,kasturi.chowdhury@theelefant.ai,2026-12-29T05:10:01Z,2026-12-29T12:40:48Z,49 hrs ago
+6b32686d8bc30db197684a31,Interested,kasturi.chowdhury@theelefant.ai,2026-12-28T13:47:25Z,2026-12-29T13:07:46Z,48 hrs ago
+6b338474d6e3b229ec0efe46,Interested,kasturi.chowdhury@theelefant.ai,2026-12-29T09:59:16Z,2026-12-29T14:31:29Z,47 hrs ago
+6b33befb54067094e18d6b86,Interested,kasturi.chowdhury@theelefant.ai,2026-12-29T14:08:59Z,2026-12-29T16:59:34Z,45 hrs ago
+6b347e09d2844303a45ddbd6,Interested,kasturi.chowdhury@theelefant.ai,2026-12-30T03:44:09Z,2026-12-30T08:56:52Z,29 hrs ago
+6b2fc447bac52e0abd39d25b,Interested,kasturi.chowdhury@theelefant.ai,2026-12-26T13:42:31Z,2026-12-30T09:15:41Z,28 hrs ago
+6b3486758476154ca23c6b62,Interested,kasturi.chowdhury@theelefant.ai,2026-12-30T04:20:05Z,2026-12-30T12:54:22Z,25 hrs ago
+6b34917b3fe07e77a5d7a4a2,Interested,neeru.yadav@theelefant.ai,2026-12-30T05:07:07Z,2026-12-30T05:41:14Z,32 hrs ago
+6b335272aac5a0a0deaafb76,Interested,neeru.yadav@theelefant.ai,2026-12-29T06:25:54Z,2026-12-30T12:45:31Z,25 hrs ago
+6b2f77b1247ba87824866698,Interested,neeru.yadav@theelefant.ai,2026-12-26T08:15:45Z,2026-12-30T12:46:03Z,25 hrs ago
+6b2e63ba71d6f68c30690b61,Interested,neeru.yadav@theelefant.ai,2026-12-25T12:38:18Z,2026-12-30T12:49:50Z,25 hrs ago
+6b2f5922032470cb51bb53d2,Interested,neeru.yadav@theelefant.ai,2026-12-26T06:05:22Z,2026-12-30T14:03:05Z,23 hrs ago
+6b36898f9742211309701129,Interested,prerak.bhavsar@theelefant.ai,2026-12-31T16:57:51Z,,Never called
+6b32158c22a0a985e6ed202a,Interested,prerak.bhavsar@theelefant.ai,2026-12-28T07:53:48Z,2026-12-29T13:06:45Z,48 hrs ago
+6b2f702662e09ae0eca19f87,Interested,prerak.bhavsar@theelefant.ai,2026-12-26T07:43:34Z,2026-12-29T13:23:55Z,48 hrs ago
+6b3271ad71935d813e08461a,Interested,prerak.bhavsar@theelefant.ai,2026-12-28T14:26:53Z,2026-12-29T14:19:23Z,47 hrs ago
+6b2f836d6adb9e608639c493,Interested,prerak.bhavsar@theelefant.ai,2026-12-26T09:05:49Z,2026-12-30T06:01:51Z,31 hrs ago
+6b32ddfe8548e4554e506ffb,Interested,prerak.bhavsar@theelefant.ai,2026-12-28T22:09:02Z,2026-12-30T12:40:22Z,25 hrs ago
+6b2fdd4034fc64a85586548b,Interested,shivani.gupta@theelefant.ai,2026-12-26T15:29:04Z,2026-12-30T13:19:30Z,24 hrs ago
+6b346f06ee84f25f828673a7,Interested,shivani.gupta@theelefant.ai,2026-12-30T02:40:06Z,2026-12-30T14:31:32Z,23 hrs ago
+6b2ca3a9ea60d42bc7041ec9,Interested,shivaram.nimmala@theelefant.ai,2026-12-24T04:46:33Z,2026-12-27T08:56:46Z,101 hrs ago
+6b2e1815ad99223245f7a831,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T07:15:33Z,2026-12-29T10:11:37Z,51 hrs ago
+6b2e2b1834a0aa1f6faa742b,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T08:36:40Z,2026-12-29T10:12:59Z,51 hrs ago
+6b2e3beb2433d8e240be7bd9,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T09:48:27Z,2026-12-29T10:16:49Z,51 hrs ago
+6b2e518e6b933bff60044c1a,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T11:20:46Z,2026-12-29T10:22:25Z,51 hrs ago
+6b2e53e979eb968a9b8cad15,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T11:30:49Z,2026-12-29T10:23:32Z,51 hrs ago
+6b2e58e5f54bd2df75f2ca69,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T11:52:05Z,2026-12-29T10:25:24Z,51 hrs ago
+6b2e5a8dcfdb4e476c986008,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T11:59:09Z,2026-12-29T10:26:57Z,51 hrs ago
+6b2e768b076931e1d5f13748,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T13:58:35Z,2026-12-29T10:30:32Z,51 hrs ago
+6b2e7ec4c69ed487554242ba,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T14:33:40Z,2026-12-29T10:31:10Z,51 hrs ago
+6b2e801bb1d346925bac2f65,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T14:39:23Z,2026-12-29T10:35:33Z,51 hrs ago
+6b2e2d02d335a186e33ddd37,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T08:44:50Z,2026-12-29T12:33:47Z,49 hrs ago
+6b2e8341050e4ef70ee34e8d,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T14:52:49Z,2026-12-30T12:21:18Z,25 hrs ago
+6b2df9efa1d59a567ad74158,Interested,shivaram.nimmala@theelefant.ai,2026-12-25T05:06:55Z,2026-12-30T12:24:32Z,25 hrs ago
 6b30e32e956d42d280920a7d,Interested,shivendra.singh@theelefant.ai,2026-12-27T10:06:38Z,,Never called
-6b2e4d95cb7a149becc816d0,Interested,shivendra.singh@theelefant.ai,2026-12-25T11:03:49Z,2026-12-28T13:06:14Z,65 hrs ago
-6b3128078da7d4a1326cd039,Interested,shivendra.singh@theelefant.ai,2026-12-27T15:00:23Z,2026-12-29T06:20:51Z,48 hrs ago
-6b2e9ce412b24c9bec961ed0,Interested,shivendra.singh@theelefant.ai,2026-12-25T16:42:12Z,2026-12-29T13:34:00Z,41 hrs ago
-6b348fc6abc248ea6c25fbc9,Interested,shivendra.singh@theelefant.ai,2026-12-30T04:59:50Z,2026-12-30T08:41:32Z,21 hrs ago
-6b34fc4b724356a57eb5fdf4,Interested,shivendra.singh@theelefant.ai,2026-12-30T12:42:51Z,2026-12-30T12:52:22Z,17 hrs ago
-6b2e4bae79eb968a9b8ca8a2,Interested,tanveer.ahmed@theelefant.ai,2026-12-25T10:55:42Z,2026-12-27T12:31:09Z,90 hrs ago
-6b321ec0e87407fc68cd035b,Interested,tanveer.ahmed@theelefant.ai,2026-12-28T08:33:04Z,2026-12-30T05:57:25Z,24 hrs ago
-6b2e7575f4ae4937aaf389da,Interested,tanveer.ahmed@theelefant.ai,2026-12-25T13:53:57Z,2026-12-30T10:35:55Z,20 hrs ago
-6b2e2dbbbdbc9763f8f0d16d,Interested,vivek.sah@theelefant.ai,2026-12-25T08:47:55Z,2026-12-27T10:33:16Z,92 hrs ago
-6b2f4107ac7fc6934973a018,Interested,vivek.sah@theelefant.ai,2026-12-26T04:22:31Z,2026-12-28T07:40:18Z,70 hrs ago
-6b324c795073a5cbb8fbeb34,Interested,vivek.sah@theelefant.ai,2026-12-28T11:48:09Z,2026-12-28T11:56:50Z,66 hrs ago
-6b3499f691dec66153923717,Interested,vivek.sah@theelefant.ai,2026-12-30T05:43:18Z,2026-12-30T06:21:24Z,24 hrs ago
-6b34b322cd6dd825a82098ca,Interested,vivek.sah@theelefant.ai,2026-12-30T07:30:42Z,2026-12-30T13:04:09Z,17 hrs ago
-6b34e3aff161734688f2d386,Interested,vivek.sah@theelefant.ai,2026-12-30T10:57:51Z,2026-12-30T14:10:42Z,16 hrs ago
-6b2e9dcb1485649cb087594b,Interested,yuvraj.singh@theelefant.ai,2026-12-25T16:46:03Z,2026-12-29T05:54:35Z,48 hrs ago
-6b3485baefe301f9a414b04f,Interested,yuvraj.singh@theelefant.ai,2026-12-30T04:16:58Z,2026-12-30T05:57:28Z,24 hrs ago
-6b322235c8e7cf9ca2445203,Interested,yuvraj.singh@theelefant.ai,2026-12-28T08:47:49Z,2026-12-30T08:46:18Z,21 hrs ago
-6b310b0628af74212401cac0,Interested,yuvraj.singh@theelefant.ai,2026-12-27T12:56:38Z,2026-12-30T08:55:24Z,21 hrs ago
-6b30dba1efd6e6b7d3fb2616,Interested,yuvraj.singh@theelefant.ai,2026-12-27T09:34:25Z,2026-12-30T08:56:34Z,21 hrs ago
-6b2f6c6653a5b58a3fdba63f,Interested,yuvraj.singh@theelefant.ai,2026-12-26T07:27:34Z,2026-12-30T08:59:01Z,21 hrs ago
-6b34d3c413cbcfde7bcf519b,Interested,yuvraj.singh@theelefant.ai,2026-12-30T09:49:56Z,2026-12-30T10:02:21Z,20 hrs ago
-6b34720848386c0865e4abb4,Interested,yuvraj.singh@theelefant.ai,2026-12-30T02:52:56Z,2026-12-30T12:37:41Z,18 hrs ago
-6b3220ec39b282ab8da0d918,Interested,yuvraj.singh@theelefant.ai,2026-12-28T08:42:20Z,2026-12-30T12:38:31Z,18 hrs ago
-6b321e5119704f9fa05d2648,Interested,yuvraj.singh@theelefant.ai,2026-12-28T08:31:13Z,2026-12-30T12:39:08Z,18 hrs ago
-6b2fc4b2963318a5de21b18d,Paise Dega,jivesh.harde@theelefant.ai,2026-12-26T13:44:18Z,2026-12-28T11:55:08Z,66 hrs ago
-6b3486bc81b51f9a97786f84,Paise Dega,jivesh.harde@theelefant.ai,2026-12-30T04:21:16Z,2026-12-30T14:24:43Z,16 hrs ago
-6b2e2365300b86a4757a3bb8,Paise Dega,kasturi.chowdhury@theelefant.ai,2026-12-25T08:03:49Z,2026-12-27T08:19:46Z,94 hrs ago
-6b34ac8a2eb7d5114f98d906,Paise Dega,neeru.yadav@theelefant.ai,2026-12-30T07:02:34Z,2026-12-30T13:59:00Z,16 hrs ago
-6b2e5b096cf5443f34d5dd16,Paise Dega,nonserviceableleads@elefant.com,2026-12-25T12:01:13Z,2026-12-25T12:07:08Z,138 hrs ago
-6b2e46afce0c3c329e93b7f5,Paise Dega,shivaram.nimmala@theelefant.ai,2026-12-25T10:34:23Z,2026-12-29T10:20:11Z,44 hrs ago
-6b2fad5d122603676c5ab261,Paise Dega,shivendra.singh@theelefant.ai,2026-12-26T12:04:45Z,2026-12-29T13:40:16Z,40 hrs ago
+6b2e4d95cb7a149becc816d0,Interested,shivendra.singh@theelefant.ai,2026-12-25T11:03:49Z,2026-12-28T13:06:14Z,72 hrs ago
+6b3128078da7d4a1326cd039,Interested,shivendra.singh@theelefant.ai,2026-12-27T15:00:23Z,2026-12-29T06:20:51Z,55 hrs ago
+6b2e9ce412b24c9bec961ed0,Interested,shivendra.singh@theelefant.ai,2026-12-25T16:42:12Z,2026-12-29T13:34:00Z,48 hrs ago
+6b348fc6abc248ea6c25fbc9,Interested,shivendra.singh@theelefant.ai,2026-12-30T04:59:50Z,2026-12-30T08:41:32Z,29 hrs ago
+6b34fc4b724356a57eb5fdf4,Interested,shivendra.singh@theelefant.ai,2026-12-30T12:42:51Z,2026-12-30T12:52:22Z,25 hrs ago
+6b2e4bae79eb968a9b8ca8a2,Interested,tanveer.ahmed@theelefant.ai,2026-12-25T10:55:42Z,2026-12-27T12:31:09Z,97 hrs ago
+6b321ec0e87407fc68cd035b,Interested,tanveer.ahmed@theelefant.ai,2026-12-28T08:33:04Z,2026-12-30T05:57:25Z,32 hrs ago
+6b2e7575f4ae4937aaf389da,Interested,tanveer.ahmed@theelefant.ai,2026-12-25T13:53:57Z,2026-12-30T10:35:55Z,27 hrs ago
+6b2e2dbbbdbc9763f8f0d16d,Interested,vivek.sah@theelefant.ai,2026-12-25T08:47:55Z,2026-12-27T10:33:16Z,99 hrs ago
+6b2f4107ac7fc6934973a018,Interested,vivek.sah@theelefant.ai,2026-12-26T04:22:31Z,2026-12-28T07:40:18Z,78 hrs ago
+6b324c795073a5cbb8fbeb34,Interested,vivek.sah@theelefant.ai,2026-12-28T11:48:09Z,2026-12-28T11:56:50Z,74 hrs ago
+6b3499f691dec66153923717,Interested,vivek.sah@theelefant.ai,2026-12-30T05:43:18Z,2026-12-30T06:21:24Z,31 hrs ago
+6b34b322cd6dd825a82098ca,Interested,vivek.sah@theelefant.ai,2026-12-30T07:30:42Z,2026-12-30T13:04:09Z,24 hrs ago
+6b34e3aff161734688f2d386,Interested,vivek.sah@theelefant.ai,2026-12-30T10:57:51Z,2026-12-30T14:10:42Z,23 hrs ago
+6b2e9dcb1485649cb087594b,Interested,yuvraj.singh@theelefant.ai,2026-12-25T16:46:03Z,2026-12-29T05:54:35Z,56 hrs ago
+6b2fc4b2963318a5de21b18d,Paise Dega,jivesh.harde@theelefant.ai,2026-12-26T13:44:18Z,2026-12-28T11:55:08Z,74 hrs ago
+6b2e2365300b86a4757a3bb8,Paise Dega,kasturi.chowdhury@theelefant.ai,2026-12-25T08:03:49Z,2026-12-27T08:19:46Z,101 hrs ago
+6b34ac8a2eb7d5114f98d906,Paise Dega,neeru.yadav@theelefant.ai,2026-12-30T07:02:34Z,2026-12-30T13:59:00Z,24 hrs ago
+6b2e5b096cf5443f34d5dd16,Paise Dega,nonserviceableleads@elefant.com,2026-12-25T12:01:13Z,2026-12-25T12:07:08Z,145 hrs ago
+6b2e46afce0c3c329e93b7f5,Paise Dega,shivaram.nimmala@theelefant.ai,2026-12-25T10:34:23Z,2026-12-29T10:20:11Z,51 hrs ago
+6b2fad5d122603676c5ab261,Paise Dega,shivendra.singh@theelefant.ai,2026-12-26T12:04:45Z,2026-12-29T13:40:16Z,48 hrs ago
 6b361ed93999ceaa264caba2,Paise Dega,vivek.sah@theelefant.ai,2026-12-31T09:22:33Z,,Never called
-6b2e11173b43a1b4fb711168,Paise Dega,vivek.sah@theelefant.ai,2026-12-25T06:45:43Z,2026-12-30T06:12:46Z,24 hrs ago
-6b34faf184c64192fed95ace,Paise Dega,vivek.sah@theelefant.ai,2026-12-30T12:37:05Z,2026-12-30T12:46:46Z,17 hrs ago
-6b325ee84efc7766f3b32d05,Paise Dega,yuvraj.singh@theelefant.ai,2026-12-28T13:06:48Z,2026-12-29T06:13:58Z,48 hrs ago
+6b2e11173b43a1b4fb711168,Paise Dega,vivek.sah@theelefant.ai,2026-12-25T06:45:43Z,2026-12-30T06:12:46Z,31 hrs ago
+6b34faf184c64192fed95ace,Paise Dega,vivek.sah@theelefant.ai,2026-12-30T12:37:05Z,2026-12-30T12:46:46Z,25 hrs ago
+6b325ee84efc7766f3b32d05,Paise Dega,yuvraj.singh@theelefant.ai,2026-12-28T13:06:48Z,2026-12-29T06:13:58Z,55 hrs ago
