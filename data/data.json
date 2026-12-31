@@ -64134,12 +64134,16 @@
         "count": 1
       },
       "Honey Talreja": {
-        "revenue": 34000,
-        "count": 3
+        "revenue": 22000,
+        "count": 2
       },
       "Tanveer Ahmed": {
         "revenue": 35000,
         "count": 3
+      },
+      "Rani Singh": {
+        "revenue": 12000,
+        "count": 1
       },
       "Preyashi Roy": {
         "revenue": 24432,
@@ -64265,6 +64269,7 @@
       "Shubham Rai",
       "Honey Talreja",
       "Tanveer Ahmed",
+      "Rani Singh",
       "Preyashi Roy",
       "Kush Shah",
       "Jivesh Harde",
@@ -65577,9 +65582,9 @@
   },
   {
     "date": "2026-08-24",
-    "totalRevenue": 261191.17,
-    "salesCount": 26,
-    "transactions": 26,
+    "totalRevenue": 250191.17,
+    "salesCount": 25,
+    "transactions": 25,
     "highestSale": {
       "amount": 18171,
       "agent": "Self Serve",
@@ -65591,8 +65596,8 @@
         "count": 1
       },
       "Kush Shah": {
-        "revenue": 37500,
-        "count": 4
+        "revenue": 26500,
+        "count": 3
       },
       "Honey Talreja": {
         "revenue": 22000,
@@ -65641,8 +65646,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 206360.17,
-        "count": 18
+        "revenue": 195360.17,
+        "count": 17
       },
       "Quarterly Max": {
         "revenue": 19500,
@@ -65667,8 +65672,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 189932,
-        "count": 20
+        "revenue": 178932,
+        "count": 19
       },
       "Renewals": {
         "revenue": 17376,
@@ -88737,13 +88742,7 @@
         "count": 10.5
       }
     },
-    "userBreakdown": {
-      "signups": 111,
-      "otpVerified": 77,
-      "serviceable": 64,
-      "serviceableWithPct": "64 (57.7%)",
-      "serviceablePct": "57.7%"
-    },
+    "userBreakdown": null,
     "refunds": {
       "count": 1,
       "total": 29499,
@@ -90022,9 +90021,9 @@
       "revenue": 29585.72
     },
     "missedLeads": {
-      "Connected": 104,
-      "Interested": 48,
-      "Paise Dega": 8
+      "Connected": 124,
+      "Interested": 71,
+      "Paise Dega": 13
     },
     "workingAgents": [
       "MT0123",
@@ -90058,36 +90057,36 @@
       "total": 0,
       "items": []
     },
-    "newUsers7d": 823,
+    "newUsers7d": 1337,
     "newUsersYesterday": 91,
     "activeSubs": 5586,
-    "newSubs7d": 176,
-    "teleCrmLeads": 137,
-    "subsEnding5d": 76,
-    "subsExpired7d": 102,
-    "subsExpiringToday": 21,
-    "planExpiringNoOrder": 2,
-    "planExpNoOrder": 2434,
-    "activeSubNoOrder": 124,
+    "newSubs7d": 182,
+    "teleCrmLeads": 666,
+    "subsEnding5d": 68,
+    "subsExpired7d": 95,
+    "subsExpiringToday": 8,
+    "planExpiringNoOrder": 0,
+    "planExpNoOrder": 2435,
+    "activeSubNoOrder": 121,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 45,
-      "Orders Placed": 45,
-      "Orders - CONFIRMED": 19,
-      "Orders Confirmed": 19,
-      "Orders - READY_TO_SHIP": 2,
-      "Orders Ready to Ship": 2,
+      "Orders - PLACED": 44,
+      "Orders Placed": 44,
+      "Orders - CONFIRMED": 18,
+      "Orders Confirmed": 18,
+      "Orders - READY_TO_SHIP": 3,
+      "Orders Ready to Ship": 3,
       "Orders - SHIPPED": 4,
       "Orders Shipped": 4,
-      "Orders - Not Delivered": 73,
-      "Orders Not Delivered": 70
+      "Orders - Not Delivered": 72,
+      "Orders Not Delivered": 69
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 728,
-      "New Subscribers Orders that have been Delivered": 655,
-      "New Subscribers Orders yet to be Delivered": 73,
+      "New Subscribers Orders that have been Delivered": 656,
+      "New Subscribers Orders yet to be Delivered": 72,
       "New Subscribers Orders yet to be Delivered & Delayed": 8
     },
-    "teleCrmServiceableLeads": 76,
+    "teleCrmServiceableLeads": 459,
     "selfUpgrade": {
       "totalCount": 0,
       "totalRevenue": 0,
