@@ -50127,9 +50127,9 @@
   },
   {
     "date": "2026-07-05",
-    "totalRevenue": 389224,
-    "salesCount": 37,
-    "transactions": 39,
+    "totalRevenue": 378848,
+    "salesCount": 36,
+    "transactions": 38,
     "highestSale": {
       "amount": 22000,
       "agent": "Yash Sharma",
@@ -50141,8 +50141,8 @@
         "count": 4
       },
       "Amol Landge": {
-        "revenue": 69452,
-        "count": 7
+        "revenue": 59076,
+        "count": 6
       },
       "Vikas Poonia": {
         "revenue": 63000,
@@ -50191,8 +50191,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 347727,
-        "count": 30
+        "revenue": 337351,
+        "count": 29
       },
       "Quarterly Max": {
         "revenue": 24956,
@@ -50213,8 +50213,8 @@
         "count": 17.5
       },
       "Events": {
-        "revenue": 107752,
-        "count": 10
+        "revenue": 97376,
+        "count": 9
       },
       "Upgrade": {
         "revenue": 6500,
@@ -80871,10 +80871,10 @@
       }
     },
     "userBreakdown": {
-      "signups": 577,
-      "otpVerified": 502,
-      "serviceable": 418,
-      "serviceableWithPct": "418 (72.4%)",
+      "signups": 576,
+      "otpVerified": 501,
+      "serviceable": 417,
+      "serviceableWithPct": "417 (72.4%)",
       "serviceablePct": "72.4%"
     },
     "directSaleCSV": {
@@ -80953,11 +80953,6 @@
       "count": 2,
       "revenue": 19572
     },
-    "missedLeads": {
-      "Connected": 175,
-      "Interested": 128,
-      "Paise Dega": 34
-    },
     "refunds": {
       "count": 4,
       "total": 44667,
@@ -81016,6 +81011,66 @@
     "refundsLast7Days": {
       "total": 92579.06,
       "count": 9
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "totalRevenue": 36599.44,
+    "salesCount": 4,
+    "transactions": 4,
+    "highestSale": {
+      "amount": 11000,
+      "agent": "Self Serve",
+      "source": "Direct Sale"
+    },
+    "agents": {},
+    "plans": {
+      "Annual Max": {
+        "revenue": 21503.9,
+        "count": 2
+      },
+      "Annual Plus": {
+        "revenue": 15095.54,
+        "count": 2
+      }
+    },
+    "sources": {
+      "Direct Sale": {
+        "revenue": 36599.44,
+        "count": 4
+      }
+    },
+    "userBreakdown": {
+      "signups": 555,
+      "otpVerified": 469,
+      "serviceable": 377,
+      "serviceableWithPct": "377 (67.9%)",
+      "serviceablePct": "67.9%"
+    },
+    "directSaleCSV": {
+      "count": 4,
+      "revenue": 36599.44
+    },
+    "deliveryFee": {
+      "transactions": 1,
+      "charge": 100,
+      "tax": 18,
+      "total": 118
+    },
+    "missedLeads": {
+      "Connected": 175,
+      "Interested": 128,
+      "Paise Dega": 35
+    },
+    "workingAgents": [],
+    "refundsLast7Days": {
+      "total": 92579.06,
+      "count": 9
+    },
+    "refunds": {
+      "count": 0,
+      "total": 0,
+      "items": []
     },
     "newUsers7d": 1803,
     "newUsersYesterday": 504,
@@ -81027,24 +81082,24 @@
     "subsExpiringToday": 8,
     "planExpiringNoOrder": 0,
     "planExpNoOrder": 2436,
-    "activeSubNoOrder": 123,
+    "activeSubNoOrder": 122,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 42,
-      "Orders Placed": 42,
-      "Orders - CONFIRMED": 17,
-      "Orders Confirmed": 17,
+      "Orders - PLACED": 58,
+      "Orders Placed": 58,
+      "Orders - CONFIRMED": 18,
+      "Orders Confirmed": 18,
       "Orders - READY_TO_SHIP": 1,
       "Orders Ready to Ship": 1,
       "Orders - SHIPPED": 4,
       "Orders Shipped": 4,
-      "Orders - Not Delivered": 66,
-      "Orders Not Delivered": 64
+      "Orders - Not Delivered": 83,
+      "Orders Not Delivered": 81
     },
     "allNewUsersOrderStatus": {
-      "New Subscribers who have Ordered": 152,
+      "New Subscribers who have Ordered": 169,
       "New Subscribers Orders that have been Delivered": 86,
-      "New Subscribers Orders yet to be Delivered": 66,
-      "New Subscribers Orders yet to be Delivered & Delayed": 6
+      "New Subscribers Orders yet to be Delivered": 83,
+      "New Subscribers Orders yet to be Delivered & Delayed": 7
     },
     "teleCrmServiceableLeads": 437
   }
