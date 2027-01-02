@@ -50127,9 +50127,9 @@
   },
   {
     "date": "2026-07-05",
-    "totalRevenue": 378848,
-    "salesCount": 36,
-    "transactions": 38,
+    "totalRevenue": 389224,
+    "salesCount": 37,
+    "transactions": 39,
     "highestSale": {
       "amount": 22000,
       "agent": "Yash Sharma",
@@ -50141,8 +50141,8 @@
         "count": 4
       },
       "Amol Landge": {
-        "revenue": 59076,
-        "count": 6
+        "revenue": 69452,
+        "count": 7
       },
       "Vikas Poonia": {
         "revenue": 63000,
@@ -50191,8 +50191,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 337351,
-        "count": 29
+        "revenue": 347727,
+        "count": 30
       },
       "Quarterly Max": {
         "revenue": 24956,
@@ -50213,8 +50213,8 @@
         "count": 17.5
       },
       "Events": {
-        "revenue": 97376,
-        "count": 9
+        "revenue": 107752,
+        "count": 10
       },
       "Upgrade": {
         "revenue": 6500,
@@ -58720,9 +58720,9 @@
   },
   {
     "date": "2026-08-30",
-    "totalRevenue": 284448,
-    "salesCount": 29,
-    "transactions": 29,
+    "totalRevenue": 274072,
+    "salesCount": 28,
+    "transactions": 28,
     "highestSale": {
       "amount": 12000,
       "agent": "Abhijeet Mathur",
@@ -58746,8 +58746,8 @@
         "count": 1
       },
       "Amol Landge": {
-        "revenue": 43128,
-        "count": 5
+        "revenue": 32752,
+        "count": 4
       },
       "Vikas Poonia": {
         "revenue": 7000,
@@ -58796,8 +58796,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 254128,
-        "count": 23
+        "revenue": 243752,
+        "count": 22
       },
       "6 months Max": {
         "revenue": 7000,
@@ -58830,8 +58830,8 @@
         "count": 2
       },
       "Renewals": {
-        "revenue": 50128,
-        "count": 6
+        "revenue": 39752,
+        "count": 5
       },
       "Direct Sale": {
         "revenue": 3160,
@@ -79962,13 +79962,7 @@
         "count": 2
       }
     },
-    "userBreakdown": {
-      "signups": 135,
-      "otpVerified": 99,
-      "serviceable": 77,
-      "serviceableWithPct": "77 (57.0%)",
-      "serviceablePct": "57.0%"
-    },
+    "userBreakdown": null,
     "directSaleCSV": {
       "count": 2,
       "revenue": 22396
@@ -80720,10 +80714,10 @@
     },
     "userBreakdown": {
       "signups": 622,
-      "otpVerified": 540,
-      "serviceable": 445,
-      "serviceableWithPct": "445 (71.5%)",
-      "serviceablePct": "71.5%"
+      "otpVerified": 541,
+      "serviceable": 446,
+      "serviceableWithPct": "446 (71.7%)",
+      "serviceablePct": "71.7%"
     },
     "directSaleCSV": {
       "count": 3,
@@ -81058,9 +81052,9 @@
       "total": 118
     },
     "missedLeads": {
-      "Connected": 175,
-      "Interested": 128,
-      "Paise Dega": 35
+      "Connected": 169,
+      "Interested": 114,
+      "Paise Dega": 33
     },
     "workingAgents": [],
     "refundsLast7Days": {
@@ -81072,28 +81066,28 @@
       "total": 0,
       "items": []
     },
-    "newUsers7d": 1803,
+    "newUsers7d": 2227,
     "newUsersYesterday": 504,
     "activeSubs": 5619,
-    "newSubs7d": 200,
-    "teleCrmLeads": 629,
-    "subsEnding5d": 63,
-    "subsExpired7d": 106,
-    "subsExpiringToday": 8,
+    "newSubs7d": 194,
+    "teleCrmLeads": 606,
+    "subsEnding5d": 67,
+    "subsExpired7d": 103,
+    "subsExpiringToday": 10,
     "planExpiringNoOrder": 0,
     "planExpNoOrder": 2436,
     "activeSubNoOrder": 122,
     "newUsersDeliveryStatus": {
       "Orders - PLACED": 58,
       "Orders Placed": 58,
-      "Orders - CONFIRMED": 18,
-      "Orders Confirmed": 18,
-      "Orders - READY_TO_SHIP": 1,
-      "Orders Ready to Ship": 1,
+      "Orders - CONFIRMED": 15,
+      "Orders Confirmed": 15,
+      "Orders - READY_TO_SHIP": 5,
+      "Orders Ready to Ship": 5,
       "Orders - SHIPPED": 4,
       "Orders Shipped": 4,
       "Orders - Not Delivered": 83,
-      "Orders Not Delivered": 81
+      "Orders Not Delivered": 82
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 169,
@@ -81101,6 +81095,6 @@
       "New Subscribers Orders yet to be Delivered": 83,
       "New Subscribers Orders yet to be Delivered & Delayed": 7
     },
-    "teleCrmServiceableLeads": 437
+    "teleCrmServiceableLeads": 406
   }
 ]
