@@ -50360,9 +50360,9 @@
   },
   {
     "date": "2026-07-07",
-    "totalRevenue": 144394,
-    "salesCount": 14,
-    "transactions": 14,
+    "totalRevenue": 150394,
+    "salesCount": 15,
+    "transactions": 15,
     "highestSale": {
       "amount": 15000,
       "agent": "Amol Landge",
@@ -50390,8 +50390,8 @@
         "count": 1
       },
       "Honey Talreja": {
-        "revenue": 10000,
-        "count": 1
+        "revenue": 16000,
+        "count": 2
       },
       "Jivesh Harde": {
         "revenue": 11000,
@@ -50404,8 +50404,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 139894,
-        "count": 13
+        "revenue": 145894,
+        "count": 14
       },
       "Quarterly Max": {
         "revenue": 4500,
@@ -50418,8 +50418,8 @@
         "count": 9
       },
       "Renewals": {
-        "revenue": 40000,
-        "count": 4
+        "revenue": 46000,
+        "count": 5
       },
       "Direct Sale": {
         "revenue": 12394,
@@ -52637,9 +52637,9 @@
   },
   {
     "date": "2026-07-23",
-    "totalRevenue": 115785.8,
-    "salesCount": 14,
-    "transactions": 14,
+    "totalRevenue": 110785.8,
+    "salesCount": 13,
+    "transactions": 13,
     "highestSale": {
       "amount": 12466.8,
       "agent": "Self Serve",
@@ -52654,15 +52654,15 @@
         "revenue": 21256,
         "count": 3
       },
-      "Jivesh Harde": {
-        "revenue": 16000,
-        "count": 2
-      },
       "Amol Landge": {
         "revenue": 13500,
         "count": 2
       },
       "Honey Talreja": {
+        "revenue": 11000,
+        "count": 1
+      },
+      "Jivesh Harde": {
         "revenue": 11000,
         "count": 1
       },
@@ -52681,8 +52681,8 @@
         "count": 9
       },
       "Quarterly Max": {
-        "revenue": 21012,
-        "count": 4
+        "revenue": 16012,
+        "count": 3
       },
       "Quarterly Plus": {
         "revenue": 2807,
@@ -52691,8 +52691,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 92256,
-        "count": 10
+        "revenue": 87256,
+        "count": 9
       },
       "Upgrade": {
         "revenue": 2500,
@@ -52717,9 +52717,9 @@
     "workingAgents": [
       "Vivek Shah",
       "Sneha Anand",
-      "Jivesh Harde",
       "Amol Landge",
       "Honey Talreja",
+      "Jivesh Harde",
       "Kausturi Roy Chowdhury",
       "Vikas Poonia"
     ],
@@ -74739,9 +74739,9 @@
   },
   {
     "date": "2026-11-28",
-    "totalRevenue": 211967,
-    "salesCount": 22,
-    "transactions": 21,
+    "totalRevenue": 199967,
+    "salesCount": 21,
+    "transactions": 20,
     "highestSale": {
       "amount": 12573,
       "agent": "Self Serve",
@@ -74757,8 +74757,8 @@
         "count": 2
       },
       "Preyashi Roy": {
-        "revenue": 24216,
-        "count": 2
+        "revenue": 12216,
+        "count": 1
       },
       "Vikas Poonia": {
         "revenue": 40949,
@@ -74791,8 +74791,8 @@
         "count": 4
       },
       "Annual Max": {
-        "revenue": 159016.94,
-        "count": 14
+        "revenue": 147016.94,
+        "count": 13
       },
       "Annual Plus": {
         "revenue": 0,
@@ -74809,8 +74809,8 @@
         "count": 5
       },
       "Organic": {
-        "revenue": 106216,
-        "count": 10
+        "revenue": 94216,
+        "count": 9
       },
       "Rental": {
         "revenue": 1599,
@@ -75134,9 +75134,9 @@
   },
   {
     "date": "2026-11-30",
-    "totalRevenue": 550332.52,
-    "salesCount": 54,
-    "transactions": 51,
+    "totalRevenue": 562332.52,
+    "salesCount": 55,
+    "transactions": 52,
     "highestSale": {
       "amount": 17699,
       "agent": "Shivani Gupta",
@@ -75160,8 +75160,8 @@
         "count": 1
       },
       "Preyashi Roy": {
-        "revenue": 23000,
-        "count": 2
+        "revenue": 35000,
+        "count": 3
       },
       "Honey Talreja": {
         "revenue": 71000,
@@ -75202,8 +75202,8 @@
     },
     "plans": {
       "Annual Max": {
-        "revenue": 490209.52,
-        "count": 46
+        "revenue": 502209.52,
+        "count": 47
       },
       "Quarterly Max": {
         "revenue": 29099,
@@ -75224,8 +75224,8 @@
     },
     "sources": {
       "Organic": {
-        "revenue": 397077,
-        "count": 38
+        "revenue": 409077,
+        "count": 39
       },
       "Renewals": {
         "revenue": 108917,
@@ -81056,9 +81056,9 @@
       "total": 118
     },
     "missedLeads": {
-      "Connected": 173,
-      "Interested": 127,
-      "Paise Dega": 28
+      "Connected": 125,
+      "Interested": 67,
+      "Paise Dega": 18
     },
     "workingAgents": [],
     "refundsLast7Days": {
@@ -81072,32 +81072,32 @@
     },
     "newUsers7d": 2227,
     "newUsersYesterday": 524,
-    "activeSubs": 5620,
-    "newSubs7d": 194,
+    "activeSubs": 5630,
+    "newSubs7d": 193,
     "teleCrmLeads": 606,
     "subsEnding5d": 66,
     "subsExpired7d": 103,
     "subsExpiringToday": 10,
     "planExpiringNoOrder": 0,
     "planExpNoOrder": 2436,
-    "activeSubNoOrder": 119,
+    "activeSubNoOrder": 125,
     "newUsersDeliveryStatus": {
-      "Orders - PLACED": 53,
-      "Orders Placed": 53,
-      "Orders - CONFIRMED": 8,
-      "Orders Confirmed": 8,
-      "Orders - READY_TO_SHIP": 0,
-      "Orders Ready to Ship": 0,
-      "Orders - SHIPPED": 10,
-      "Orders Shipped": 10,
-      "Orders - Not Delivered": 72,
-      "Orders Not Delivered": 71
+      "Orders - PLACED": 36,
+      "Orders Placed": 36,
+      "Orders - CONFIRMED": 23,
+      "Orders Confirmed": 23,
+      "Orders - READY_TO_SHIP": 2,
+      "Orders Ready to Ship": 2,
+      "Orders - SHIPPED": 5,
+      "Orders Shipped": 5,
+      "Orders - Not Delivered": 66,
+      "Orders Not Delivered": 66
     },
     "allNewUsersOrderStatus": {
       "New Subscribers who have Ordered": 169,
-      "New Subscribers Orders that have been Delivered": 97,
-      "New Subscribers Orders yet to be Delivered": 72,
-      "New Subscribers Orders yet to be Delivered & Delayed": 6
+      "New Subscribers Orders that have been Delivered": 103,
+      "New Subscribers Orders yet to be Delivered": 66,
+      "New Subscribers Orders yet to be Delivered & Delayed": 4
     },
     "teleCrmServiceableLeads": 406
   }
